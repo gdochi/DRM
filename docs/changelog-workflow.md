@@ -17,6 +17,10 @@
 
 ## 공개 기준
 
+- 2026-11-29 사용자 요청으로 코블몬 에디터 0.3.2의 `[LOG] Change Log/코블몬 에디터/0.3.2.md` 원문 22개 항목을 작성자 기록으로 반영한다. 공통 변경은 Fabric·NeoForge 1.21.1에 표시하고, Battle Presentation의 BBS 모델 지원은 Fabric 1.21.1에만 표시한다.
+
+- 2026-11-29 사용자 요청으로 DNPC 0.1.6의 `[LOG] Change Log/DNPC/0.1.6.md` 원문 8개 항목을 작성자 기록으로 반영한다. 공통 변경은 Forge 1.20.1과 Fabric·NeoForge 1.21.1/26.3에 표시한다. Create Fly 6.0.9-1의 Fabric Loader 0.19.5 안내는 Fabric 26.3에 표시한다.
+
 - 2026-11-22 사용자 요청으로 코블몬 에디터 0.3.1의 `[LOG] Change Log/코블몬 에디터/0.3.1.md` 원문 4개 항목을 작성자 기록으로 반영한다. 트레이너 AI 변경은 Fabric과 NeoForge의 Minecraft 1.21.1에 공통으로 표시한다.
 
 - 2026-11-22 사용자 요청으로 DRM 0.3.3의 `[LOG] Change Log/DRM/0.3.3.md` 원문 9개 항목을 작성자 기록으로 반영한다. GUI 캐시 로그 수정은 Forge 1.20.1과 Fabric·NeoForge 1.21.1, 통화 HUD 동기화 로그 수정은 Fabric·NeoForge 1.21.1/26.3, FTB Quests 선택기 수정은 Fabric·NeoForge 1.21.1에 표시한다.

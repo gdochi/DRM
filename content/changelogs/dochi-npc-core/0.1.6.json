@@ -1,0 +1,31 @@
+{
+  "product": "dochi-npc-core",
+  "version": "0.1.6",
+  "projectId": 1764663,
+  "source": "author",
+  "publishedAt": "2026-11-28T16:08:34.603Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## DNPC\n### 0.1.6 Change Log\n> For Create Fly 6.0.9-1 on Fabric 26.3, use Fabric Loader 0.19.5.\n#### Global\n##### Added\n* Added built-in NPC poses for crawling, lying down, hugging, sitting, and three dances.\n* Added search and playback filters to the NPC animation and schedule pose dropdowns.\n##### Fixed\n* Fixed client crashes when a modded NPC model renderer fails.\n* Fixed selected NPC models disappearing when saved appearance settings were invalid.\n* Fixed NPCs staying red and shaking after respawning.\n* Fixed an issue that could skip NPC dismount protection on Create trains.\n##### Improved\n* Improved NPC skin browsing with clickable folder paths, parent navigation, and folders listed above PNG files.\n* Improved folder browsing and in-folder search for GeckoLib models and animations, teleporter sets, and recruitment GUIs.\n",
+  "html": "<h3>0.1.6 Change Log</h3>\n<h4>Fabric 26.3</h4>\n<blockquote><p>For Create Fly 6.0.9-1 on Fabric 26.3, use Fabric Loader 0.19.5.</p></blockquote>\n<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added built-in NPC poses for crawling, lying down, hugging, sitting, and three dances.</li>\n<li>Added search and playback filters to the NPC animation and schedule pose dropdowns.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed client crashes when a modded NPC model renderer fails.</li>\n<li>Fixed selected NPC models disappearing when saved appearance settings were invalid.</li>\n<li>Fixed NPCs staying red and shaking after respawning.</li>\n<li>Fixed an issue that could skip NPC dismount protection on Create trains.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved NPC skin browsing with clickable folder paths, parent navigation, and folders listed above PNG files.</li>\n<li>Improved folder browsing and in-folder search for GeckoLib models and animations, teleporter sets, and recruitment GUIs.</li>\n</ul>"
+}
