@@ -1,5 +1,5 @@
 ---
-title: Converta treinadores RCT para DNPC
+title: Conversão antiga de RCT (0.2.9)
 slug: cobblemon-rct-conversion
 order: 582
 product: drm-cobblemon-editor
@@ -11,6 +11,8 @@ description: Escolha a IA original RCT ou DRM e diferencie criação, substitui�
 translationSource: en
 translationMethod: assisted
 ---
+
+O DCE 0.3.2 removeu a importação do RCT e a conversão para DNPC do editor. Perfis DCE salvos continuam disponíveis. Para contatos e revanches com o treinador RCT original, veja [Cobblephone](#drm-cobblemon-editor/cobblemon-phone). As instruções abaixo registram o fluxo de 0.2.9.
 
 ## O que a conversão faz?
 O Cobblemon Editor 0.2.9 lê os dados ativos de **Radical Cobblemon Trainers** do servidor e os converte em treinadores DNPC ou perfis editáveis. RCT é opcional para criar treinadores comuns. Manter a IA original exige uma RCT API compatível; criar ou substituir entidades DNPC também exige DNPC.

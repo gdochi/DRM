@@ -7,7 +7,7 @@ product: core-fabric
 category: Sistemas Principais
 section: teleporter
 status: Estável
-version: 0.3.1
+version: 0.3.4
 audience: Criadores / Operadores
 tags:
   - teleporter
@@ -60,10 +60,14 @@ Em **Travel Presentation**, **Fade out / Fade in** coloque as durações de escu
 
 ![Apresentação de viagem com duração de desvanecimento e sons separados de partida e chegada.](assets/media/guides/drm-031-neo1211/teleporter-presentation.png "Escolha cada som separadamente. Se um destino também executar comandos, configure seu timing na guia Comandos.")
 
+### Defina a tarifa do destino
+
+Em **Cost**, escolha **Payment method** do destino e uma quantia inteira positiva. **Free** é o padrão dos destinos existentes. Escolha item, moeda DRM ou denominações personalizadas, ou CobbleDollars quando disponível. Jogadores conferem o preço e o saldo. O servidor cobra uma vez antes da viagem e tenta devolver o valor em caso de falha. **Travel Cost** no **GUI Maker** controla a exibição.
+
 ## Salvar e conectar o NPC
 
 1. **Save As** um novo nome como `guide_travel`. O editor adiciona a extensão e salva `guide_travel.json`.
-2. Clique com o botão direito do mouse em um **DNPC or CustomNPCs NPC** com o núcleo.
+2. Clique com o botão direito no DNPC segurando o núcleo. Um NPC de CustomNPCs também pode ser usado em versões anteriores com suporte.
 3. Em **NPC Apply**, escolha **Teleporter JSON** à esquerda e seu arquivo no meio. Use **Refresh** se necessário.
 4. Clique em **Apply Teleporter** e verifique a lista aplicada à direita.
 5. Interaja com as duas mãos vazias, selecione um destino e viaje. Verifique abrindo a lista, as coordenadas de chegada e enfrentando separadamente.

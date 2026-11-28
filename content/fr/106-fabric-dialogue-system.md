@@ -7,7 +7,7 @@ product: core-fabric
 category: Systèmes centraux
 section: dialogue-editor
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Créateurs de dialogue
 tags:
   - dialogue
@@ -108,3 +108,9 @@ Pour un choix de magasin, créez d'abord le [boutique](#core-fabric/shop-system)
 Écrivez le contenu ici et concevez la fenêtre en [GUI Maker](#core-fabric/gui-system). Vous pouvez terminer la conversation avec la mise en page par défaut et la personnaliser plus tard.
 
 Les ensembles enregistrés sont en `config/dochi_rpg_maker/dialogue_sets/<set name>/`. Copiez tout le dossier set lorsque vous le déplacez vers un autre serveur.
+
+## Donner à un nœud de dialogue sa propre disposition
+
+Réglez la disposition commune en haut de **GUI**. Choisissez un nœud ordinaire à gauche et activez **Use a separate GUI for this node**. Ouvrez la loupe en dessous, naviguez via le chemin et cherchez la disposition dans le dossier courant. Enregistrez et appliquez le dialogue, puis visitez ce nœud côté joueur. Si la disposition est absente ou inutilisable, DRM reprend celle de l’ensemble. Si l’écran ne change pas, vérifiez que le fichier est une disposition de dialogue et que le PNJ utilise l’ensemble mis à jour.
+
+![Activez une disposition par nœud ordinaire dans l’onglet GUI.](assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4 "DRM 0.3.4 / NeoForge 1.21.1, interface en anglais. L’option affiche le sélecteur de fichier propre au nœud.")

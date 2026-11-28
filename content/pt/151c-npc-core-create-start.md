@@ -7,11 +7,13 @@ product: dochi-npc-core
 category: Integração Create
 section: editor
 status: Guia
-version: 0.1.3
+version: 0.1.6
 audience: Criadores / operadores de servidor
 translationSource: en
 translationMethod: assisted
 ---
+
+[Apicultura, pesca e horários em chunks descarregados](#dochi-npc-core/npc-core-nature-travel)
 
 ## Escolha uma tarefa
 
@@ -25,6 +27,8 @@ O horário DNPC decide quando e onde o NPC trabalha. Create controla a rotação
 | Polir, entregar ou atender | Sandpaper Polishing / Addressed Parcel Delivery / Stock Ticker Attendance | [Logística](#dochi-npc-core/npc-core-create-logistics) |
 | Abastecer máquinas e pedir materiais | Factory Process / Material Ordering | [Processamento](#dochi-npc-core/npc-core-create-factory) |
 | Reagir a sensores e inspecionar | Conditional Machine Operation / Factory Inspection | [Controle e inspeção](#dochi-npc-core/npc-core-create-control) |
+
+No Fabric 26.3, use **Fabric Loader 0.19.5** com **Create Fly 6.0.9-1**. A combinação se aplica a essa versão do Create Fly.
 
 ## Instalação e alcance dos vídeos
 

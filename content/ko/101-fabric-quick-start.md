@@ -7,7 +7,7 @@ product: core-fabric
 category: 시작하기
 section: getting-started
 status: 안정
-version: 0.3.1
+version: 0.3.4
 audience: 처음 설치하는 사용자
 tags:
   - quick-start
@@ -31,6 +31,8 @@ NPC가 없다면 [DNPC로 NPC 만들기](#dochi-npc-core/npc-core-setup)부터 �
 ![DRM 에디터 선택 화면에서 Dialogue Editor를 고른 모습. 오른쪽 Use Default로 기본 대화를 엽니다.](assets/media/guides/drm-031-neo1211/editor-selector.png "DRM 0.3.1 / NeoForge 1.21.1의 영문 화면입니다. 대사는 Dialogue Editor, 상점 상품은 NPC Shop에서 만듭니다.")
 
 노드와 선택지를 처음 만든다면 [화면을 보며 첫 대화 만들기](#core-fabric/dialogue-system)를 순서대로 따라가세요. 대사 입력, 답변 연결, Save As, NPC에서 확인하기까지 이어집니다.
+
+장착한 버전에서 등록된 애드온 편집기는 선택기 왼쪽의 소유 모드 이름으로 묶여 나옵니다. **Dochi**의 표시 접두사는 **D**로 줄어들며 전체 모드 이름으로도 검색할 수 있습니다. 파일 선택기에서는 위쪽 경로를 눌러 폴더를 이동하고 현재 폴더 안에서 검색합니다. [은행과 정기예금](#core-fabric/bank-editor) · [목적지와 이동 비용](#core-fabric/teleporter)
 
 ## 만들고 싶은 것부터 고르세요
 

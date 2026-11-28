@@ -7,12 +7,14 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Beginners and combat creators
 tags:
   - battleworks
   - combat
 ---
+
+[Summon mobs and build presets](#mob-editor/battleworks-mob-presets)
 
 ## 1. Prepare matching files
 

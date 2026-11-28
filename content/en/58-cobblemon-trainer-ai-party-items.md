@@ -7,11 +7,13 @@ product: drm-cobblemon-editor
 category: Getting Started
 section: trainer
 status: Stable
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creators / Operators
 ---
 
 ## Find AI, party generation and items
+
+Strategy AI in 0.3.1–0.3.2 compares weather-changing moves, switches and abilities after Mega Evolution. In doubles it weighs Earthquake friendly fire and the chance of a successful Protect. Test with the same teams and check weather, abilities, remaining HP and ally positions.
 
 Select a round in **Battle Config → Rounds**, then click the value beside **AI skill**; it says Advanced in this example. Author its party and battle bag for the same round. Screens use **0.2.9 / NeoForge 1.21.1, English UI**.
 

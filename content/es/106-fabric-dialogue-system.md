@@ -7,7 +7,7 @@ product: core-fabric
 category: Sistemas de núcleo
 section: dialogue-editor
 status: Estable
-version: 0.3.1
+version: 0.3.4
 audience: Creadores de diálogo
 tags:
   - dialogue
@@ -108,3 +108,9 @@ Para una elección de tienda, crear el [tienda](#core-fabric/shop-system) primer
 Escribe el contenido aquí y diseña la ventana en [GUI Maker](#core-fabric/gui-system). Puede terminar la conversación con el diseño predeterminado y personalizarlo más tarde.
 
 Los conjuntos guardados están en `config/dochi_rpg_maker/dialogue_sets/<set name>/`. Copie toda la carpeta del conjunto cuando la mueva a otro servidor.
+
+## Da a un nodo de diálogo su propio diseño
+
+Define el diseño compartido del diálogo arriba en **GUI**. Elige un nodo normal a la izquierda y activa **Use a separate GUI for this node**. Abre la lupa inferior, navega con la barra de ruta y busca el diseño en la carpeta actual. Guarda y aplica el diálogo, luego visita el nodo como jugador. Si falta el diseño o no se puede usar, DRM usa el del conjunto. Si la pantalla sigue igual, comprueba que el archivo sea un diseño de diálogo y que el PNJ use el conjunto actualizado.
+
+![Activa una disposición propia para un nodo normal en la pestaña GUI.](assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4 "DRM 0.3.4 / NeoForge 1.21.1, interfaz en inglés. Al activar la opción aparece el selector de archivos del nodo.")

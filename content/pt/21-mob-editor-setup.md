@@ -7,7 +7,7 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: Guia
-version: 0.1.7
+version: 0.1.9
 audience: Iniciantes e criadores de combate
 tags:
   - battleworks
@@ -15,6 +15,8 @@ tags:
 translationSource: en
 translationMethod: assisted
 ---
+
+[Invocar criaturas e criar predefinições](#mob-editor/battleworks-mob-presets)
 
 ## 1. Preparar arquivos compatíveis
 

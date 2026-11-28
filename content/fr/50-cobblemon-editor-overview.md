@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Aperçu général
 section: overview
 status: Projet
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Créateurs construisant Cobblemon PNJ et magasins
 tags:
   - cobblemon
@@ -17,15 +17,20 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Nouveautés de 0.2.9 : suivre les vidéos
-| Objectif | Guide |
-| --- | --- |
-| Créer et attribuer badges ou trophées | [Badges et conditions de possession](#drm-cobblemon-editor/cobblemon-badges) |
-| Personnaliser acquisition et sélection | [Présentations et GUI](#drm-cobblemon-editor/cobblemon-badge-presentations) |
-| Convertir des dresseurs RCT en DNPC | [Conversion RCT](#drm-cobblemon-editor/cobblemon-rct-conversion) |
-| Configurer les Pokémon Alpha et statistiques | [Vidéo de l'équipe](#drm-cobblemon-editor/cobblemon-trainer-editor) |
+## Essayer les fonctions actuelles
 
-![Renommer une copie de l'ensemble d'exemple et enregistrer sur le serveur.](assets/media/guides/cobble-release-20261109/badge-create.mp4 "Cobblemon Editor 0.2.9 / NeoForge 1.21.1, anglais. Le guide explique activation, copie et récompenses.")
+En Créatif ou en tant qu’opérateur, exécutez `/dce` ou utilisez **DCE Core** (`dochi_cobblemon_editor:dce_core`) depuis son onglet créatif. DCE intègre son propre noyau. Les générateurs et objets DRM et l’association DNPC par DRM utilisent les mods correspondants.
+
+- [Installation actuelle](#drm-cobblemon-editor/cobblemon-editor-setup)
+- [Créer des rencontres dans l’herbe avec DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner)
+- [Contacts et appels du Cobblephone](#drm-cobblemon-editor/cobblemon-phone)
+- [Concevoir une Poké Ball personnalisée](#drm-cobblemon-editor/cobblemon-pokeball-editor)
+- [Remise de Pokémon et quêtes externes](#drm-cobblemon-editor/cobblemon-trainer-quests)
+- [IA et règles de combat](#drm-cobblemon-editor/cobblemon-battle-rules)
+
+Consultez [la création de badges](#drm-cobblemon-editor/cobblemon-badges) et [les présentations d’obtention](#drm-cobblemon-editor/cobblemon-badge-presentations) pour ces parcours.
+
+![Exécutez dce dans le jeu pour ouvrir le sélecteur DCE.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, interface en anglais. Sélecteur intégré au noyau DCE.")
 
 ## Qu'est-ce que tu veux faire ?
 
@@ -60,6 +65,8 @@ L'interaction à la main vide peut ouvrir le dialogue ou une boutique en premier
 
 L'utilisation de PNJ séparés pour vos premiers rôles rend l'interaction plus facile à suivre.
 
-## Plateformes
+## Environnements et installation
 
-Pour **Minecraft 1.21.1, Fabric or NeoForge**. DRM et Cobblemon sont nécessaires; utiliser DNPC ou CustomNPCs pour les rôles PNJ. Voir le [table d'installation](#drm-cobblemon-editor/cobblemon-editor-setup).
+Installez **DCE** et **Cobblemon** pour le même chargeur sous **Minecraft 1.21.1 / Java 21**. Sous Fabric, installez la Fabric API requise et utilisez Mod Menu pour ouvrir les paramètres. Sous NeoForge, utilisez la liste de mods intégrée. En multijoueur, utilisez le même chargeur et les mêmes mods sur le serveur et les clients.
+
+[Installation actuelle](#drm-cobblemon-editor/cobblemon-editor-setup)

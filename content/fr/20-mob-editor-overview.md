@@ -7,7 +7,7 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Débutants et créateurs de combat
 tags:
   - battleworks
@@ -18,11 +18,14 @@ translationMethod: assisted
 
 ## Commencer par une attaque de mêlée lisible
 
-BattleWorks **0.1.7** permet de créer les temps d'attaque, hitboxes, déplacements et phases de boss des PNJ. Choisissez le fichier correspondant : Forge 1.20.1, Fabric / NeoForge 1.21.1 ou les versions séparées Fabric / NeoForge 26.3.
+BattleWorks **0.1.9** permet de créer les temps d'attaque, hitboxes, déplacements et phases de boss des PNJ. Choisissez le fichier correspondant : Forge 1.20.1, Fabric / NeoForge 1.21.1 ou les versions séparées Fabric / NeoForge 26.3.
 
-**DRM est facultatif.** Ouvrez les éditeurs avec la BattleWorks Wand et créez des fichiers sans PNJ associé. Un combat réel nécessite un acteur compatible, comme DNPC. CustomNPCs reste facultatif sur les anciennes versions et est exclu à partir de 26.3.
+**DRM est facultatif.** Utilisez la BattleWorks Wand pour ouvrir les éditeurs. Pour tester le combat, invoquez une créature intégrée ou appliquez le fichier à un PNJ compatible, comme DNPC. CustomNPCs est facultatif pour les anciennes cibles compatibles. À partir de la 26.3, utilisez DNPC.
 
 Commencez par [l'édition simple et les recettes](#mob-editor/battleworks-authoring), ou suivez l'exercice détaillé ci-dessous. Un mouvement de bras basique et une hitbox ne nécessitent aucun mod externe de magie ou d'animation.
+
+- [Invoquer des créatures et créer des préréglages](#mob-editor/battleworks-mob-presets)
+- [Régions d’impact et parties destructibles](#mob-editor/battleworks-hit-regions)
 
 ## Suivez ce parcours d'apprentissage
 
@@ -50,7 +53,7 @@ Utilisez **Pattern Workbench** pour la séquence, **Hitbox Library** pour la gé
 | Nom, santé de base, équipement, relations, butin et réapparition | Éditeur de l'acteur, comme DNPC |
 | Apparence et modèle | DNPC Appearance & Model ou fournisseur installé ; DRM NPC Basic pour les modèles DRM |
 | Motifs, hitboxes, temps, mouvement et phases | BattleWorks |
-| Fichiers d'effets visuels réutilisables | Particle Maker du sélecteur autonome ou de la catégorie Visual de DRM |
+| Fichiers d'effets visuels réutilisables | Particle Maker sous BattleWorks |
 | Popups et dialogues DRM | DRM et ses outils popup/GUI |
 
 Les documents importés peuvent activer npcStats et remplacer certains attributs de combat. Vérifiez ces réglages si l'application d'un boss modifie sa santé ou son déplacement.

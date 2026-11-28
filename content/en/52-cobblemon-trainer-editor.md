@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Cobblemon battle NPC creators
 tags:
   - trainer
@@ -83,4 +83,4 @@ This video uses the actual **0.2.9 release JAR**. Select a slot in **Pokemon Par
 
 Use **Save As** for your profile, then [NPC Apply](#drm-cobblemon-editor/cobblemon-editor-setup) for its first binding. Development layouts may differ; the switch in this recording is in **Basic**.
 
-Continue with [badge and trophy rewards](#drm-cobblemon-editor/cobblemon-badges) or [RCT → DNPC conversion](#drm-cobblemon-editor/cobblemon-rct-conversion).
+See [badge and trophy rewards](#drm-cobblemon-editor/cobblemon-badges) or [Cobblephone](#drm-cobblemon-editor/cobblemon-phone) for exchanging numbers with an RCT trainer.

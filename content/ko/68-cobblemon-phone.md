@@ -1,0 +1,33 @@
+---
+title: 코블폰 연락처와 통화
+slug: cobblemon-phone
+order: 555
+description: 트레이너와 번호를 교환하고 통화하며 NPC별·월드 공용 전화 정책을 설정합니다.
+product: drm-cobblemon-editor
+section: trainer
+category: Cobblephone
+status: Guide
+version: Fabric / NeoForge 0.3.2
+tags:
+  - cobblemon
+  - cobblephone
+---
+
+## 플레이어로 번호를 교환하기
+
+1. 코블폰을 주 손에 들고 우클릭합니다. 운영자 테스트용 기본 아이템은 `dochi_cobblemon_editor:cobblephone`입니다. 소지 중 `/cobblephone`으로도 열 수 있습니다.
+2. 제작자가 연결한 NPC와 대화하고 번호 교환 선택지를 고릅니다. Radical Cobblemon Trainers 또는 코블몬 내장 트레이너에게는 코블폰을 들고 웅크린 채 우클릭합니다. 서버 정책에 따라 즉시 저장되거나 대화·승리 조건이 적용됩니다.
+3. 폰의 연락처에서 상대를 선택하고 통화합니다. 수신 표시가 뜨면 폰을 열어 받거나 거절합니다. 20초 동안 응답하지 않으면 부재중 기록에 남습니다. 재대결은 연락처의 안내를 보고 실제 트레이너에게 갑니다.
+
+![코블폰을 가진 상태에서 연락처 화면을 엽니다.](assets/media/guides/four-mods-20261129/dce-cobblephone.mp4 "DCE 0.3.2 / NeoForge 1.21.1, 영문 UI. 연락처를 추가하기 전의 플레이어 화면입니다.")
+
+## 제작자와 서버 운영자 설정
+
+- **Cobblephone Editor**에서 첫 대화 노드, 트레이너 대사와 답변을 만든 뒤 답변마다 다음 노드나 통화 종료를 연결합니다. 저장 후 트레이너의 코블폰 연락처에서 일반·재대결·스토리 통화용 파일을 지정하고 적용합니다.
+- 대화 선택지에서 번호를 등록하려면 번호 교환 액션 `cobble_npc:phone_register`를 연결합니다. 별도 수락 화면 없이 그 선택지에서 등록합니다. 예약 전화를 보내려면 연락처를 먼저 등록하게 합니다.
+- 월드에서 **Mods Config → Cobblephone → Trainer Contact Management**를 열면 RCT·코블몬 트레이너를 검색하고 번호 교환 방식, 첫 전화 조건·지연, 최소 간격과 시간대를 설정할 수 있습니다. 개별 코블몬 NPC의 설정이 같은 클래스의 기본값보다 우선합니다.
+- 월드의 전체 수신을 끄면 외부 트레이너의 대기 중인 전화와 울리는 전화가 취소됩니다. 저장된 연락처로 발신할 수 있습니다. 일상 전화는 플레이어도 허용해야 합니다.
+
+코블폰 아이템의 현재 네임스페이스는 `dochi_cobblemon_editor`입니다. 통화 프로필과 대화 액션의 기존 `cobble_npc` 식별자는 각 기능의 저장 형식으로 유지됩니다. [DCE 설치와 편집기](#drm-cobblemon-editor/cobblemon-editor-setup)
+
+![Trainer Phone Settings에서 트레이너의 첫 전화와 수신 시간대를 편집합니다.](assets/media/guides/four-mods-20261129/dce-trainer-phone-settings.png "DCE 0.3.2 / Fabric 1.21.1 영문 UI. 개별 트레이너를 고르고 Incoming Calls의 지연 범위와 시간대를 조정합니다.")

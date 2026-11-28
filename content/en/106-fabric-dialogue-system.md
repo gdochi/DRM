@@ -7,7 +7,7 @@ product: core-fabric
 category: Core Systems
 section: dialogue-editor
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Dialogue creators
 tags:
   - dialogue
@@ -106,3 +106,9 @@ For a shop choice, create the [shop](#core-fabric/shop-system) first and select 
 Write content here and design the window in [GUI Maker](#core-fabric/gui-system). You can finish the conversation with the default layout and customize it later.
 
 Saved sets are in `config/dochi_rpg_maker/dialogue_sets/<set name>/`. Copy the whole set folder when moving it to another server.
+
+## Give one dialogue node its own layout
+
+Set the dialogue set's shared layout at the top of **GUI**. Select a regular node on the left and turn on **Use a separate GUI for this node**. Open the magnifier below, navigate the path bar and search within the current folder for its layout. Save and apply the dialogue set, then enter the node as a player to see the layout change. If the override is empty or unusable, DRM uses the set layout. If the screen stays the same, check that the selected file is a dialogue layout and that the NPC uses the updated set.
+
+![Enable a separate layout for a regular node in the GUI tab.](assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4 "DRM 0.3.4 / NeoForge 1.21.1, English UI. Enabling the override reveals the node-specific file picker.")

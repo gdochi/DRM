@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Treinador Victory Quests
 section: trainer
 status: Rascunho
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Criadores
 translationSource: en
 translationMethod: assisted
@@ -50,3 +50,9 @@ Ambos atuais DRM Quest Editors autor de missões automáticas. Alcançar a conta
 O tipo objetivo é `cobble_npc:trainer_victory`; documentos fazem referência a um estábulo `trainerKey`. Vincule-o através do editor em vez de substituir manualmente uma identificação legível no JSON.
 
 A criação de dados vive sob `config/dochi_rpg_maker`. Faça backup de documentos do treinador, pacotes de missões, `cobblemon/trainer_registry.json` e `cobblemon/trainer_registry.initialized` juntos, além do mundo contendo o progresso do jogador.
+
+## Entrega de Pokémon e missões externas
+
+Na missão, escolha **Deliver Pokémon** e defina espécie e quantidade. Adicione a ação de mesmo nome a uma escolha de diálogo e selecione a missão e o objetivo. Cada jogador escolhe um Pokémon compatível da equipe e confirma. A entrega retira permanentemente o Pokémon e o item que ele segura. Use um Pokémon dispensável no teste.
+
+Com Cobblemon Quests Reloaded ou FTB Quests, use o objetivo de vencer um treinador DNPC. Vincule um ID estável no treinador e selecione o mesmo ID na missão. Vença uma batalha para conferir o progresso.

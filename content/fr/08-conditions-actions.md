@@ -7,7 +7,7 @@ product: core
 category: Dialogue Editor
 section: dialogue-editor
 status: Guide
-version: 0.3.1
+version: 0.3.4
 audience: Créateurs de dialogue
 tags:
   - condition
@@ -21,6 +21,8 @@ translationMethod: assisted
 Ouvrez un nœud de dialogue général **Choices** et sélectionnez un choix. **Label** est le texte de son bouton, **Condition list** contrôle la visibilité et **Choice actions** s'exécute lorsqu'il est cliqué.
 
 « Donner des pommes et enregistrer la réclamation » est une séquence d’action. Une condition seule n'accorde rien; une subvention sans contrôle de réclamation peut être répétée.
+
+Dans une condition **Quest Objective**, choisissez la quête, puis un objectif qui y est défini. Vérifiez son ID si les noms se ressemblent. Un objectif absent ou supprimé fait échouer la condition. Utilisez une condition de quête distincte pour vérifier la quête entière.
 
 ## Charger un exemple de récompense sur Forge
 

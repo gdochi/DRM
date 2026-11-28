@@ -7,7 +7,7 @@ product: core
 category: Dialogue Editor
 section: dialogue-editor
 status: Guía
-version: 0.3.1
+version: 0.3.4
 audience: Creadores de diálogo
 tags:
   - condition
@@ -21,6 +21,8 @@ translationMethod: assisted
 Abra un nodo de diálogo general **Choices** y seleccione una opción. **Label** es su texto de botón, **Condition list** controla la visibilidad y **Choice actions** se ejecuta cuando se hace clic.
 
 “No ha recibido el regalo” es una condición. “Dar manzanas y registrar la reclamación” es una secuencia de acción. Una condición por sí sola no otorga nada; una subvención sin un cheque de reclamo puede repetirse.
+
+En la condición **Quest Objective**, elige una misión y luego uno de sus objetivos. Comprueba el ID si los nombres son parecidos. Un objetivo ausente o eliminado hace fallar la condición. Usa una condición de misión distinta para comprobar la misión completa.
 
 ## Cargar un ejemplo de recompensa en Forge
 

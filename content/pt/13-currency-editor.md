@@ -7,7 +7,7 @@ product: core
 category: Sistemas Principais
 section: currency-editor
 status: Estável
-version: 0.3.1
+version: 0.3.4
 audience: Criadores / Operadores
 tags:
   - currency
@@ -32,6 +32,8 @@ Abra **Currency Editor** do seletor de editores do núcleo. As seguintes telas i
 Abra **Physical currency** para configurar um item de moeda. Um valor de `10` significa que um item representa dez unidades dessa moeda; é separado do número de produtos vendidos por uma loja.
 
 ![Currency Editor's página moeda física com um nome de item, identidade e valor por item.](assets/media/guides/drm-031-forge1201/currency-physical.png "Configure o saldo da carteira e a moeda transportada separadamente, em seguida, verifique qual método de pagamento a loja usa.")
+
+Para aceitar várias denominações em loja, teletransportador ou banco, defina o item e o valor-base de cada uma em **Currency Editor** e salve. Escolha esse sistema nas configurações de pagamento. O servidor processa o pagamento e o troco. Teste uma quantia pequena para conferir os valores e o troco. [Moedas compartilhadas do banco](#core/bank-editor)
 
 ## Onde a moeda é usada
 

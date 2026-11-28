@@ -7,9 +7,11 @@ product: dochi-npc-core
 category: Schedules
 section: editor
 status: Guide
-version: 0.1.3
+version: 0.1.6
 audience: NPC creators
 ---
+
+[Beekeeping, fishing and unloaded schedules](#dochi-npc-core/npc-core-nature-travel) · [Names and poses](#dochi-npc-core/npc-core-names-poses)
 
 ## Work by day, rest at night
 

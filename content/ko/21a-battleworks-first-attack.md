@@ -7,7 +7,7 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: 사용 안내
-version: 0.1.7
+version: 0.1.9
 audience: 입문자와 전투 콘텐츠 제작자
 tags:
   - battleworks
@@ -16,6 +16,12 @@ tags:
 ---
 
 BattleWorks 0.1.7에서는 [간단 편집과 공격 레시피](#mob-editor/battleworks-authoring)로도 시작할 수 있습니다. 이 페이지는 각 값을 배우는 제작 보조 실습을 유지합니다. 지팡이 또는 선택 연동 DRM Core로 열고, 아래 단계 세부 설정은 상세 편집에서 조정하세요. 0.1.6 촬영 자료의 버전은 그대로 표시합니다.
+
+## 게임 안에서 먼저 피해 바꾸기
+
+새 초안의 **Make your first attack → Edit this example**에서 예제 공격을 엽니다. **Damage**를 6에서 10으로 바꾸고 **Preview this attack**을 눌러 미리보기 수치와 접촉 타이밍을 확인합니다. **Learn hit timing**으로 다음 수업을 열 수 있습니다. 월드에서 쓸 공격은 아래 절차로 새 파일을 저장하고 몹에 적용합니다.
+
+![첫 공격 수업에서 예제를 열고 피해 10의 공격을 미리 봅니다.](assets/media/guides/four-mods-20261129/battleworks-practice-damage.mp4 "BattleWorks 0.1.9 / NeoForge 1.21.1, 영문 UI. Edit this example → Damage 6에서 10 → Preview this attack.")
 
 ## 이번 실습의 완성 모습
 

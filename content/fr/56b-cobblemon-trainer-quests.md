@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Quêtes de victoire des entraîneurs
 section: trainer
 status: Projet
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Créateurs
 translationSource: en
 translationMethod: assisted
@@ -50,3 +50,9 @@ Les deux DRM Éditeurs de quêtes actuels écrivent des quêtes automatiques. At
 Le type objectif est `cobble_npc:trainer_victory` ; les documents font référence à une écurie `trainerKey`. Liez-le via l'éditeur au lieu de remplacer manuellement un identifiant lisible dans JSON.
 
 L'auteur des données vit sous `config/dochi_rpg_maker`. Sauvegardez les documents de l'entraîneur, les packs de quêtes, `cobblemon/trainer_registry.json` et `cobblemon/trainer_registry.initialized` ensemble, ainsi que le monde contenant la progression du joueur.
+
+## Remise de Pokémon et quêtes externes
+
+Dans la quête, choisissez **Deliver Pokémon** et renseignez l’espèce et la quantité. Ajoutez l’action du même nom à une réponse de dialogue et choisissez cette quête et cet objectif. Le joueur choisit un Pokémon compatible de son équipe et confirme. Le Pokémon et son objet tenu quittent définitivement l’équipe. Utilisez un Pokémon dont vous n’avez plus besoin pour le test.
+
+Avec Cobblemon Quests Reloaded ou FTB Quests, utilisez un objectif de victoire contre un dresseur DNPC. Associez un ID stable au dresseur et choisissez le même ID dans la quête. Gagnez un combat pour vérifier la progression.

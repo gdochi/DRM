@@ -7,7 +7,7 @@ product: core-fabric
 category: Sistemas Principais
 section: dialogue-editor
 status: Estável
-version: 0.3.1
+version: 0.3.4
 audience: Criadores de diálogos
 tags:
   - dialogue
@@ -108,3 +108,9 @@ Para uma escolha de loja, crie o [loja](#core-fabric/shop-system) primeiro e sel
 Escreva o conteúdo aqui e crie a janela em [GUI Maker](#core-fabric/gui-system). Você pode terminar a conversa com o layout padrão e personalizá-lo mais tarde.
 
 Conjuntos guardados estão em `config/dochi_rpg_maker/dialogue_sets/<set name>/`. Copie a pasta de conjunto inteira ao movê-la para outro servidor.
+
+## Use um layout próprio em um nó de diálogo
+
+Defina o layout compartilhado do diálogo no alto de **GUI**. Selecione um nó comum à esquerda e ative **Use a separate GUI for this node**. Abra a lupa abaixo, navegue pela barra de caminho e procure o layout na pasta atual. Salve e aplique o diálogo, depois entre no nó como jogador. Se a substituição estiver vazia ou indisponível, o DRM usa o layout do conjunto. Se a tela não mudar, confira se o arquivo é um layout de diálogo e se o NPC usa o conjunto atualizado.
+
+![Ative um layout próprio para um nó normal na aba GUI.](assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4 "DRM 0.3.4 / NeoForge 1.21.1, interface em inglês. A opção revela o seletor de arquivo do nó.")

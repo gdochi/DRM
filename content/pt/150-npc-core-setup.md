@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: Configuração do núcleo NPC
 section: setup
 status: Guia
-version: 0.1.3
+version: 0.1.6
 audience: Criadores / operadores de servidor
 translationSource: en
 translationMethod: assisted
@@ -58,3 +58,6 @@ Para uso repetido, [salvar um modelo](#dochi-npc-core/npc-core-templates).
 - [ Horários de trabalho e descanso](#dochi-npc-core/npc-core-schedules)
 - [Cozinha e entrega de alimentos](#dochi-npc-core/npc-core-cooking)
 - [DRM Conversas, lojas e outros mods](#dochi-npc-core/npc-core-files)
+
+- [Nomes e poses](#dochi-npc-core/npc-core-names-poses)
+- [Apicultura, pesca e horários em chunks descarregados](#dochi-npc-core/npc-core-nature-travel)

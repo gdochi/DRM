@@ -7,7 +7,7 @@ product: core
 category: Dialogue Editor
 section: dialogue-editor
 status: Guide
-version: 0.3.1
+version: 0.3.4
 audience: Dialogue creators
 tags:
   - condition
@@ -19,6 +19,8 @@ tags:
 Open a general dialogue node's **Choices** and select one choice. **Label** is its button text, **Condition list** controls visibility, and **Choice actions** runs when it is clicked.
 
 “Has not received the gift” is a condition. “Give apples and record the claim” is an action sequence. A condition alone grants nothing; a grant without a claim check can be repeated.
+
+In a **Quest Objective** condition, select the quest first, then an objective defined in that quest. Check its ID if the objectives have similar names. A missing or removed objective fails the condition. Use a separate quest condition to check completion of the whole quest.
 
 ## Load a reward example on Forge
 

@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Overview
 section: overview
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creators building Cobblemon NPCs and shops
 tags:
   - cobblemon
@@ -15,15 +15,20 @@ tags:
   - overview
 ---
 
-## New in 0.2.9: follow the videos
-| Goal | Guide |
-| --- | --- |
-| Create and award gym badges or trophies | [Badges and ownership conditions](#drm-cobblemon-editor/cobblemon-badges) |
-| Customize acquisition and selection effects | [Badge presentations and GUI](#drm-cobblemon-editor/cobblemon-badge-presentations) |
-| Convert existing RCT trainers to DNPC | [RCT conversion](#drm-cobblemon-editor/cobblemon-rct-conversion) |
-| Configure Alpha Pokémon and stats | [Party settings video](#drm-cobblemon-editor/cobblemon-trainer-editor) |
+## Try the current features
 
-![Rename a copied sample badge set and save it to the server.](assets/media/guides/cobble-release-20261109/badge-create.mp4 "Cobblemon Editor 0.2.9 / NeoForge 1.21.1, English UI. The badge guide covers enabling, copying and connecting rewards.")
+In Creative or as an operator, run `/dce` or use **DCE Core** (`dochi_cobblemon_editor:dce_core`) from its Creative tab. DCE bundles its own core. Existing DRM spawners and items and DRM-backed DNPC binding use their respective installed mods.
+
+- [Current installation](#drm-cobblemon-editor/cobblemon-editor-setup)
+- [Build grass encounters with DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner)
+- [Cobblephone contacts and calls](#drm-cobblemon-editor/cobblemon-phone)
+- [Design a custom Poké Ball](#drm-cobblemon-editor/cobblemon-pokeball-editor)
+- [Pokémon hand-in and external quests](#drm-cobblemon-editor/cobblemon-trainer-quests)
+- [AI and battle rules](#drm-cobblemon-editor/cobblemon-battle-rules)
+
+See [badge creation](#drm-cobblemon-editor/cobblemon-badges) and [acquisition presentations](#drm-cobblemon-editor/cobblemon-badge-presentations) for those workflows.
+
+![Run dce in the game to open DCE’s editor selector.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, English UI. The built-in DCE Core selector.")
 
 ## What would you like to make?
 
@@ -58,6 +63,8 @@ Empty-hand interaction may open dialogue or a shop first. Use a **go_battle** ac
 
 Using separate NPCs for your first roles makes the interaction easier to follow.
 
-## Platforms
+## Supported environments and installation
 
-For **Minecraft 1.21.1, Fabric or NeoForge**. DRM and Cobblemon are required; use DNPC or CustomNPCs for NPC roles. See the [installation table](#drm-cobblemon-editor/cobblemon-editor-setup).
+Install **DCE** and **Cobblemon** for the same loader on **Minecraft 1.21.1 / Java 21**. On Fabric, install the required Fabric API and use Mod Menu to open settings. On NeoForge, use the built-in Mods list. In multiplayer, match loader and mod files on the server and clients.
+
+[Current installation](#drm-cobblemon-editor/cobblemon-editor-setup)

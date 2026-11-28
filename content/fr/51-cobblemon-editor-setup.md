@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Configuration
 section: setup
 status: Projet
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Opérateurs de serveur et créateurs débutants
 tags:
   - setup
@@ -17,23 +17,20 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Mods requis
+## Installer et ouvrir DCE 0.3.2 en autonome
 
-| Poste | Version / choix |
-| --- | --- |
-| Minecraft | 1.21.1 / Java 21 |
-| Chargeur | Fabric ou NeoForge |
-| DRM Base | Correspondant chargeur; ce guide a été exécuté avec 0.3.1 |
-| Cobblemon | Ce guide a été exécuté avec 1.8.4 |
-| Cobblemon Éditeur | Correspondant-chargeur 0.2.9 |
-| NPC | DNPC ou CustomNPCs |
+Installez **DCE** et **Cobblemon** pour le même chargeur sous **Minecraft 1.21.1 / Java 21**. Sous Fabric, installez la Fabric API requise et utilisez Mod Menu pour ouvrir les paramètres. Sous NeoForge, utilisez la liste de mods intégrée. En multijoueur, utilisez le même chargeur et les mêmes mods sur le serveur et les clients.
 
-Correspond aux fichiers du chargeur sur le serveur et les clients. Fabric a également besoin des versions Loader/API requises par DRM et Cobblemon.
+En Créatif ou en tant qu’opérateur, exécutez `/dce` ou utilisez **DCE Core** (`dochi_cobblemon_editor:dce_core`) depuis son onglet créatif. DCE intègre son propre noyau. Les générateurs et objets DRM et l’association DNPC par DRM utilisent les mods correspondants.
+
+Pour modifier un dresseur intégré à Cobblemon, faites un clic droit avec DCE Core ou utilisez `/dce editor <target>`. DRM Core fonctionne également s’il est installé. Utilisez **Apply** dans la barre pour appliquer l’équipe et les règles, puis testez. L’exercice ci-dessous utilise DRM avec DNPC.
+
+![Exécutez dce dans le jeu pour ouvrir le sélecteur DCE.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, interface en anglais. Sélecteur intégré au noyau DCE.")
 
 ## Faites le premier entraîneur
 
 1. Placez un PNJ. Commencez par [ DNPC ](#dochi-npc-core/npc-core-setup) si vous en avez besoin.
-2. Cliquez avec le bouton droit de la souris sur **Dochi RPG Maker Core** et ouvrez **Add-on → Cobblemon Editor**.
+2. Utilisez le DCE Core dans les airs, puis choisissez **Trainer Editor** dans le sélecteur.
 3. Commencez à partir de l'équipe initiale ou utilisez **Create New**. Sous **Battle Config → General**, activez **Trainer Battle** et choisissez **Battle type → vs Trainer**.
 4. Choisissez un Pokémon et son niveau sous **Pokemon Party**.
 5. Utilisez **Singles** et le déclencheur **Interaction**.
@@ -59,7 +56,7 @@ Utilisez `/drm reload` après avoir modifié les fichiers en dehors du jeu.
 
 | Problème | Vérifier |
 | --- | --- |
-| Éditeur manquant | DRM, Cobblemon et addon installé pour le même chargeur |
+| Éditeur manquant | Installez DCE et Cobblemon pour le même chargeur, puis essayez /dce |
 | Le PNJ ne fait rien | Entraîneur activé, fichier enregistré appliqué et les deux mains vides |
 | Dialogue/ouverture de la boutique en premier | Connectez son dialogue avec go_battle ou utilisez un autre PNJ |
 | Erreur joueur-équipe | Un Pokémon prêt au combat est dans votre équipe |

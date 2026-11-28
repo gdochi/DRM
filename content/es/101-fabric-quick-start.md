@@ -7,7 +7,7 @@ product: core-fabric
 category: Primeros pasos
 section: getting-started
 status: Estable
-version: 0.3.1
+version: 0.3.4
 audience: Usuarios por primera vez
 tags:
   - quick-start
@@ -33,6 +33,8 @@ Con DRM puedes crear diálogos, tiendas y misiones para NPCs. Empieza con un NPC
 ![Selector de editores de DRM, con Dialogue Editor seleccionado y Use Default a la derecha.](assets/media/guides/drm-031-neo1211/editor-selector.png "DRM 0.3.1 sobre NeoForge 1.21.1, en inglés. Crea los diálogos en Dialogue Editor y configura los productos de la tienda en NPC Shop.")
 
 Para crear tus primeros nodos y opciones, sigue [la guía ilustrada de diálogo](#core-fabric/dialogue-system). La guía explica cómo escribir la frase, conectar la respuesta, usar Save As y probar el diálogo en el NPC.
+
+El selector agrupa los editores registrados por su mod. Muestra el prefijo **Dochi** como **D**, y la búsqueda sigue aceptando el nombre completo. En el selector de archivos, usa la barra de ruta para navegar y buscar en la carpeta actual. [Bancos y depósitos a plazo](#core-fabric/bank-editor) · [Destinos y coste del viaje](#core-fabric/teleporter)
 
 ## Elige lo que quieres hacer
 

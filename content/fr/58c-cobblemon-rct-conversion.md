@@ -1,5 +1,5 @@
 ---
-title: Convertir les dresseurs RCT en DNPC
+title: Ancienne conversion RCT (0.2.9)
 slug: cobblemon-rct-conversion
 order: 582
 product: drm-cobblemon-editor
@@ -11,6 +11,8 @@ description: Choisissez l'IA RCT ou DRM et distinguez création, remplacement et
 translationSource: en
 translationMethod: assisted
 ---
+
+DCE 0.3.2 a supprimé l’import RCT et la conversion en DNPC de l’éditeur. Les profils DCE enregistrés restent utilisables. Pour les contacts et revanches avec le dresseur RCT original, consultez [Cobblephone](#drm-cobblemon-editor/cobblemon-phone). Les étapes suivantes documentent le fonctionnement de la 0.2.9.
 
 ## Que fait la conversion ?
 Cobblemon Editor 0.2.9 lit les données actives de **Radical Cobblemon Trainers** du serveur et les convertit en dresseurs DNPC ou profils modifiables. RCT reste facultatif pour les dresseurs ordinaires. Conserver son IA exige une RCT API compatible ; créer ou remplacer des entités DNPC exige aussi DNPC.

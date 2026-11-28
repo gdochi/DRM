@@ -7,7 +7,7 @@ product: mob-editor
 section: combat
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Débutants et créateurs de combat
 tags:
   - battleworks
@@ -74,6 +74,8 @@ Random Ring et Random Box choisissent des emplacements aléatoires. Fouille à p
 Toutes les entités mod enregistrées ne prennent pas en charge la création générique. Utilisez d'abord une véritable intégration de compétences pour les sorts externes complexes.
 
 ![Boule de neige par défaut dans Spawn Projectile / Construct.](assets/media/guides/battleworks-016-neo1211/battleworks-projectile.png "BattleWorks 0.1.6 / NeoForge 1.21.1. Ajouté par + Action → Compétences / Projectiles. Cet exemple est placé dans Windup; sélectionnez Action avant de l'ajouter si c'est l'étape de tir prévue.")
+
+Depuis la 0.1.8, les loupes de **Spawn Projectile / Construct** recherchent un ID d’entité, l’apparence d’un objet ou un groupe de projectiles. Définissez le point avec les décalages du lanceur ou une position enregistrée. Laissez yaw et pitch vides pour garder sa direction. Choisissez le même groupe dans **Release Projectile Group** pour lancer les projectiles en attente.
 
 ## 4. Libérer un groupe détenu
 

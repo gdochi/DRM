@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: 트레이너 승리 퀘스트
 section: trainer
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creators
 ---
 
@@ -48,3 +48,9 @@ DRM Trainer 전투에서 확정된 플레이어 승리만 셉니다. 패배·도
 내부 목표 유형은 `cobble_npc:trainer_victory`이고 문서는 안정적인 `trainerKey`로 연결됩니다. 사람이 읽는 ID만 JSON에 임의로 끼워 넣지 말고 에디터에서 연결하세요.
 
 제작 데이터 루트는 `config/dochi_rpg_maker`입니다. 트레이너 문서, 퀘스트 팩, `cobblemon/trainer_registry.json`, `cobblemon/trainer_registry.initialized`를 함께 백업하고 플레이어 진행도가 있는 월드도 보관하세요.
+
+## 포켓몬 인도와 외부 퀘스트
+
+**Deliver Pokémon** 퀘스트 목표에서 필요한 종과 수량을 정하고, NPC 대화 선택지에 같은 이름의 액션을 추가해 해당 퀘스트와 목표를 고릅니다. 플레이어는 파티의 적합한 포켓몬을 고르고 확인합니다. 넘긴 포켓몬과 지닌 아이템은 파티에서 영구히 빠집니다. 테스트에는 보관할 필요가 없는 포켓몬을 사용하세요.
+
+Cobblemon Quests Reloaded나 FTB Quests를 설치했다면 DNPC 트레이너 승리를 목표로 사용할 수 있습니다. 먼저 트레이너에 안정적인 ID를 연결하고 퀘스트의 트레이너 선택기에서 같은 ID를 고릅니다. 실제 승리로 진행도가 오르는지 확인합니다.

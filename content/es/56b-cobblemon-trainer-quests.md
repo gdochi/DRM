@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Trainer Maratona Misiones de la Victoria
 section: trainer
 status: Proyecto
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creadores
 translationSource: en
 translationMethod: assisted
@@ -50,3 +50,9 @@ Ambos Editores de misiones actuales DRM crean misiones automáticas. Alcanzar el
 El tipo objetivo es `cobble_npc:trainer_victory`; los documentos hacen referencia a un estable `trainerKey`. Vincúlelo a través del editor en lugar de sustituir manualmente un ID legible en JSON.
 
 La creación de datos vive bajo `config/dochi_rpg_maker`. Copia de seguridad de los documentos del entrenador, paquetes de misiones, `cobblemon/trainer_registry.json` y `cobblemon/trainer_registry.initialized` juntos, además del mundo que contiene el progreso del jugador.
+
+## Entrega de Pokémon y misiones externas
+
+En la misión, elige **Deliver Pokémon** y fija la especie y cantidad. Añade la acción del mismo nombre a una respuesta de diálogo y elige esa misión y objetivo. El jugador selecciona un Pokémon apto del equipo y confirma. La entrega elimina para siempre al Pokémon y al objeto equipado. Usa un Pokémon prescindible en la prueba.
+
+Con Cobblemon Quests Reloaded o FTB Quests, usa un objetivo de victoria contra un entrenador DNPC. Vincula un ID estable al entrenador y selecciona el mismo ID en la misión. Gana un combate para comprobar el avance.

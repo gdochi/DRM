@@ -7,7 +7,7 @@ product: core-fabric
 category: 핵심 시스템
 section: teleporter
 status: 안정
-version: 0.3.1
+version: 0.3.4
 audience: 제작자 / 운영자
 tags:
   - teleporter
@@ -58,10 +58,14 @@ tags:
 
 ![Travel Presentation의 페이드 시간과 출발·도착 사운드 설정.](assets/media/guides/drm-031-neo1211/teleporter-presentation.png "출발과 도착 소리는 따로 고릅니다. 이동 전에 실행할 명령 등이 필요하면 목적지의 Commands 탭에서 실행 시점까지 정합니다.")
 
+### 유료 목적지 만들기
+
+**Cost**에서 목적지의 **Payment method**와 양의 정수 금액을 고릅니다. **Free**는 기존 목적지의 기본값입니다. 아이템, DRM 통화와 복수 권종 통화, 사용 가능한 경우 CobbleDollars를 선택할 수 있습니다. 플레이어는 목적지의 비용과 잔액을 확인한 뒤 이동합니다. 정상 결제는 이동 직전에 한 번 이루어지며 이동 실패 시 서버가 환불을 시도합니다. **GUI Maker**의 **Travel Cost**로 비용 표시를 편집할 수 있습니다.
+
 ## 저장하고 NPC에 연결하기
 
 1. 위쪽 **Save As**에 `guide_travel`처럼 새 이름을 넣습니다. 확장자를 붙이지 않아도 `guide_travel.json`으로 저장됩니다.
-2. 코어로 **DNPC 또는 CustomNPCs NPC**를 우클릭합니다.
+2. 코어를 들고 DNPC를 우클릭합니다. 이전 대상에서 지원하는 CustomNPCs 개체도 사용할 수 있습니다.
 3. **NPC Apply** 왼쪽의 **Teleporter JSON**을 고르고 가운데에서 내 파일을 선택합니다. 없으면 **Refresh**합니다.
 4. **Apply Teleporter**를 누른 뒤 오른쪽 적용 목록을 확인합니다.
 5. 양손을 비우고 NPC에게 말을 걸어 목적지를 고르고 이동합니다. 목록이 열리는지, 도착 좌표와 방향이 맞는지 각각 확인합니다.

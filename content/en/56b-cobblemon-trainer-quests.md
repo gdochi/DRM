@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Trainer Victory Quests
 section: trainer
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creators
 ---
 
@@ -48,3 +48,9 @@ Both current DRM Quest Editors author automatic quests. Reaching the required wi
 The objective type is `cobble_npc:trainer_victory`; documents reference a stable `trainerKey`. Link it through the editor instead of manually substituting a readable ID in JSON.
 
 Authoring data lives under `config/dochi_rpg_maker`. Back up trainer documents, quest packs, `cobblemon/trainer_registry.json`, and `cobblemon/trainer_registry.initialized` together, plus the world containing player progress.
+
+## Pokémon hand-in and external quests
+
+In a quest, choose **Deliver Pokémon** and set the species and amount. On a dialogue choice, add the action with the same name and select that quest and objective. Players choose a matching party member and confirm. Handing it over permanently removes the Pokémon and its held item from their party. Use an expendable Pokémon for testing.
+
+With Cobblemon Quests Reloaded or FTB Quests installed, use a DNPC trainer victory objective. Bind a stable ID on the trainer, then select the same ID in the quest's trainer picker. Verify progress by winning a battle.

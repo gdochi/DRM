@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: NPC Core setup
 section: setup
 status: Guide
-version: 0.1.3
+version: 0.1.6
 audience: Creators / server operators
 ---
 
@@ -56,3 +56,6 @@ For repeated use, [save a template](#dochi-npc-core/npc-core-templates).
 - [Work and rest schedules](#dochi-npc-core/npc-core-schedules)
 - [Cooking and food delivery](#dochi-npc-core/npc-core-cooking)
 - [DRM conversations, shops and other mods](#dochi-npc-core/npc-core-files)
+
+- [Names and poses](#dochi-npc-core/npc-core-names-poses)
+- [Beekeeping, fishing and unloaded schedules](#dochi-npc-core/npc-core-nature-travel)

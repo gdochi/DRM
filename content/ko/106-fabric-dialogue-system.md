@@ -7,7 +7,7 @@ product: core-fabric
 category: 다이얼로그 에디터
 section: dialogue-editor
 status: 안정
-version: 0.3.1
+version: 0.3.4
 audience: 대화 제작자
 tags:
   - dialogue
@@ -106,3 +106,9 @@ NPC가 없다면 [DNPC 시작하기](#dochi-npc-core/npc-core-setup)에서 먼�
 대사와 선택지는 이 에디터에서, 창의 모양은 [GUI Maker](#core-fabric/gui-system)에서 만듭니다. 처음에는 기본 창으로 대화를 완성하고, 나중에 원하는 GUI를 연결해도 됩니다.
 
 저장한 대화는 `config/dochi_rpg_maker/dialogue_sets/<세트 이름>/`에 있습니다. 다른 서버로 옮길 때는 세트 폴더 전체를 복사합니다.
+
+## 대화 노드 하나에 다른 GUI 쓰기
+
+**GUI** 위쪽에서 대화 세트의 기본 레이아웃을 고릅니다. 다른 모양이 필요한 일반 노드를 왼쪽에서 선택하고 **Use a separate GUI for this node**를 켭니다. 아래 🔍에서 그 노드의 레이아웃을 찾고, 상단 경로에서 폴더를 연 뒤 현재 폴더 안에서 검색합니다. 대화 세트를 저장·적용한 뒤 플레이어가 이 노드로 넘어갈 때 바뀌는지 확인합니다. 선택한 레이아웃이 비어 있거나 쓸 수 없으면 세트 GUI를 사용합니다. 진입 후 화면이 그대로라면 저장한 파일이 대화용 레이아웃인지 확인하고, NPC에 새 대화 세트를 연결했는지 확인합니다.
+
+![일반 대화 노드의 GUI 탭에서 별도 레이아웃을 켭니다.](assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4 "DRM 0.3.4 / NeoForge 1.21.1, 영문 UI. 별도 GUI를 켜면 노드 전용 파일 선택기가 나타납니다.")

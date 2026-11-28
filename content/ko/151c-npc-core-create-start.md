@@ -7,9 +7,11 @@ product: dochi-npc-core
 category: Create 연계
 section: editor
 status: 사용 안내
-version: 0.1.3
+version: 0.1.6
 audience: NPC 제작자 / 서버 운영자
 ---
+
+[양봉·낚시와 청크 밖 일정](#dochi-npc-core/npc-core-nature-travel)
 
 ## 무엇을 만들 수 있나요?
 
@@ -23,6 +25,8 @@ DNPC는 Create 장치 옆으로 걸어가 손으로 크랭크와 밸브를 조�
 | 사포 연마, 주소 소포 배송, 주문 창구 | Sandpaper Polishing / Addressed Parcel Delivery / Stock Ticker Attendance | [연마·배송·주문 창구](#dochi-npc-core/npc-core-create-logistics) |
 | 실제 기계에 재료 투입·완성품 회수, 부족분 주문 | Factory Process / Material Ordering | [공장 가공과 자재 주문](#dochi-npc-core/npc-core-create-factory) |
 | 재고·신호·액체·속도에 따라 조작, 설비 순회 점검 | Conditional Machine Operation / Factory Inspection | [조건 제어와 설비 점검](#dochi-npc-core/npc-core-create-control) |
+
+Fabric 26.3에서 **Create Fly 6.0.9-1**을 쓸 때는 **Fabric Loader 0.19.5** 조합을 사용합니다. DNPC의 전체 Fabric 환경에 적용되는 버전 안내는 아닙니다.
 
 ## 설치와 촬영 환경
 

@@ -7,13 +7,15 @@ product: drm-cobblemon-editor
 category: Battle Presentation Maker
 section: presentation
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Battle presentation creators
 tags:
   - presentation
   - editor
   - workflow
 ---
+
+On Fabric 1.21.1, Battle Presentation can preview and play supported BBS models. GeckoLib and BBS use model animations. Use Steve or Alex for humanoid part pose controls.
 
 ## Edit the scene at a specific time
 

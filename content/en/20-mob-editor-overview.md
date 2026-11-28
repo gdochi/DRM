@@ -7,7 +7,7 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Beginners and combat creators
 tags:
   - battleworks
@@ -16,11 +16,14 @@ tags:
 
 ## Start with one readable melee attack
 
-BattleWorks **0.1.7** authors NPC attack timing, hitboxes, movement and boss phases. Use the matching Forge 1.20.1, Fabric / NeoForge 1.21.1, or separate Fabric / NeoForge 26.3 build.
+BattleWorks **0.1.9** authors NPC attack timing, hitboxes, movement and boss phases. Use the matching Forge 1.20.1, Fabric / NeoForge 1.21.1, or separate Fabric / NeoForge 26.3 build.
 
-**DRM is optional.** You can open the editors with the BattleWorks Wand and author files without an NPC. To execute a fight, prepare a supported actor such as DNPC. CustomNPCs remains optional on the older targets; it is excluded on 26.3 and later.
+**DRM is optional.** Use the BattleWorks Wand to open the editors. To test combat, summon a built-in mob or attach a combat file to a supported NPC such as DNPC. CustomNPCs integration is optional on older supported targets. Use DNPC on 26.3 or later.
 
 Start with [Simple edit and attack recipes](#mob-editor/battleworks-authoring), or follow the longer first-attack exercise below. A basic humanoid swing and BattleWorks hitbox need no external spell or animation mod.
+
+- [Summon mobs and build presets](#mob-editor/battleworks-mob-presets)
+- [Hit regions and breakable parts](#mob-editor/battleworks-hit-regions)
 
 ## Follow this learning path
 
@@ -48,7 +51,7 @@ Use **Pattern Workbench** for the sequence, **Hitbox Library** for damage geomet
 | NPC name, base health, equipment, relationships, drops and respawn | The actor's own editor, such as DNPC |
 | Actor appearance and model | DNPC Appearance & Model or the installed model provider; DRM NPC Basic when using DRM models |
 | Patterns, hitboxes, combat timing, movement and phases | BattleWorks |
-| Reusable visual particle files | Particle Maker in the standalone selector or DRM's Visual category |
+| Reusable visual particle files | Particle Maker under BattleWorks |
 | DRM popups and dialogue presentation | DRM and its popup/GUI tools |
 
 Imported documents may enable npcStats to override selected combat attributes. Inspect those overrides if applying a boss file unexpectedly changes health or movement.

@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: 트레이너와 포켓몬 NPC를 만드는 제작자
 tags:
   - trainer
@@ -83,4 +83,4 @@ tags:
 
 **Save As**로 내 프로필을 저장한 뒤 NPC에 처음 연결할 때는 [NPC Apply](#drm-cobblemon-editor/cobblemon-editor-setup)를 진행합니다. 개발 중인 화면의 탭 배열과 다를 수 있으므로 위 영상에서는 **Basic**의 스위치를 찾으세요.
 
-배지 보상은 [배지·트로피](#drm-cobblemon-editor/cobblemon-badges), 기존 RCT 데이터의 변환은 [RCT → DNPC](#drm-cobblemon-editor/cobblemon-rct-conversion)에서 이어집니다.
+배지 보상은 [배지·트로피](#drm-cobblemon-editor/cobblemon-badges), RCT 트레이너와의 번호 교환은 [코블폰](#drm-cobblemon-editor/cobblemon-phone)을 참고하세요.

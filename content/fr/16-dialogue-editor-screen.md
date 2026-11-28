@@ -7,7 +7,7 @@ product: core
 category: Dialogue Editor
 section: dialogue-editor
 status: Guide
-version: 0.3.1
+version: 0.3.4
 audience: Créateurs de dialogue
 translationSource: en
 translationMethod: assisted
@@ -63,3 +63,9 @@ Sélectionnez des nœuds avec **Shift+Click** ou une sélection par glisser-dép
 Faites glisser les lignes de nœud, de route, de choix, de condition et d'action prises en charge pour les réorganiser. Une ligne sélectionnée en bleu est l'élément en cours d'édition ; les cases à cocher marquent les éléments pour les opérations en bloc. **Delete** supprime les éléments cochés, y compris les lignes cochées en dehors de la zone visible.
 
 Créer des produits en [NPC Shop](#core/shop-system), les types d’argent en [Currency Editor](#core/currency-editor), et la mise en page de la fenêtre de dialogue en [GUI Maker](#core/gui-system).
+
+## Donner à un nœud de dialogue sa propre disposition
+
+Réglez la disposition commune en haut de **GUI**. Choisissez un nœud ordinaire à gauche et activez **Use a separate GUI for this node**. Ouvrez la loupe en dessous, naviguez via le chemin et cherchez la disposition dans le dossier courant. Enregistrez et appliquez le dialogue, puis visitez ce nœud côté joueur. Si la disposition est absente ou inutilisable, DRM reprend celle de l’ensemble. Si l’écran ne change pas, vérifiez que le fichier est une disposition de dialogue et que le PNJ utilise l’ensemble mis à jour.
+
+![Activez une disposition par nœud ordinaire dans l’onglet GUI.](assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4 "DRM 0.3.4 / NeoForge 1.21.1, interface en anglais. L’option affiche le sélecteur de fichier propre au nœud.")

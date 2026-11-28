@@ -7,7 +7,7 @@ product: core-fabric
 category: Core Systems
 section: teleporter
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Creators / Operators
 tags:
   - teleporter
@@ -58,10 +58,14 @@ In **Travel Presentation**, **Fade out / Fade in** set the darkening and return 
 
 ![Travel Presentation with fade durations and separate departure and arrival sounds.](assets/media/guides/drm-031-neo1211/teleporter-presentation.png "Choose each sound separately. If a destination also runs commands, configure their timing in its Commands tab.")
 
+### Set a destination fare
+
+In **Cost**, choose a destination's **Payment method** and a positive whole amount. **Free** is the default for existing destinations. Choose an item, DRM currency or custom denominations, or CobbleDollars when available. Players review the destination cost and their balance. The server charges once before travel and attempts a refund if travel fails. **Travel Cost** in **GUI Maker** controls the cost display.
+
 ## Save and connect the NPC
 
 1. **Save As** a new name such as `guide_travel`. The editor adds the extension and saves `guide_travel.json`.
-2. Right-click a **DNPC or CustomNPCs NPC** with the core.
+2. Right-click a DNPC with the core. A CustomNPCs actor is also an option on older targets that support it.
 3. In **NPC Apply**, choose **Teleporter JSON** on the left and your file in the middle. Use **Refresh** if needed.
 4. Click **Apply Teleporter** and check the applied list on the right.
 5. Interact with both hands empty, select a destination and travel. Check opening the list, arrival coordinates and facing separately.

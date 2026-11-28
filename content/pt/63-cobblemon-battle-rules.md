@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Estável
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Criadores configurando regras de batalha do treinador
 tags:
   - battle-rules
@@ -82,9 +82,9 @@ O servidor verifica novamente itens de saco de batalha, revive e captura itens a
 
 ![Tela de itens com seleção e Adicionar controles.](assets/media/guides/cobble-029-neo1211/cobble-battle-rules-items.png "Procure à direita, verifique as entradas e, em seguida, adicione. Adicionar (0) significa que nada está selecionado; a lista proibida no centro também está vazia. Permitir itens de batalha é separado de proibições individuais.")
 
-## Lendário Pokémon
+## Categorias permitidas nas equipes
 
-Quando o Legendary Pokémon está desativado, o servidor verifica as duas equipes participantes antes da inicialização e recusa a batalha se uma estiver presente. Isso segue a classificação de Cobblemon `isLegendary()`; não é uma regra separada que inclui automaticamente todos os Míticos Pokémon.
+Em **Battle Rules**, selecione as categorias permitidas, como lendários, míticos, Ultra Beasts e Paradox. **Common** define as regras compartilhadas. Rodadas com regras próprias usam seus próprios ajustes. Confira as duas equipes ao testar uma restrição.
 
 ## Leads
 

@@ -7,7 +7,7 @@ product: core
 category: Dialogue Editor
 section: dialogue-editor
 status: Guia
-version: 0.3.1
+version: 0.3.4
 audience: Criadores de diálogos
 tags:
   - condition
@@ -21,6 +21,8 @@ translationMethod: assisted
 Abra um nó de diálogo geral **Choices** e selecione uma escolha. **Label** é o texto do botão, **Condition list** controla a visibilidade e **Choice actions** é executado quando é clicado.
 
 "Não recebeu o presente" é uma condição. "Dê maçãs e registre a reivindicação" é uma sequência de ação. Uma condição por si só não concede nada, uma concessão sem uma verificação de reivindicação pode ser repetida.
+
+Na condição **Quest Objective**, escolha primeiro a missão e depois um objetivo definido nela. Confira seu ID se os nomes forem parecidos. Se o objetivo não existir ou tiver sido removido, a condição falha. Use uma condição de missão separada para verificar a conclusão da missão inteira.
 
 ## Carregar um exemplo de recompensa em Forge
 

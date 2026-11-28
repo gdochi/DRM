@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Stable
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creators configuring trainer battle rules
 tags:
   - battle-rules
@@ -80,9 +80,9 @@ The server rechecks battle bag items, revives, and capture items before consumpt
 
 ![Items screen with selection and Add controls.](assets/media/guides/cobble-029-neo1211/cobble-battle-rules-items.png "Search on the right, check entries, then Add. Add (0) means nothing is selected; the banned list in the center is also empty. Allow battle items is separate from individual bans.")
 
-## Legendary Pokémon
+## Allowed party categories
 
-When Legendary Pokémon are disabled, the server checks both participating parties before startup and refuses the battle if one is present. This follows Cobblemon's `isLegendary()` classification; it is not a separate rule that automatically includes every Mythical Pokémon.
+In **Battle Rules**, choose which Pokémon categories are allowed, including Legendary, Mythical, Ultra Beast and Paradox. **Common** defines the shared rules. A round with its own rules uses those settings. Check both parties when testing a restricted battle.
 
 ## Leads
 

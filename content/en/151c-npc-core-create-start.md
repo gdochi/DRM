@@ -7,9 +7,11 @@ product: dochi-npc-core
 category: Create integration
 section: editor
 status: Guide
-version: 0.1.3
+version: 0.1.6
 audience: Creators / server operators
 ---
+
+[Beekeeping, fishing and unloaded schedules](#dochi-npc-core/npc-core-nature-travel)
 
 ## Choose a job
 
@@ -23,6 +25,8 @@ DNPC schedules decide when and where an NPC works. Create owns the actual rotati
 | Polish, deliver parcels or attend a counter | Sandpaper Polishing / Addressed Parcel Delivery / Stock Ticker Attendance | [Logistics](#dochi-npc-core/npc-core-create-logistics) |
 | Supply machines and order missing materials | Factory Process / Material Ordering | [Factory processing](#dochi-npc-core/npc-core-create-factory) |
 | Respond to sensors and inspect equipment | Conditional Machine Operation / Factory Inspection | [Control and inspection](#dochi-npc-core/npc-core-create-control) |
+
+For **Create Fly 6.0.9-1** on Fabric 26.3, use **Fabric Loader 0.19.5**. This pairing applies to that Create Fly build.
 
 ## Installation and video scope
 

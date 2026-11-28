@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Proyecto
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Cobblemon no hay comentarios
 tags:
   - trainer
@@ -85,4 +85,4 @@ Este vídeo usa el **JAR publicado 0.2.9**. Selecciona un Pokémon en **Pokemon 
 
 Usa **Save As** y después [NPC Apply](#drm-cobblemon-editor/cobblemon-editor-setup) para el primer vínculo. Las pantallas en desarrollo pueden diferir; el botón del vídeo está en **Basic**.
 
-Continúa con [medallas y trofeos](#drm-cobblemon-editor/cobblemon-badges) o [conversión RCT → DNPC](#drm-cobblemon-editor/cobblemon-rct-conversion).
+Consulta [recompensas de medallas y trofeos](#drm-cobblemon-editor/cobblemon-badges) o [Cobblephone](#drm-cobblemon-editor/cobblemon-phone) para intercambiar números con un entrenador RCT.

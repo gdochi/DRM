@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Clones y Dueñas
 section: world-tools
 status: Guía de uso
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creadores que reutilizan NPCs de batalla
 tags:
   - clone-library
@@ -15,6 +15,8 @@ tags:
 translationSource: en
 translationMethod: assisted
 ---
+
+Esta guía trata los clones y el generador DRM existente. Para encuentros en hierba y el bloque independiente, consulta [Crea encuentros en hierba con DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner).
 
 ## Guardar un entrenador terminado para su reutilización
 

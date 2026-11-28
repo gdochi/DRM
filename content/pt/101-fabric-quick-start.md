@@ -7,7 +7,7 @@ product: core-fabric
 category: Primeiros passos
 section: getting-started
 status: Estável
-version: 0.3.1
+version: 0.3.4
 audience: Usuários pela primeira vez
 tags:
   - quick-start
@@ -33,6 +33,8 @@ Ainda precisa criar um NPC? Siga [Criar um NPC](#dochi-npc-core/npc-core-setup).
 ![Seletor de editores do DRM, com Dialogue Editor selecionado e Use Default à direita.](assets/media/guides/drm-031-neo1211/editor-selector.png "DRM 0.3.1 em NeoForge 1.21.1, em inglês. Crie os diálogos no Dialogue Editor e configure os produtos da loja no NPC Shop.")
 
 Para criar os primeiros nós e opções, siga [o guia ilustrado de diálogo](#core-fabric/dialogue-system). O guia mostra como escrever a fala, conectar a resposta, usar Save As e testar o diálogo no NPC.
+
+O seletor agrupa os editores registrados pelo mod responsável. Ele mostra o prefixo **Dochi** como **D**, mas a busca aceita o nome completo. No seletor de arquivos, use a barra de caminho para navegar e pesquisar na pasta atual. [Bancos e depósitos a prazo](#core-fabric/bank-editor) · [Destinos e tarifas de viagem](#core-fabric/teleporter)
 
 ## Escolha o que você quer fazer
 

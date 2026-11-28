@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: NPC Core 설치와 시작
 section: setup
 status: 사용 안내
-version: 0.1.3
+version: 0.1.6
 audience: 제작자 / 서버 운영자
 ---
 
@@ -56,3 +56,6 @@ DNPC만으로 NPC를 만들고 꾸미고 일을 시킬 수 있습니다. 대화�
 - [낮에는 일하고 밤에는 쉬는 시간표](#dochi-npc-core/npc-core-schedules)
 - [음식을 만들고 보관함에 넣기](#dochi-npc-core/npc-core-cooking)
 - [DRM 대화·상점과 다른 모드 연결](#dochi-npc-core/npc-core-files)
+
+- [이름·포즈 설정](#dochi-npc-core/npc-core-names-poses)
+- [양봉·낚시와 청크 밖 일정](#dochi-npc-core/npc-core-nature-travel)

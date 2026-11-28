@@ -7,7 +7,7 @@ product: core
 category: 커런시 에디터
 section: currency-editor
 status: 안정
-version: 0.3.1
+version: 0.3.4
 audience: 제작자 / 운영자
 tags:
   - currency
@@ -30,6 +30,8 @@ tags:
 **Physical currency**에서 실물 화폐를 설정합니다. 한 개의 가치를 `10`으로 정했다면 그 아이템 한 개가 화폐 10에 해당합니다. 상점 상품의 판매 수량과 혼동하지 마세요.
 
 ![Currency Editor의 Physical currency 화면. 실물 아이템의 이름과 ID, 한 개의 가치를 정하는 설정이 보입니다.](assets/media/guides/drm-031-forge1201/currency-physical.png "지갑의 잔액과 인벤토리의 실물 화폐는 구분해서 설정합니다. 사용할 결제 방식은 상점에서도 확인합니다.")
+
+상점·텔레포터·은행에서 복수 권종을 받으려면 **Currency Editor**에서 권종 아이템과 기본 단위당 가치를 정의하고 저장합니다. 각 용도의 결제 창에서 그 통화 시스템을 고르면 서버가 지불과 거스름돈을 처리합니다. 같은 수량이어도 선택한 통화 시스템에 따라 가치가 달라지므로 값과 잔돈을 소액으로 시험합니다. [은행의 공용 통화 선택](#core/bank-editor)
 
 ## 화폐가 쓰이는 곳
 

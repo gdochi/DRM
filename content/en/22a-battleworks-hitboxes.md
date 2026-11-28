@@ -7,12 +7,14 @@ product: mob-editor
 section: authoring
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Beginners and combat creators
 tags:
   - battleworks
   - combat
 ---
+
+[Hit regions and breakable parts](#mob-editor/battleworks-hit-regions)
 
 ## A hitbox is the space tested for damage
 

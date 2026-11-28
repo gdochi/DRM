@@ -7,7 +7,7 @@ product: core-fabric
 category: Systèmes centraux
 section: currency-editor
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Créateurs / Opérateurs
 tags:
   - currency
@@ -39,6 +39,8 @@ Ouvrez **Convert items on pickup → Item Prices → Add Item** et recherchez `m
 Ouvrez **Physical currency** pour configurer un élément de devise. Une valeur de `10` signifie qu’un article représente dix unités de cette monnaie; il est distinct du nombre de produits vendus par un magasin.
 
 ![Currency Editor page de devise physique avec un nom, une identité et une valeur par élément.](assets/media/guides/drm-031-neo1211/currency-physical.png "Configurez le solde du portefeuille et la devise transportée séparément, puis vérifiez le mode de paiement utilisé par la boutique.")
+
+Pour accepter plusieurs coupures en boutique, dans un téléporteur ou à la banque, renseignez l’objet et la valeur de base de chacune dans **Currency Editor**, puis enregistrez. Choisissez ce système dans les réglages de paiement. Le serveur gère le règlement et le rendu. Vérifiez les valeurs et le rendu sur un petit montant. [Devises bancaires partagées](#core-fabric/bank-editor)
 
 ## Où la monnaie est utilisée
 

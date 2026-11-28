@@ -1,5 +1,5 @@
 ---
-title: RCT 트레이너를 DNPC로 바꾸기
+title: 예전 RCT 변환 절차 (0.2.9)
 slug: cobblemon-rct-conversion
 order: 582
 product: drm-cobblemon-editor
@@ -9,6 +9,8 @@ status: 사용법
 version: Fabric / NeoForge 0.2.9
 description: 원래 RCT AI를 유지하거나 DRM AI로 변환하고, 생성·교체·프로필 저장을 구분합니다.
 ---
+
+0.3.2에서는 Trainer Editor의 RCT 가져오기와 DNPC 변환 기능이 제거됐습니다. 기존에 저장한 DCE 트레이너 프로필은 계속 사용할 수 있습니다. 기존 RCT 개체의 연락처와 재대결 안내는 [코블폰](#drm-cobblemon-editor/cobblemon-phone)을 사용합니다. 아래는 0.2.9 환경의 기록입니다.
 
 ## 무엇을 바꾸는 기능인가요?
 Cobblemon Editor 0.2.9는 서버에서 활성화한 **Radical Cobblemon Trainers** 트레이너 데이터를 읽어 DNPC 트레이너나 편집 가능한 프로필로 바꿉니다. 일반 트레이너 제작에는 RCT가 필요하지 않습니다. 원래 RCT 전투 AI를 유지하는 방식에는 호환되는 RCT API가 필요하고, DNPC 개체 생성·교체에는 DNPC도 설치해야 합니다.

@@ -3890,6 +3890,235 @@
       "locale": "en_us",
       "width": 960,
       "height": 540
+    },
+    "assets/media/guides/four-mods-20261129/battleworks-mob-presets.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 810,
+      "poster": "assets/media/guides/four-mods-20261129/battleworks-mob-presets.png",
+      "webm": "assets/media/guides/four-mods-20261129/battleworks-mob-presets.webm",
+      "durationMs": 9800
+    },
+    "assets/media/guides/four-mods-20261129/battleworks-mob-presets.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 810
+    },
+    "assets/media/guides/four-mods-20261129/battleworks-tendril-break.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/battleworks-tendril-break.png",
+      "webm": "assets/media/guides/four-mods-20261129/battleworks-tendril-break.webm",
+      "durationMs": 8710
+    },
+    "assets/media/guides/four-mods-20261129/battleworks-tendril-break.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/battleworks-practice-damage.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/battleworks-practice-damage.png",
+      "webm": "assets/media/guides/four-mods-20261129/battleworks-practice-damage.webm",
+      "durationMs": 15650
+    },
+    "assets/media/guides/four-mods-20261129/battleworks-practice-damage.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dnpc-appearance.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/dnpc-appearance.png",
+      "webm": "assets/media/guides/four-mods-20261129/dnpc-appearance.webm",
+      "durationMs": 10200
+    },
+    "assets/media/guides/four-mods-20261129/dnpc-appearance.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dnpc-pose-picker.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/dnpc-pose-picker.png",
+      "webm": "assets/media/guides/four-mods-20261129/dnpc-pose-picker.webm",
+      "durationMs": 14550
+    },
+    "assets/media/guides/four-mods-20261129/dnpc-pose-picker.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/drm-bank-editor.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/drm-bank-editor.png",
+      "webm": "assets/media/guides/four-mods-20261129/drm-bank-editor.webm",
+      "durationMs": 12200
+    },
+    "assets/media/guides/four-mods-20261129/drm-bank-editor.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.png",
+      "webm": "assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.webm",
+      "durationMs": 13400
+    },
+    "assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/dce-standalone-menu.png",
+      "webm": "assets/media/guides/four-mods-20261129/dce-standalone-menu.webm",
+      "durationMs": 10300
+    },
+    "assets/media/guides/four-mods-20261129/dce-standalone-menu.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dce-cobblephone.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/dce-cobblephone.png",
+      "webm": "assets/media/guides/four-mods-20261129/dce-cobblephone.webm",
+      "durationMs": 10100
+    },
+    "assets/media/guides/four-mods-20261129/dce-cobblephone.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dce-spawner-encounter.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/dce-spawner-encounter.png",
+      "webm": "assets/media/guides/four-mods-20261129/dce-spawner-encounter.webm",
+      "durationMs": 10450
+    },
+    "assets/media/guides/four-mods-20261129/dce-spawner-encounter.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dce-wild-encounter.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/four-mods-20261129/dce-wild-encounter.png",
+      "webm": "assets/media/guides/four-mods-20261129/dce-wild-encounter.webm",
+      "durationMs": 9000
+    },
+    "assets/media/guides/four-mods-20261129/dce-wild-encounter.png": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dce-wild-hud.png": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1184,
+      "height": 704
+    },
+    "assets/media/guides/four-mods-20261129/dce-pokeball-editor.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/four-mods-20261129/dnpc-beekeeper.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 1000
+    },
+    "assets/media/guides/four-mods-20261129/dnpc-fisher.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 1000
+    },
+    "assets/media/guides/four-mods-20261129/drm-player-bank-quote.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 1000
+    },
+    "assets/media/guides/four-mods-20261129/dce-trainer-phone-settings.png": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 810
     }
   }
 }

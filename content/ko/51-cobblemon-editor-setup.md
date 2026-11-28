@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: 설치
 section: setup
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: 서버 운영자와 처음 설치하는 제작자
 tags:
   - setup
@@ -15,23 +15,20 @@ tags:
   - npc
 ---
 
-## 준비할 모드
+## DCE 0.3.2 설치와 독립 실행
 
-| 항목 | 버전·선택 |
-| --- | --- |
-| Minecraft | 1.21.1 / Java 21 |
-| 로더 | Fabric 또는 NeoForge |
-| DRM Core | 같은 로더용. 이 안내는 0.3.1로 실행 확인 |
-| Cobblemon | 이 안내는 1.8.4로 실행 확인 |
-| Cobblemon Editor | 해당 로더의 0.2.9 |
-| NPC | DNPC 또는 CustomNPCs |
+Minecraft **1.21.1 / Java 21**에서 같은 로더용 **DCE**와 **Cobblemon**을 설치합니다. Fabric은 설치한 모드가 요구하는 Fabric API를 준비하고, 설정 화면을 열려면 Mod Menu를 설치합니다. NeoForge에서는 내장 모드 목록에서 DCE 설정을 엽니다. 멀티플레이는 서버와 클라이언트의 로더 및 모드를 맞춥니다.
 
-서버와 클라이언트에 같은 로더의 파일을 설치합니다. Fabric에서는 DRM·Cobblemon이 요구하는 Fabric Loader와 Fabric API도 준비합니다.
+운영자 또는 크리에이티브에서 `/dce`를 실행하거나 크리에이티브 탭의 **DCE Core**(`dochi_cobblemon_editor:dce_core`)를 사용합니다. DCE에는 전용 코어가 들어 있습니다. 기존 DRM 스포너·아이템과 DRM을 통한 DNPC 연결에는 해당 모드를 함께 설치합니다.
+
+코블몬 내장 트레이너는 DCE Core로 우클릭하거나 `/dce editor <target>`으로 직접 엽니다. DRM을 설치했다면 DRM Core도 사용할 수 있습니다. 수정한 파티와 규칙은 상단 **Apply**로 대상에게 적용한 뒤 시험합니다. 아래 실습은 DRM과 DNPC를 연결하는 경우입니다.
+
+![게임에서 dce 명령으로 DCE의 편집기 선택기를 엽니다.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, 영문 UI. DCE 코어의 편집기 선택 화면입니다.")
 
 ## 첫 트레이너 만들기
 
 1. NPC 한 명을 배치합니다. NPC가 없다면 [DNPC 시작](#dochi-npc-core/npc-core-setup)을 먼저 봅니다.
-2. **Dochi RPG Maker Core**로 허공을 우클릭하고 **Add-on → Cobblemon Editor**를 엽니다.
+2. DCE Core를 허공에 사용한 뒤 선택기에서 **Trainer Editor**를 엽니다.
 3. 기본 파티에서 시작하거나 **Create New**로 새 문서를 만듭니다. **Battle Config → General**에서 **Trainer Battle**을 켜고 **Battle type → vs Trainer**로 둡니다.
 4. **Pokemon Party**에서 포켓몬 한 마리와 레벨을 정합니다.
 5. 첫 배틀은 **Singles**, 시작 방식은 **Interaction**으로 둡니다.
@@ -57,7 +54,7 @@ tags:
 
 | 상황 | 확인 |
 | --- | --- |
-| 에디터가 안 보임 | DRM·Cobblemon·애드온이 같은 로더로 설치되어 있는지 |
+| 에디터가 안 보임 | DCE와 Cobblemon의 로더가 일치하는지 확인하고 /dce 실행 |
 | NPC가 반응하지 않음 | Trainer가 활성화되어 있는지, Apply했는지, 양손을 비웠는지 |
 | 대화나 상점이 먼저 열림 | 해당 대화에서 go_battle로 연결하거나 다른 NPC에 적용 |
 | 플레이어 파티 오류 | 싸울 수 있는 포켓몬이 파티에 있는지 |

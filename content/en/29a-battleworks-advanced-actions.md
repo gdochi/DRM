@@ -7,7 +7,7 @@ product: mob-editor
 section: combat
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Beginners and combat creators
 tags:
   - battleworks
@@ -72,6 +72,8 @@ Random Ring and Random Box choose random locations. Safe searches nearby heights
 Not every registered mod entity supports generic creation. Use a real Skill integration first for complex external spells.
 
 ![Default snowball in Spawn Projectile / Construct.](assets/media/guides/battleworks-016-neo1211/battleworks-projectile.png "BattleWorks 0.1.6 / NeoForge 1.21.1. Added through + Action → Skills / Projectiles. This example is placed in Windup; select Action before adding it if that is the intended firing stage.")
+
+Since 0.1.8, the magnifiers in **Spawn Projectile / Construct** can search for an entity ID, item appearance or projectile group. Set the spawn point with caster offsets or a position ID saved earlier. Blank yaw and pitch use the caster's direction. Pick the same group in **Release Projectile Group** to launch the waiting projectiles together.
 
 ## 4. Release a held group
 

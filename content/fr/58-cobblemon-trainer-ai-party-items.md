@@ -7,13 +7,15 @@ product: drm-cobblemon-editor
 category: Premiers pas
 section: trainer
 status: Stable
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Créateurs / Opérateurs
 translationSource: en
 translationMethod: assisted
 ---
 
 ## Trouver l'IA, la génération d'équipe et les articles
+
+L’IA stratégique des versions 0.3.1–0.3.2 compare les capacités météorologiques, les changements et les talents après la Méga-Évolution. En Duo, elle évalue les dégâts de Séisme aux alliés et la probabilité de réussite d’Abri. Testez avec les mêmes équipes et vérifiez météo, talents, PV et positions.
 
 Sélectionnez un tour en **Battle Config → Rounds**, puis cliquez sur la valeur à côté de **AI skill**; il est indiqué Avancé dans cet exemple. Auteur de son équipe et sac de combat pour le même tour. Les écrans utilisent **0.2.9 / NeoForge 1.21.1, l'interface utilisateur anglaise**.
 

@@ -7,7 +7,7 @@ product: core
 category: Core Systems
 section: currency-editor
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Creators / Operators
 tags:
   - currency
@@ -30,6 +30,8 @@ Open **Currency Editor** from the core's editor selector. The following English 
 Open **Physical currency** to configure a currency item. A value of `10` means one item represents ten units of that currency; it is separate from the number of products sold by a shop.
 
 ![Currency Editor's Physical currency page with an item name, identity and value per item.](assets/media/guides/drm-031-forge1201/currency-physical.png "Configure the wallet balance and carried currency separately, then check which payment method the shop uses.")
+
+To accept multiple denominations in a shop, teleporter or bank, define the item and base-unit value of each denomination in **Currency Editor** and save it. Choose that currency system in the payment settings. The server handles payment and change. Try a small amount to verify values and change. [Shared bank currencies](#core/bank-editor)
 
 ## Where Currency Is Used
 

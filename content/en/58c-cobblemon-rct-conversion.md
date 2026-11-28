@@ -1,5 +1,5 @@
 ---
-title: Convert RCT Trainers to DNPC
+title: Legacy RCT conversion (0.2.9)
 slug: cobblemon-rct-conversion
 order: 582
 product: drm-cobblemon-editor
@@ -9,6 +9,8 @@ status: Usage guide
 version: Fabric / NeoForge 0.2.9
 description: Choose original RCT or DRM AI and distinguish creation, replacement and profile export.
 ---
+
+DCE 0.3.2 removed RCT import and DNPC conversion from Trainer Editor. Saved DCE trainer profiles remain usable. For contacts and rematches with the original RCT trainer, see [Cobblephone](#drm-cobblemon-editor/cobblemon-phone). The steps below document the 0.2.9 workflow.
 
 ## What does conversion do?
 Cobblemon Editor 0.2.9 reads the server's active **Radical Cobblemon Trainers** data and converts it to DNPC trainers or editable profiles. RCT is optional for ordinary trainer creation. Keeping its original battle AI requires a compatible RCT API; creating or replacing DNPC entities also requires DNPC.

@@ -7,7 +7,7 @@ product: core-fabric
 category: Core Systems
 section: dialogue-editor
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Script / data creators
 tags:
   - condition
@@ -19,6 +19,8 @@ tags:
 **Condition list** controls whether a choice is visible. **Choice actions** controls what clicking it does. “Has not received the gift” is a condition; “give apples and record the claim” is an action.
 
 Select a general node, open **Choices**, then select the choice on the left. **Label** on the right is the player's button text. The two tabs below edit conditions and actions separately.
+
+In a **Quest Objective** condition, select the quest first, then an objective defined in that quest. Check its ID if the objectives have similar names. A missing or removed objective fails the condition. Use a separate quest condition to check completion of the whole quest.
 
 ## Show it only before the gift is claimed
 

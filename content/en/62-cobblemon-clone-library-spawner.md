@@ -7,12 +7,14 @@ product: drm-cobblemon-editor
 category: Clones and Spawners
 section: world-tools
 status: Usage guide
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creators reusing battle NPCs
 tags:
   - clone-library
   - npc-spawner
 ---
+
+This guide covers clones and the existing DRM spawner. For grass encounters and the standalone block, see [Build grass encounters with DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner).
 
 ## Save a finished trainer for reuse
 

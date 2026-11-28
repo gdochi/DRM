@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: 개요
 section: overview
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: 코블몬 NPC와 관련 런타임을 제작하는 사용자
 tags:
   - cobblemon
@@ -15,15 +15,20 @@ tags:
   - overview
 ---
 
-## 0.2.9 새 기능과 따라 할 영상
-| 하고 싶은 일 | 안내 |
-| --- | --- |
-| 체육관 배지·트로피를 만들고 지급하기 | [배지 제작과 보유 조건](#drm-cobblemon-editor/cobblemon-badges) |
-| 획득 알림·배지함 선택 연출 꾸미기 | [배지 연출과 GUI](#drm-cobblemon-editor/cobblemon-badge-presentations) |
-| 기존 RCT 트레이너를 DNPC로 바꾸기 | [RCT 변환](#drm-cobblemon-editor/cobblemon-rct-conversion) |
-| Alpha 포켓몬과 능력치 정하기 | [파티 설정 영상](#drm-cobblemon-editor/cobblemon-trainer-editor) |
+## 새 기능으로 시작하기
 
-![샘플을 복사한 배지 세트의 이름을 바꾸고 서버에 저장하는 짧은 영상.](assets/media/guides/cobble-release-20261109/badge-create.mp4 "Cobblemon Editor 0.2.9 / NeoForge 1.21.1 영어 UI. 아래 배지 안내에서 기능 켜기·복사·보상 연결까지 따라 할 수 있습니다.")
+운영자 또는 크리에이티브에서 `/dce`를 실행하거나 크리에이티브 탭의 **DCE Core**(`dochi_cobblemon_editor:dce_core`)를 사용합니다. DCE에는 전용 코어가 들어 있습니다. 기존 DRM 스포너·아이템과 DRM을 통한 DNPC 연결에는 해당 모드를 함께 설치합니다.
+
+- [최신 설치 안내](#drm-cobblemon-editor/cobblemon-editor-setup)
+- [DCE 스포너로 풀숲 조우 만들기](#drm-cobblemon-editor/cobblemon-dce-spawner)
+- [코블폰 연락처와 통화](#drm-cobblemon-editor/cobblemon-phone)
+- [커스텀 포켓볼 만들기](#drm-cobblemon-editor/cobblemon-pokeball-editor)
+- [포켓몬 인도와 외부 퀘스트](#drm-cobblemon-editor/cobblemon-trainer-quests)
+- [AI와 배틀 규칙](#drm-cobblemon-editor/cobblemon-battle-rules)
+
+기존 자료 중 [배지 만들기](#drm-cobblemon-editor/cobblemon-badges)와 [획득 연출](#drm-cobblemon-editor/cobblemon-badge-presentations)은 각 기능 가이드에 있습니다.
+
+![게임에서 dce 명령으로 DCE의 편집기 선택기를 엽니다.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, 영문 UI. DCE 코어의 편집기 선택 화면입니다.")
 
 ## 어떤 NPC를 만들까요?
 
@@ -58,6 +63,8 @@ tags:
 
 처음 만든 역할은 각각 다른 NPC에 적용하면 어떤 화면이 열리는지 알기 쉽습니다.
 
-## 설치 환경
+## 지원 환경과 설치
 
-**Minecraft 1.21.1의 Fabric 또는 NeoForge**용입니다. DRM과 Cobblemon이 필요하며 NPC 역할에는 DNPC 또는 CustomNPCs를 사용합니다. [설치 표](#drm-cobblemon-editor/cobblemon-editor-setup)에서 필요한 버전을 확인하세요.
+Minecraft **1.21.1 / Java 21**에서 같은 로더용 **DCE**와 **Cobblemon**을 설치합니다. Fabric은 설치한 모드가 요구하는 Fabric API를 준비하고, 설정 화면을 열려면 Mod Menu를 설치합니다. NeoForge에서는 내장 모드 목록에서 DCE 설정을 엽니다. 멀티플레이는 서버와 클라이언트의 로더 및 모드를 맞춥니다.
+
+[최신 설치 안내](#drm-cobblemon-editor/cobblemon-editor-setup)

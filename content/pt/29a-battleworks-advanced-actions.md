@@ -7,7 +7,7 @@ product: mob-editor
 section: combat
 category: BattleWorks
 status: Guia
-version: 0.1.7
+version: 0.1.9
 audience: Iniciantes e criadores de combate
 tags:
   - battleworks
@@ -74,6 +74,8 @@ Anel Aleatório e Caixa Aleatória escolhem locais aleatórios. Buscas seguras n
 Nem todas as entidades mod registradas apoiam a criação genérica. Use uma verdadeira integração de habilidade primeiro para feitiços externos complexos.
 
 ![Bola de neve padrão em Spawn Projétil / Construção.](assets/media/guides/battleworks-016-neo1211/battleworks-projectile.png "BattleWorks 0.1.6 / NeoForge 1.21.1. Adicionado através de + Ação → Habilidades / Projéteis. Este exemplo é colocado em Windup; selecione Ação antes de adicioná-lo se esse for o estágio de disparo pretendido.")
+
+Desde a 0.1.8, as lupas de **Spawn Projectile / Construct** buscam ID de entidade, aparência de item ou grupo de projéteis. Defina a origem com deslocamentos do lançador ou um ID de posição salvo antes. Deixe yaw e pitch vazios para usar a direção do lançador. Escolha o mesmo grupo em **Release Projectile Group** para lançar os projéteis que aguardam.
 
 ## 4. Solte um grupo retido
 

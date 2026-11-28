@@ -7,12 +7,14 @@ product: mob-editor
 section: authoring
 category: BattleWorks
 status: 사용 안내
-version: 0.1.7
+version: 0.1.9
 audience: 입문자와 전투 콘텐츠 제작자
 tags:
   - battleworks
   - combat
 ---
+
+[부위 피격과 파괴 연출](#mob-editor/battleworks-hit-regions)
 
 ## 히트박스는 실제 피해를 검사하는 공간입니다
 

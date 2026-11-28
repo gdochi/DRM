@@ -7,7 +7,7 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: 사용 안내
-version: 0.1.7
+version: 0.1.9
 audience: 입문자와 전투 콘텐츠 제작자
 tags:
   - battleworks
@@ -17,11 +17,14 @@ tags:
 
 ## 먼저 무엇을 만들까요?
 
-BattleWorks **0.1.7**에서는 NPC 공격의 시간, 히트박스, 이동과 보스 페이즈를 만듭니다. Forge 1.20.1, Fabric / NeoForge 1.21.1, 별도 Fabric / NeoForge 26.3 빌드 중 환경에 맞는 파일을 사용하세요.
+BattleWorks **0.1.9**에서는 NPC 공격의 시간, 히트박스, 이동과 보스 페이즈를 만듭니다. Forge 1.20.1, Fabric / NeoForge 1.21.1, 별도 Fabric / NeoForge 26.3 빌드 중 환경에 맞는 파일을 사용하세요.
 
-**DRM은 선택 연동입니다.** 배틀워크스 완드로 편집기를 열어 NPC 없이 파일을 만들 수 있습니다. 실제 전투에는 DNPC 같은 지원 NPC가 필요합니다. 이전 버전의 CustomNPCs 연동은 선택 사항으로 유지되며, 26.3 이상에서는 지원하지 않습니다.
+**DRM은 선택 사항입니다.** BattleWorks Wand로 편집기를 엽니다. 전투를 시험하려면 내장 몹을 소환하거나 DNPC 같은 지원 NPC에 전투 파일을 붙입니다. CustomNPCs 연동은 지원하는 이전 대상에서 선택할 수 있습니다. 26.3 이상에서는 DNPC를 사용합니다.
 
 빠르게 시작하려면 [간단 편집과 공격 레시피](#mob-editor/battleworks-authoring)를, 값을 직접 배우려면 아래 첫 공격 실습을 따라가세요. 일반 인간형의 기본 팔 휘두르기와 히트박스에는 별도 마법·애니메이션 모드가 필요하지 않습니다.
+
+- [내장 몹 소환과 프리셋 제작](#mob-editor/battleworks-mob-presets)
+- [부위 피격과 파괴 연출](#mob-editor/battleworks-hit-regions)
 
 ## 처음 배우는 사람의 진행 순서
 
@@ -49,7 +52,7 @@ BattleWorks **0.1.7**에서는 NPC 공격의 시간, 히트박스, 이동과 보
 | 이름, 기본 체력, 장비, 관계, 드롭, 리스폰 | DNPC 등 해당 NPC의 편집기 |
 | 외형과 모델 | DNPC 외형 및 모델 또는 설치한 모델 제공자; DRM 모델은 DRM NPC Basic |
 | 패턴, 히트박스, 전투 시간, 이동, 페이즈 | BattleWorks |
-| 재사용하는 시각 효과 파일 | 단독 선택 화면의 Particle Maker 또는 DRM의 Visual |
+| 재사용하는 시각 효과 파일 | BattleWorks의 Particle Maker |
 | DRM 팝업과 대화 연출 | DRM의 팝업·GUI 도구 |
 
 가져온 문서가 npcStats를 켜 두었다면 일부 전투 능력치를 덮어쓸 수 있습니다. 보스 파일 적용 뒤 체력이나 이동이 달라지면 이 설정도 확인하세요.

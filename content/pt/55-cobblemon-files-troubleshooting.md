@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Operações
 section: operations
 status: Rascunho
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Operadores de servidor e editores de conteúdo
 tags:
   - paths
@@ -17,6 +17,9 @@ translationSource: en
 translationMethod: assisted
 ---
 
+Em Criativo ou como operador, execute `/dce` ou use **DCE Core** (`dochi_cobblemon_editor:dce_core`) na aba do Criativo. O DCE inclui seu próprio núcleo. Geradores e itens que pertencem ao DRM e a vinculação de DNPC via DRM usam os respectivos mods instalados.
+
+[Instalação atual](#drm-cobblemon-editor/cobblemon-editor-setup) · [Monte encontros na grama com DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Contatos e chamadas no Cobblephone](#drm-cobblemon-editor/cobblemon-phone)
 
 ## Verifique primeiro o arquivo salvo e a ligação NPC
 

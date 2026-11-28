@@ -7,7 +7,7 @@ product: core-fabric
 category: Sistemas de núcleo
 section: currency-editor
 status: Estable
-version: 0.3.1
+version: 0.3.4
 audience: Creadores / Operadores
 tags:
   - currency
@@ -39,6 +39,8 @@ Abrir **Convert items on pickup → Item Prices → Add Item** y buscar `minecra
 Abrir **Physical currency** para configurar un elemento de moneda. Un valor de `10` significa que un artículo representa diez unidades de esa moneda; está separado del número de productos vendidos por una tienda.
 
 ![Currency Editor's Página de moneda física con un nombre de artículo, identidad y valor por artículo.](assets/media/guides/drm-031-neo1211/currency-physical.png "Configure el saldo de la billetera y la moneda transportada por separado, luego verifique qué método de pago utiliza la tienda.")
+
+Para aceptar varias denominaciones en tiendas, teletransportadores o bancos, define el objeto y el valor base de cada una en **Currency Editor** y guarda. Elige el sistema en los ajustes de pago. El servidor gestiona el pago y el cambio. Prueba una cantidad pequeña para comprobar los valores y el cambio. [Monedas bancarias compartidas](#core-fabric/bank-editor)
 
 ## Donde se utiliza la moneda
 

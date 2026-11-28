@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: 안정
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: 트레이너 배틀 규칙을 제작하는 사용자
 tags:
   - battle-rules
@@ -82,9 +82,9 @@ Mega, Tera, Dynamax 허용은 플레이어와 NPC 양쪽의 서버 규칙입니�
 
 ![금지 아이템을 체크해 추가하는 Items 화면.](assets/media/guides/cobble-029-neo1211/cobble-battle-rules-items.png "오른쪽 검색 → 체크 → Add 순서입니다. Add (0)은 아직 고른 항목이 없다는 뜻이며 가운데 금지 목록도 비어 있습니다. 전체 Allow battle items와 개별 금지 목록은 별도 설정입니다.")
 
-## Legendary Pokémon
+## 파티에서 허용하는 포켓몬 분류
 
-전설 포켓몬 허용을 끄면 양쪽 참가 파티를 시작 전에 검사하고 전설 포켓몬이 있으면 배틀을 거부합니다. 판정은 Cobblemon의 `isLegendary()` 분류를 따릅니다. 환상 포켓몬 전체가 자동으로 포함되는 별도 규칙은 아닙니다.
+**Battle Rules**에서 전설, 환상, 울트라비스트, 패러독스 등 포켓몬 분류별 허용 여부를 지정합니다. **Common**은 공용 규칙이고 라운드에 개별 규칙이 있으면 그 라운드의 값이 적용됩니다. 금지된 종류가 어느 쪽 파티에 있는지 확인한 뒤 새 배틀을 시험합니다.
 
 ## Leads
 

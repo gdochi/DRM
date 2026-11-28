@@ -7,7 +7,7 @@ product: core
 category: Dialogue Editor
 section: dialogue-editor
 status: Guía
-version: 0.3.1
+version: 0.3.4
 audience: Creadores de diálogo
 translationSource: en
 translationMethod: assisted
@@ -63,3 +63,9 @@ Seleccione nodos con **Shift+Click** o una selección de arrastre y, a continuac
 Arrastre las filas de nodo, ruta, elección, condición y acción compatibles para reordenarlas. Una fila seleccionada en azul es el elemento que se está editando; las casillas de verificación de fila marcan elementos para operaciones en bloque. **Delete** elimina los elementos verificados, incluidas las filas verificadas fuera del área visible.
 
 Cree productos en [NPC Shop](#core/shop-system), tipos de dinero en [Currency Editor](#core/currency-editor) y el diseño de la ventana de diálogo en [GUI Maker](#core/gui-system).
+
+## Da a un nodo de diálogo su propio diseño
+
+Define el diseño compartido del diálogo arriba en **GUI**. Elige un nodo normal a la izquierda y activa **Use a separate GUI for this node**. Abre la lupa inferior, navega con la barra de ruta y busca el diseño en la carpeta actual. Guarda y aplica el diálogo, luego visita el nodo como jugador. Si falta el diseño o no se puede usar, DRM usa el del conjunto. Si la pantalla sigue igual, comprueba que el archivo sea un diseño de diálogo y que el PNJ use el conjunto actualizado.
+
+![Activa una disposición propia para un nodo normal en la pestaña GUI.](assets/media/guides/four-mods-20261129/drm-dialogue-node-gui.mp4 "DRM 0.3.4 / NeoForge 1.21.1, interfaz en inglés. Al activar la opción aparece el selector de archivos del nodo.")

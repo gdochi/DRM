@@ -7,7 +7,7 @@ product: core-fabric
 category: Sistemas Principais
 section: dialogue-editor
 status: Estável
-version: 0.3.1
+version: 0.3.4
 audience: Criadores de script/dados
 tags:
   - condition
@@ -21,6 +21,8 @@ translationMethod: assisted
 **Condition list** controla se uma escolha é visível. **Choice actions** controla o que o clique faz. "Não recebeu o presente" é uma condição; "dar maçãs e gravar a reivindicação" é uma ação.
 
 Selecione um nó geral, abra **Choices** e selecione a opção à esquerda. **Label** à direita é o botão do jogador. As duas guias abaixo editam as condições e ações separadamente.
+
+Na condição **Quest Objective**, escolha primeiro a missão e depois um objetivo definido nela. Confira seu ID se os nomes forem parecidos. Se o objetivo não existir ou tiver sido removido, a condição falha. Use uma condição de missão separada para verificar a conclusão da missão inteira.
 
 ## Mostre antes que o presente seja reivindicado.
 

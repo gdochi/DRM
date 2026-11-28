@@ -7,13 +7,15 @@ product: drm-cobblemon-editor
 category: Primeros pasos
 section: trainer
 status: Estable
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Creadores / Operadores
 translationSource: en
 translationMethod: assisted
 ---
 
 ## Encuentre AI, generación de equipos y artículos
+
+La IA de estrategia de 0.3.1–0.3.2 compara movimientos de clima, cambios y habilidades tras megaevolucionar. En dobles tiene en cuenta el daño de Terremoto a sus aliados y la probabilidad de Protección. Prueba con los mismos equipos y revisa clima, habilidades, PS y posiciones.
 
 Seleccione una ronda en **Battle Config → Rounds**, luego haga clic en el valor al lado **AI skill**; dice Avanzado en este ejemplo. Autor de su equipo y bolsa de batalla para la misma ronda. Las pantallas usan **0.2.9 / NeoForge 1.21.1, interfaz de usuario en inglés**.
 

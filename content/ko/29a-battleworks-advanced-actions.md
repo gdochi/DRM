@@ -7,7 +7,7 @@ product: mob-editor
 section: combat
 category: BattleWorks
 status: 사용 안내
-version: 0.1.7
+version: 0.1.9
 audience: 입문자와 전투 콘텐츠 제작자
 tags:
   - battleworks
@@ -74,6 +74,8 @@ Random Ring / Random Box는 무작위 위치를 구하는 방식입니다. Safe�
 외부 엔티티는 등록 ID가 있다고 모두 이 방식으로 생성 가능한 것은 아닙니다. 특수 주문은 별도 생성 로직을 요구할 수 있습니다. 복잡한 마법은 먼저 실제 Skill 연동을 사용하세요.
 
 ![Spawn Projectile / Construct 액션의 기본 snowball 한 발 설정.](assets/media/guides/battleworks-016-neo1211/battleworks-projectile.png "BattleWorks 0.1.6 / NeoForge 1.21.1. + Action → Skills / Projectiles에서 추가합니다. 이 화면은 Windup에 넣은 기본 설정이며, Action 단계에서 발사하려면 먼저 Action을 선택해 추가하세요.")
+
+0.1.8부터 **Spawn Projectile / Construct**의 🔍에서 엔티티 ID, 아이템 외형 또는 투사체 그룹을 검색할 수 있습니다. 발사 지점은 시전자 기준 오프셋 또는 먼저 저장한 위치 ID로 지정합니다. Yaw/Pitch를 비워 두면 시전자 방향을 사용합니다. 같은 그룹 ID를 **Release Projectile Group**에도 고르면 대기 중인 투사체를 한꺼번에 발사합니다.
 
 ## 4. 떠 있는 탄을 나중에 함께 발사하기
 

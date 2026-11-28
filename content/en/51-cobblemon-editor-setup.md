@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Setup
 section: setup
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Server operators and first-time creators
 tags:
   - setup
@@ -15,23 +15,20 @@ tags:
   - npc
 ---
 
-## Required mods
+## Install and open standalone DCE 0.3.2
 
-| Item | Version / choice |
-| --- | --- |
-| Minecraft | 1.21.1 / Java 21 |
-| Loader | Fabric or NeoForge |
-| DRM Core | Matching loader; this guide was run with 0.3.1 |
-| Cobblemon | This guide was run with 1.8.4 |
-| Cobblemon Editor | Matching-loader 0.2.9 |
-| NPC | DNPC or CustomNPCs |
+Install **DCE** and **Cobblemon** for the same loader on **Minecraft 1.21.1 / Java 21**. On Fabric, install the required Fabric API and use Mod Menu to open settings. On NeoForge, use the built-in Mods list. In multiplayer, match loader and mod files on the server and clients.
 
-Match loader files on server and clients. Fabric also needs the Loader/API versions required by DRM and Cobblemon.
+In Creative or as an operator, run `/dce` or use **DCE Core** (`dochi_cobblemon_editor:dce_core`) from its Creative tab. DCE bundles its own core. Existing DRM spawners and items and DRM-backed DNPC binding use their respective installed mods.
+
+To edit a built-in Cobblemon trainer, right-click it with DCE Core or use `/dce editor <target>`. DRM Core also works when installed. Use **Apply** on the toolbar to update the trainer, then test its party and rules. The exercise below uses DRM with DNPC.
+
+![Run dce in the game to open DCE’s editor selector.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, English UI. The built-in DCE Core selector.")
 
 ## Make the first trainer
 
 1. Place an NPC. Start with [DNPC](#dochi-npc-core/npc-core-setup) if you need one.
-2. Right-click air with **Dochi RPG Maker Core** and open **Add-on → Cobblemon Editor**.
+2. Use DCE Core in the air, then choose **Trainer Editor** in the selector.
 3. Start from the initial party or use **Create New**. Under **Battle Config → General**, enable **Trainer Battle** and choose **Battle type → vs Trainer**.
 4. Choose one Pokémon and its level under **Pokemon Party**.
 5. Use **Singles** and the **Interaction** trigger.
@@ -57,7 +54,7 @@ Use `/drm reload` after editing files outside the game.
 
 | Problem | Check |
 | --- | --- |
-| Editor missing | DRM, Cobblemon and addon installed for the same loader |
+| Editor missing | Match the DCE and Cobblemon loader and try /dce |
 | NPC does nothing | Enabled Trainer, saved file applied and both hands empty |
 | Dialogue/shop opens first | Connect its dialogue with go_battle or use another NPC |
 | Player-party error | A battle-ready Pokémon is in your party |

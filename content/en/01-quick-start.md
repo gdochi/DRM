@@ -7,7 +7,7 @@ product: core
 category: Getting Started
 section: getting-started
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Creators and server operators
 ---
 
@@ -28,6 +28,8 @@ Need an NPC first? Follow [Create an NPC](#dochi-npc-core/npc-core-setup). Use D
 ![DRM's editor selector with Dialogue Editor selected and Use Default on the right.](assets/media/guides/drm-031-forge1201/editor-selector.png "DRM 0.3.1 on Forge 1.20.1, in English. Write conversations in Dialogue Editor and shop products in NPC Shop.")
 
 For your first nodes and choices, follow [the illustrated conversation guide](#core/dialogue-system). It walks through the NPC line, reply link, Save As and checking the conversation on an NPC.
+
+The editor selector groups registered addon editors under their owning mod. It displays the **Dochi** prefix as **D**, and search still matches the full mod name. In a file picker, click the path bar to navigate folders and search within the current folder. [Banks and term deposits](#core/bank-editor) · [Destinations and travel fares](#core/teleporter)
 
 ## Choose what you want to make
 

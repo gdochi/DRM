@@ -7,7 +7,7 @@ product: core
 category: Premiers pas
 section: getting-started
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Créateurs et opérateurs de serveurs
 translationSource: en
 translationMethod: assisted
@@ -30,6 +30,8 @@ Vous devez d’abord créer un PNJ ? Suivez [Créer un PNJ](#dochi-npc-core/npc-
 ![Sélecteur d’éditeurs de DRM, avec Dialogue Editor sélectionné et Use Default à droite.](assets/media/guides/drm-031-forge1201/editor-selector.png "DRM 0.3.1 sur Forge 1.20.1, en anglais. Créez les dialogues dans Dialogue Editor et configurez les produits de la boutique dans NPC Shop.")
 
 Pour créer vos premiers nœuds et choix, suivez [le guide illustré de dialogue](#core/dialogue-system). Le guide explique comment écrire la réplique, relier la réponse, utiliser Save As et tester le dialogue sur le PNJ.
+
+Le sélecteur regroupe les éditeurs selon leur mod. Le préfixe **Dochi** s’affiche sous la forme **D** et la recherche accepte le nom complet. Dans un sélecteur de fichiers, utilisez le chemin pour naviguer puis cherchez dans le dossier courant. [Banques et dépôts à terme](#core/bank-editor) · [Destinations et tarifs de trajet](#core/teleporter)
 
 ## Choisissez ce que vous voulez faire
 

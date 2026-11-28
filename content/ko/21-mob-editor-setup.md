@@ -7,13 +7,15 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: 사용 안내
-version: 0.1.7
+version: 0.1.9
 audience: 입문자와 전투 콘텐츠 제작자
 tags:
   - battleworks
   - tutorial
   - combat
 ---
+
+[내장 몹 소환과 프리셋 제작](#mob-editor/battleworks-mob-presets)
 
 ## 1. 실습 환경 준비하기
 

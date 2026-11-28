@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: 고급 트레이너 전투를 만드는 제작자
 tags:
   - trainer-ai
@@ -17,6 +17,8 @@ tags:
 ---
 
 ## AI·자동 편성·아이템 설정으로 들어가기
+
+0.3.1~0.3.2의 전략 AI는 날씨를 바꾸는 기술·교체·메가진화 후 특성을 비교합니다. 더블에서는 지진의 아군 피해와 방어 성공 확률을 함께 평가합니다. 같은 파티로 시험하면서 날씨, 특성, 남은 HP와 아군 배치를 함께 확인하세요.
 
 **Battle Config → Rounds**에서 수정할 라운드를 고른 뒤 **AI skill** 옆 현재 값 버튼을 누릅니다. 아래 예제는 Advanced입니다. 파티 편성과 배틀 가방도 이 라운드에 맞춰 정합니다. 화면은 **0.2.9 / NeoForge 1.21.1 영문 UI**입니다.
 

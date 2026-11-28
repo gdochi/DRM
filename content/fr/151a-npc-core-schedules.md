@@ -7,11 +7,13 @@ product: dochi-npc-core
 category: Annexes
 section: editor
 status: Guide
-version: 0.1.3
+version: 0.1.6
 audience: Créateurs PNJ
 translationSource: en
 translationMethod: assisted
 ---
+
+[Apiculture, pêche et horaires hors chunks chargés](#dochi-npc-core/npc-core-nature-travel) · [Noms et poses](#dochi-npc-core/npc-core-names-poses)
 
 ## Travailler le jour, se reposer la nuit
 

@@ -7,7 +7,7 @@ product: mob-editor
 section: authoring
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Débutants et créateurs de combat
 tags:
   - battleworks
@@ -15,6 +15,8 @@ tags:
 translationSource: en
 translationMethod: assisted
 ---
+
+[Régions d’impact et parties destructibles](#mob-editor/battleworks-hit-regions)
 
 ## Une hitbox est l'espace testé pour les dommages
 

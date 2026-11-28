@@ -7,11 +7,13 @@ product: dochi-npc-core
 category: Horários
 section: editor
 status: Guia
-version: 0.1.3
+version: 0.1.6
 audience: Criadores de NPC
 translationSource: en
 translationMethod: assisted
 ---
+
+[Apicultura, pesca e horários em chunks descarregados](#dochi-npc-core/npc-core-nature-travel) · [Nomes e poses](#dochi-npc-core/npc-core-names-poses)
 
 ## Trabalhar de dia, descansar à noite.
 

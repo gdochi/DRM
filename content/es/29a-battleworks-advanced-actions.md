@@ -7,7 +7,7 @@ product: mob-editor
 section: combat
 category: BattleWorks
 status: Guía
-version: 0.1.7
+version: 0.1.9
 audience: Principiantes y creadores de combate
 tags:
   - battleworks
@@ -74,6 +74,8 @@ Random Ring y Random Box eligen ubicaciones aleatorias. La seguridad busca en la
 No todas las entidades mod registradas admiten la creación genérica. Usa una verdadera integración de Habilidad primero para complejos hechizos externos.
 
 ![Bola de nieve por defecto en Spawn Projectile / Construct.](assets/media/guides/battleworks-016-neo1211/battleworks-projectile.png "BattleWorks 0.1.6 / NeoForge 1.21.1. Agregado a través de + Acción → Habilidades / Proyectiles. Este ejemplo se coloca en Windup; seleccione Action antes de agregarlo si esa es la etapa de disparo prevista.")
+
+Desde 0.1.8, las lupas de **Spawn Projectile / Construct** buscan ID de entidad, aspecto de objeto o grupo de proyectiles. Define la aparición con desplazamientos desde el lanzador o un ID de posición guardado. Deja yaw y pitch vacíos para usar la dirección del lanzador. Usa el mismo grupo en **Release Projectile Group** para lanzar los proyectiles en espera.
 
 ## 4. Liberar un grupo retenido
 

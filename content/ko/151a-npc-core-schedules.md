@@ -7,9 +7,11 @@ product: dochi-npc-core
 category: 시간표
 section: editor
 status: 사용 안내
-version: 0.1.3
+version: 0.1.6
 audience: NPC 제작자
 ---
+
+[양봉·낚시와 청크 밖 일정](#dochi-npc-core/npc-core-nature-travel) · [이름·포즈 설정](#dochi-npc-core/npc-core-names-poses)
 
 ## 낮에는 일하고 밤에는 쉬게 하기
 

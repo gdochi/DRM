@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Rascunho
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: Cobblemon lutar contra os criadores de NPC
 tags:
   - trainer
@@ -85,4 +85,4 @@ O vídeo usa o **JAR publicado 0.2.9**. Selecione um Pokémon em **Pokemon Party
 
 Use **Save As** para salvar e [NPC Apply](#drm-cobblemon-editor/cobblemon-editor-setup) no primeiro vínculo. Telas em desenvolvimento podem diferir; no vídeo o botão está em **Basic**.
 
-Continue com [insígnias e troféus](#drm-cobblemon-editor/cobblemon-badges) ou [conversão RCT → DNPC](#drm-cobblemon-editor/cobblemon-rct-conversion).
+Veja [recompensas de insígnias e troféus](#drm-cobblemon-editor/cobblemon-badges) ou [Cobblephone](#drm-cobblemon-editor/cobblemon-phone) para trocar números com um treinador RCT.

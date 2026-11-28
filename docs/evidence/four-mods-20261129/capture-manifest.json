@@ -1,0 +1,915 @@
+{
+  "nativeEnvironments": {
+    "guides-20261129-neo": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge 21.1.259",
+      "locale": "en_us",
+      "actor": "dnpc",
+      "mods": [
+        {
+          "file": "dochi_rpg_maker-0.3.4-neoforge-1.21.1.jar",
+          "sha256": "22c228177d8b4f70184b103d152f02b2d1ba7b01b5ff872b35fe5169fdd673ba"
+        },
+        {
+          "file": "dochi_npc_core-0.1.6-neoforge-1.21.1.jar",
+          "sha256": "4b8a06b6e8931202fcf8663bbc9739e5bfca7bb923ff5cc4e61d7d2c0ed2ae4e"
+        },
+        {
+          "file": "geckolib-neoforge-1.21.1-4.9.2.jar",
+          "sha256": "5e548466af9ab6aca7a91a7c7d4dc0dc8bc385e22958aed5da0e7bebd0fa3fba"
+        },
+        {
+          "file": "architectury-13.0.11-neoforge.jar",
+          "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb"
+        },
+        {
+          "file": "dochi_battleworks-0.1.9-neoforge-1.21.1.jar",
+          "sha256": "8eac340685bb04f2be759fbef9e84b17763e2927ba43e42d351efeb8d4fe3625"
+        },
+        {
+          "file": "dochi_cobblemon_editor-0.3.2-neoforge-1.21.1.jar",
+          "sha256": "f4646c362d1a7d4b2cec29ca73c82f839ea67cbc964504ed3925bc673a487f71"
+        },
+        {
+          "file": "Cobblemon-neoforge-1.8.4+1.21.1.jar",
+          "sha256": "89306baca7b4332fc4dcc448507b45ca0133254c70f77990a63c500ed9a7b863"
+        },
+        {
+          "file": "kotlinforforge-5.12.0-all.jar",
+          "sha256": "095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46"
+        },
+        {
+          "file": "documentation capture fixture",
+          "sha256": "5314fe9ddd678ae86990aedd7245c155cbfafc3f47df1caf8cf835b8d463e172"
+        }
+      ],
+      "seededHudFiles": []
+    },
+    "guides-20261129-neo-fix": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge 21.1.259",
+      "locale": "en_us",
+      "actor": "dnpc",
+      "mods": [
+        {
+          "file": "dochi_rpg_maker-0.3.4-neoforge-1.21.1.jar",
+          "sha256": "22c228177d8b4f70184b103d152f02b2d1ba7b01b5ff872b35fe5169fdd673ba"
+        },
+        {
+          "file": "dochi_npc_core-0.1.6-neoforge-1.21.1.jar",
+          "sha256": "4b8a06b6e8931202fcf8663bbc9739e5bfca7bb923ff5cc4e61d7d2c0ed2ae4e"
+        },
+        {
+          "file": "geckolib-neoforge-1.21.1-4.9.2.jar",
+          "sha256": "5e548466af9ab6aca7a91a7c7d4dc0dc8bc385e22958aed5da0e7bebd0fa3fba"
+        },
+        {
+          "file": "architectury-13.0.11-neoforge.jar",
+          "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb"
+        },
+        {
+          "file": "dochi_battleworks-0.1.9-neoforge-1.21.1.jar",
+          "sha256": "8eac340685bb04f2be759fbef9e84b17763e2927ba43e42d351efeb8d4fe3625"
+        },
+        {
+          "file": "dochi_cobblemon_editor-0.3.2-neoforge-1.21.1.jar",
+          "sha256": "f4646c362d1a7d4b2cec29ca73c82f839ea67cbc964504ed3925bc673a487f71"
+        },
+        {
+          "file": "Cobblemon-neoforge-1.8.4+1.21.1.jar",
+          "sha256": "89306baca7b4332fc4dcc448507b45ca0133254c70f77990a63c500ed9a7b863"
+        },
+        {
+          "file": "kotlinforforge-5.12.0-all.jar",
+          "sha256": "095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46"
+        },
+        {
+          "file": "documentation capture fixture",
+          "sha256": "2c45fad96c4fd50194eb6aca915c820e3c235f4e95b480c133443e544aed5933"
+        }
+      ],
+      "seededHudFiles": []
+    }
+  },
+  "proof": {
+    "nativeSummon": "The recording fixture also summoned Tendril Host on NeoForge with the current production JARs. The published preset and part-break clips use the clearer OBS take.",
+    "appearanceSave": {
+      "savedScale": 1.15
+    },
+    "nodeLayoutEnabled": true,
+    "lessonPreviewDamage": 10,
+    "pose": "Sit is selected in the Idle row and visible in the model preview.",
+    "bank": "The built-in term deposit editor is open.",
+    "spawner": "The DCE-owned native Encounters tab opens. The separate OBS capture shows the configured live grass encounter.",
+    "wildHud": "DCE project verification/wild-opponent-hud-2026-11-28/fabric-result.txt records the live Shinx encounter, level and HP update.",
+    "media": "All clips have matched silent H.264 MP4 and VP9 WebM encodes, full-decode checks and an in-game poster."
+  },
+  "assets": {
+    "battleworks-mob-presets": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "existing OBS recording",
+      "sourceFile": "2026-11-29 00-50-22.mp4",
+      "sourceSha256": "6d8eeab534b69315cb203c7e98af1e2b7d4806814615592d7acbe0d63adc06db",
+      "startSeconds": 1.1,
+      "clipSeconds": 9.8,
+      "observed": "DRM selector, switching Mob Presets, summoning Tendril Host",
+      "width": 1440,
+      "height": 810,
+      "durationMs": 9800,
+      "assets": [
+        {
+          "file": "battleworks-mob-presets.mp4",
+          "bytes": 564193,
+          "sha256": "dd2a485e6667c1f06c1515a0188c186d3adf2bd389520add9ae58669c4e190ba"
+        },
+        {
+          "file": "battleworks-mob-presets.webm",
+          "bytes": 476876,
+          "sha256": "ff2d5a1708dbc5a4a174e55c294a48164f17c14629c1f658f32f29811bbf1b3c"
+        },
+        {
+          "file": "battleworks-mob-presets.png",
+          "bytes": 254554,
+          "sha256": "a25d2bad91c5534d82f1644a75399ab7a9d6bacb6fb7419344cd4d7ca23395df"
+        }
+      ]
+    },
+    "battleworks-tendril-break": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "existing OBS recording",
+      "sourceFile": "2026-11-29 00-50-22.mp4",
+      "sourceSha256": "6d8eeab534b69315cb203c7e98af1e2b7d4806814615592d7acbe0d63adc06db",
+      "startSeconds": 10,
+      "clipSeconds": 8.7,
+      "observed": "Tendril Host hit by in-game TaCZ bullets, model changes after rupture",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 8710,
+      "assets": [
+        {
+          "file": "battleworks-tendril-break.mp4",
+          "bytes": 1851419,
+          "sha256": "ce9821b9cbf6b24f62aca53b1d8e04f9e26cbbe1e06245ff22e1a1d693f333d2"
+        },
+        {
+          "file": "battleworks-tendril-break.webm",
+          "bytes": 2132604,
+          "sha256": "78b75de10f981a38ed0c49c5988d5a19dabb2e2c377f7262d7b193d27e4e9126"
+        },
+        {
+          "file": "battleworks-tendril-break.png",
+          "bytes": 1022781,
+          "sha256": "1417368ba44baec952d4772c6e76efbfaebc5a17461347e89dcc940b70e82a9d"
+        }
+      ]
+    },
+    "battleworks-practice-damage": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo-fix",
+      "capture": "battleworks-practice-damage",
+      "frameCount": 312,
+      "frameIndexSha256": "0fce0b6f97c6a68bb676b796991553d069f91b3cc619e91b09bd247d42d3b8c8",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 15650,
+      "assets": [
+        {
+          "file": "battleworks-practice-damage.mp4",
+          "bytes": 301356,
+          "sha256": "c8b29338c891515ca844014d5387e2e543a52c1b7cbc7c41f04eb6c92212adc3"
+        },
+        {
+          "file": "battleworks-practice-damage.webm",
+          "bytes": 302353,
+          "sha256": "cad7faaf9192a6b6e0edb0c27e4bd29177a875756753776aca516969baac70e0"
+        },
+        {
+          "file": "battleworks-practice-damage.png",
+          "bytes": 54487,
+          "sha256": "b9991665da3389ff91c927c4f89f731cb62cdaf9672a687965f7e2d2b9ee6f6a"
+        }
+      ]
+    },
+    "dnpc-appearance": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo",
+      "capture": "dnpc-appearance",
+      "frameCount": 203,
+      "frameIndexSha256": "7681c13927a330bb8885b00e18e4b7df0c6d88ac08b02fd02b0de49eb9494345",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 10200,
+      "assets": [
+        {
+          "file": "dnpc-appearance.mp4",
+          "bytes": 367777,
+          "sha256": "d5c5e0d9e8e6410aff43026c3a2d2a52d67315353bffdbb94f1235bd12f82ddc"
+        },
+        {
+          "file": "dnpc-appearance.webm",
+          "bytes": 314620,
+          "sha256": "4d2d437bc9cb50b4c896dce2568d80bb29411d2031dfebcc74af7f929fd2e729"
+        },
+        {
+          "file": "dnpc-appearance.png",
+          "bytes": 29219,
+          "sha256": "e91124048a2f93bed65c65de825ef006f90adb041b305be391b32523a23abc54"
+        }
+      ]
+    },
+    "dnpc-pose-picker": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo-fix",
+      "capture": "dnpc-pose-picker",
+      "frameCount": 290,
+      "frameIndexSha256": "fc77153530323d371b69df715286a9496a4a58fbf0ab719316acef19530256fd",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 14550,
+      "assets": [
+        {
+          "file": "dnpc-pose-picker.mp4",
+          "bytes": 167769,
+          "sha256": "24a1638bfdcf5e79b4b953952542b6c10faf6156dc0ee819bb2b4e11da5aac81"
+        },
+        {
+          "file": "dnpc-pose-picker.webm",
+          "bytes": 186926,
+          "sha256": "c2355f2c4707f32473c65d9fdeefcbcf79d10ee602ebe11413f280659277e8c3"
+        },
+        {
+          "file": "dnpc-pose-picker.png",
+          "bytes": 25130,
+          "sha256": "0c43071ce97e92eabeffdf0e9de6b921c54ded742707d02923a45219445f3b16"
+        }
+      ]
+    },
+    "drm-bank-editor": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo",
+      "capture": "drm-bank-editor",
+      "frameCount": 243,
+      "frameIndexSha256": "eb5a8cb7a36c9d1bb2fc1e836705c45e6ca3534435eb297e7e7e87466a2b1dc0",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 12200,
+      "assets": [
+        {
+          "file": "drm-bank-editor.mp4",
+          "bytes": 115327,
+          "sha256": "5784d12ea0abd55ff747f00a80ea43b57536c1238ab83ce7e23fc795a9db94d4"
+        },
+        {
+          "file": "drm-bank-editor.webm",
+          "bytes": 185370,
+          "sha256": "3d4161c48ec986ea622ba76415702378dec10c03a5da4d83d5a850d1c48e9e3a"
+        },
+        {
+          "file": "drm-bank-editor.png",
+          "bytes": 27013,
+          "sha256": "f6051ca8d55c33b014cb0f15fbe38c8b67bfad67add5213d4621eb527de693ab"
+        }
+      ]
+    },
+    "drm-dialogue-node-gui": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo-fix",
+      "capture": "drm-dialogue-node-gui",
+      "frameCount": 267,
+      "frameIndexSha256": "5a5375025d9a3e3ed47530b660f9874ad0cc87fb5327790ee292eadc68dc9011",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 13400,
+      "assets": [
+        {
+          "file": "drm-dialogue-node-gui.mp4",
+          "bytes": 114700,
+          "sha256": "78752ae2d7352df8161dcfdfb65537367606be83deb0b2306cc58783f2fe4af1"
+        },
+        {
+          "file": "drm-dialogue-node-gui.webm",
+          "bytes": 137388,
+          "sha256": "1d63da1ace6214cbdb445c37298ea9a6d1c3ed793ffa4a7fc88ce5c62a143269"
+        },
+        {
+          "file": "drm-dialogue-node-gui.png",
+          "bytes": 31787,
+          "sha256": "c5ef3d779218ddf5ec1aab47be6365a9ec6210318db2a0c10e3a891e10feb8f9"
+        }
+      ]
+    },
+    "dce-standalone-menu": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo",
+      "capture": "dce-standalone-menu",
+      "frameCount": 205,
+      "frameIndexSha256": "1187f9a2662304fd3eca959a6f4fffea87eab9148e0a464f40f97e36846b8b25",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 10300,
+      "assets": [
+        {
+          "file": "dce-standalone-menu.mp4",
+          "bytes": 325931,
+          "sha256": "b4d7e429097a881b5f20d4c6f0d8785f94b0e4036de5d41196b79154fcca81fd"
+        },
+        {
+          "file": "dce-standalone-menu.webm",
+          "bytes": 332633,
+          "sha256": "ad69a290b3b6e6513b19e109f89ff2b2c48b03ca5f19adaaead2a6b5a8a20781"
+        },
+        {
+          "file": "dce-standalone-menu.png",
+          "bytes": 80743,
+          "sha256": "dcb0c7ce043290375f843bf992fb82384d397426bb1ecdcd7172b80d5bd777aa"
+        }
+      ]
+    },
+    "dce-cobblephone": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo",
+      "capture": "dce-cobblephone",
+      "frameCount": 201,
+      "frameIndexSha256": "9452ade2acc8a694655f02844bf64c37a2a9491fc0ec22c8b427c6c96d93d9f9",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 10100,
+      "assets": [
+        {
+          "file": "dce-cobblephone.mp4",
+          "bytes": 353718,
+          "sha256": "3d5de4e59966e19c2ff2ba18553fbf3ca219745da8430b8aa82d7e48d23c8bb6"
+        },
+        {
+          "file": "dce-cobblephone.webm",
+          "bytes": 324214,
+          "sha256": "252176411217e4380ec0d721ae6894cf36bd6251b32d1688fa27266ba060c753"
+        },
+        {
+          "file": "dce-cobblephone.png",
+          "bytes": 57510,
+          "sha256": "8c1a560ffb0e0d2bdf39c92799d28fc54ca315ff6b3332da22a049f4b932fde6"
+        }
+      ]
+    },
+    "dce-spawner-encounter": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "source": "native timestamped frames",
+      "run": "guides-20261129-neo-fix",
+      "capture": "dce-spawner-encounter",
+      "frameCount": 208,
+      "frameIndexSha256": "a7b89e588cec02cad29de6c45be80eb2d318392f285d35fa24a5e609a86af5ab",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 10450,
+      "assets": [
+        {
+          "file": "dce-spawner-encounter.mp4",
+          "bytes": 72879,
+          "sha256": "020ef083fcd5902ecd27f5f6306fc98205b919112f7f3b5e1421dee3c33c4a0d"
+        },
+        {
+          "file": "dce-spawner-encounter.webm",
+          "bytes": 87611,
+          "sha256": "cf4a8a0030a32aa440aaef9615b63b334b7b5d4b7f64b7619148b71e626ada72"
+        },
+        {
+          "file": "dce-spawner-encounter.png",
+          "bytes": 41905,
+          "sha256": "0806cb317dca4b2ae7263c49ab21815896b442b7c5ddeca6c7bec42e8270646e"
+        }
+      ]
+    },
+    "dce-wild-encounter": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "source": "existing OBS recording",
+      "sourceFile": "2026-11-28 14-17-02.mp4",
+      "sourceSha256": "acb3960ed13f03a0b56984d9a9d20cc5bc57757fe8c3b917b0cebf18c336fa68",
+      "startSeconds": 0.8,
+      "clipSeconds": 9,
+      "observed": "Walk into a prepared grass patch and enter a wild Shinx battle",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 9000,
+      "assets": [
+        {
+          "file": "dce-wild-encounter.mp4",
+          "bytes": 1888745,
+          "sha256": "57384a9e4242846f6d52fd5801a7c44ff957ecf014591035109abe25bd704fdb"
+        },
+        {
+          "file": "dce-wild-encounter.webm",
+          "bytes": 2126331,
+          "sha256": "c56551c5e70581e401c90b05c30afd2aecc7644a412bd986196b4f410a87e233"
+        },
+        {
+          "file": "dce-wild-encounter.png",
+          "bytes": 790300,
+          "sha256": "a51861297174b5966604886b16995860d2c1a508990a35197dc3d306f37f61b6"
+        }
+      ]
+    },
+    "dce-wild-hud": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1184,
+      "height": 704,
+      "source": "DCE producer fixture, Shinx's opponent HUD after taking damage",
+      "assets": [
+        {
+          "file": "dce-wild-hud.png",
+          "bytes": 200401,
+          "sha256": "6bea8670a799c4c99129dc30aae872c35dc575912b1ae066cd2760acc0f1b301"
+        }
+      ]
+    },
+    "dce-pokeball-editor": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "source": "Native Poké Ball Editor from the matching documentation run",
+      "assets": [
+        {
+          "file": "dce-pokeball-editor.png",
+          "bytes": 91948,
+          "sha256": "d0c757318c7bd21f21bab07bf9b00c68ce5e90c4e74af9922bc7c958b2c9958f"
+        }
+      ]
+    },
+    "dnpc-beekeeper": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 1000,
+      "source": "verification/nature-simulation-2026-11-15/client-train-mouse/screenshots/nature-gui-02-honey-dropdown-en.png",
+      "assets": [
+        {
+          "file": "dnpc-beekeeper.png",
+          "bytes": 84053,
+          "sha256": "e954df81b9f0a85501b0ba0c233887365e2d7660109f62aaae4a04f26adc4fc1"
+        }
+      ]
+    },
+    "dnpc-fisher": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 1000,
+      "source": "verification/nature-simulation-2026-11-15/client-train-mouse/screenshots/nature-gui-03-fisher-en.png",
+      "assets": [
+        {
+          "file": "dnpc-fisher.png",
+          "bytes": 84905,
+          "sha256": "44c245e0110d6d9728aa62ea45e103dee53a3ab7e93be43ac7164f4d7c38869a"
+        }
+      ]
+    },
+    "drm-player-bank-quote": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 1000,
+      "source": "docs/bank-runtime-2026-11-12/native/player-bank-quote-en.png",
+      "assets": [
+        {
+          "file": "drm-player-bank-quote.png",
+          "bytes": 529664,
+          "sha256": "f36a4caf8c3ba0712a6868278b1d4a1bb3161721b3a45d216cbf5e6da698593f"
+        }
+      ]
+    },
+    "dce-trainer-phone-settings": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 810,
+      "source": "verification/cobblephone-trainer-policy-fabric-ui-2026-11-28/first-call-settings.png",
+      "assets": [
+        {
+          "file": "dce-trainer-phone-settings.png",
+          "bytes": 81492,
+          "sha256": "54fd8c709f793d17ce166d094153206c56e92f66a3ef723df811b0ce4f89b394"
+        }
+      ]
+    }
+  },
+  "productionJarAudit": {
+    "BattleWorks": [
+      {
+        "file": "dochi_battleworks-0.1.9-fabric-1.21.1.jar",
+        "sha256": "5daf6d081aeec69579ec11df4d42376d97856b966162a6c8cadfcb95e758e8b6",
+        "packagedClasses": {
+          "BattleworkMobPresetScreen": [
+            "net/dochi/cnpcirons/foundation/client/BattleworkMobPresetScreen.class"
+          ],
+          "BattleworkHitRegions": [
+            "net/dochi/cnpcirons/battleworks/BattleworkHitRegions.class"
+          ],
+          "BattleworkMobCommands": [
+            "net/dochi/cnpcirons/battleworks/mob/BattleworkMobCommands.class"
+          ],
+          "BattleworkTutorials": [
+            "net/dochi/cnpcirons/battleworks/client/BattleworkTutorials.class"
+          ]
+        },
+        "presets": 22,
+        "TendrilHost": true
+      },
+      {
+        "file": "dochi_battleworks-0.1.9-forge-1.20.1.jar",
+        "sha256": "af2b011e8cd08c5b03055aec42e264191654758a47a79883c3097a73efc83d9c",
+        "packagedClasses": {
+          "BattleworkMobPresetScreen": [
+            "net/dochi/cnpcirons/foundation/client/BattleworkMobPresetScreen.class"
+          ],
+          "BattleworkHitRegions": [
+            "net/dochi/cnpcirons/battleworks/BattleworkHitRegions.class"
+          ],
+          "BattleworkMobCommands": [
+            "net/dochi/cnpcirons/battleworks/mob/BattleworkMobCommands.class"
+          ],
+          "BattleworkTutorials": [
+            "net/dochi/cnpcirons/battleworks/client/BattleworkTutorials.class"
+          ]
+        },
+        "presets": 22,
+        "TendrilHost": true
+      },
+      {
+        "file": "dochi_battleworks-0.1.9-neoforge-1.21.1.jar",
+        "sha256": "8eac340685bb04f2be759fbef9e84b17763e2927ba43e42d351efeb8d4fe3625",
+        "packagedClasses": {
+          "BattleworkMobPresetScreen": [
+            "net/dochi/cnpcirons/foundation/client/BattleworkMobPresetScreen.class"
+          ],
+          "BattleworkHitRegions": [
+            "net/dochi/cnpcirons/battleworks/BattleworkHitRegions.class"
+          ],
+          "BattleworkMobCommands": [
+            "net/dochi/cnpcirons/battleworks/mob/BattleworkMobCommands.class"
+          ],
+          "BattleworkTutorials": [
+            "net/dochi/cnpcirons/battleworks/client/BattleworkTutorials.class"
+          ]
+        },
+        "presets": 22,
+        "TendrilHost": true
+      },
+      {
+        "file": "dochi_battleworks-0.1.9-fabric-26.3.jar",
+        "sha256": "3e91c2503fbf6c6f43bae17cfabf9f598ccae06da9210428109dbc40f2f8f844",
+        "packagedClasses": {
+          "BattleworkMobPresetScreen": [
+            "net/dochi/cnpcirons/foundation/client/BattleworkMobPresetScreen.class"
+          ],
+          "BattleworkHitRegions": [
+            "net/dochi/cnpcirons/battleworks/BattleworkHitRegions.class"
+          ],
+          "BattleworkMobCommands": [
+            "net/dochi/cnpcirons/battleworks/mob/BattleworkMobCommands.class"
+          ],
+          "BattleworkTutorials": [
+            "net/dochi/cnpcirons/battleworks/client/BattleworkTutorials.class"
+          ]
+        },
+        "presets": 21,
+        "TendrilHost": true
+      },
+      {
+        "file": "dochi_battleworks-0.1.9-neoforge-26.3.jar",
+        "sha256": "fe6b1c60d928de0ec68e1fe38f85ae396816718c57125a28732dfab01e893892",
+        "packagedClasses": {
+          "BattleworkMobPresetScreen": [
+            "net/dochi/cnpcirons/foundation/client/BattleworkMobPresetScreen.class"
+          ],
+          "BattleworkHitRegions": [
+            "net/dochi/cnpcirons/battleworks/BattleworkHitRegions.class"
+          ],
+          "BattleworkMobCommands": [
+            "net/dochi/cnpcirons/battleworks/mob/BattleworkMobCommands.class"
+          ],
+          "BattleworkTutorials": [
+            "net/dochi/cnpcirons/battleworks/client/BattleworkTutorials.class"
+          ]
+        },
+        "presets": 21,
+        "TendrilHost": true
+      }
+    ],
+    "DNPC": [
+      {
+        "file": "dochi_npc_core-0.1.6-fabric-1.21.1.jar",
+        "sha256": "d52b88df40fcb40f93d7f184c3e169000e481d830c54254b8882d8108144d9ad",
+        "packagedClasses": {
+          "NpcNamePoolScreen": [
+            "net/dochi/npc/client/NpcNamePoolScreen.class"
+          ],
+          "NpcAnimationMenu": [
+            "net/dochi/npc/client/NpcAnimationMenu.class"
+          ],
+          "NpcNatureWork": [
+            "net/dochi/npc/NpcNatureWork.class"
+          ],
+          "NpcDayCycle": [
+            "net/dochi/npc/NpcDayCycle.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_npc_core-0.1.6-forge-1.20.1.jar",
+        "sha256": "408c1d4eb42cfb812e572aca13d7fe21b9185ac8add6fa2aca10f35f3644fc60",
+        "packagedClasses": {
+          "NpcNamePoolScreen": [
+            "net/dochi/npc/client/NpcNamePoolScreen.class"
+          ],
+          "NpcAnimationMenu": [
+            "net/dochi/npc/client/NpcAnimationMenu.class"
+          ],
+          "NpcNatureWork": [
+            "net/dochi/npc/NpcNatureWork.class"
+          ],
+          "NpcDayCycle": [
+            "net/dochi/npc/NpcDayCycle.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_npc_core-0.1.6-neoforge-1.21.1.jar",
+        "sha256": "4b8a06b6e8931202fcf8663bbc9739e5bfca7bb923ff5cc4e61d7d2c0ed2ae4e",
+        "packagedClasses": {
+          "NpcNamePoolScreen": [
+            "net/dochi/npc/client/NpcNamePoolScreen.class"
+          ],
+          "NpcAnimationMenu": [
+            "net/dochi/npc/client/NpcAnimationMenu.class"
+          ],
+          "NpcNatureWork": [
+            "net/dochi/npc/NpcNatureWork.class"
+          ],
+          "NpcDayCycle": [
+            "net/dochi/npc/NpcDayCycle.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_npc_core-0.1.6-fabric-26.3.jar",
+        "sha256": "4013bbc91742a8241d195e9cbff0194a7e6b66319c136ddb21feaecc817bd120",
+        "packagedClasses": {
+          "NpcNamePoolScreen": [
+            "net/dochi/npc/client/NpcNamePoolScreen.class"
+          ],
+          "NpcAnimationMenu": [
+            "net/dochi/npc/client/NpcAnimationMenu.class"
+          ],
+          "NpcNatureWork": [
+            "net/dochi/npc/NpcNatureWork.class"
+          ],
+          "NpcDayCycle": [
+            "net/dochi/npc/NpcDayCycle.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_npc_core-0.1.6-neoforge-26.3.jar",
+        "sha256": "dd88e0adb54fc287be4066103d4f3fc2faf01c12cd9145ec18d388e9c57894bd",
+        "packagedClasses": {
+          "NpcNamePoolScreen": [
+            "net/dochi/npc/client/NpcNamePoolScreen.class"
+          ],
+          "NpcAnimationMenu": [
+            "net/dochi/npc/client/NpcAnimationMenu.class"
+          ],
+          "NpcNatureWork": [
+            "net/dochi/npc/NpcNatureWork.class"
+          ],
+          "NpcDayCycle": [
+            "net/dochi/npc/NpcDayCycle.class"
+          ]
+        }
+      }
+    ],
+    "DRM": [
+      {
+        "file": "dochi_rpg_maker-0.3.4-1.20.1-forge.jar",
+        "sha256": "bb3ab6f30f7ad2d8daca5993234b064c7ed26bc439ad6af14195ec2f759f659f",
+        "packagedClasses": {
+          "BankScreen": [
+            "net/dochi/gameeditor/client/BankScreen.class"
+          ],
+          "DialogueNodeGui": [
+            "net/dochi/gameeditor/dialogue/DialogueNodeGui.class"
+          ],
+          "TeleporterEditorScreen": [
+            "net/dochi/gameeditor/client/TeleporterEditorScreen.class"
+          ],
+          "QuestObjectiveConditionUi": [
+            "net/dochi/gameeditor/client/QuestObjectiveConditionUi.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_rpg_maker-0.3.4-fabric-1.21.1.jar",
+        "sha256": "09b65b0f5eff83481d4b7bd38e8746a3ae645cd6e5fa2a2b010aec7187bb01db",
+        "packagedClasses": {
+          "BankScreen": [
+            "net/dochi/gameeditor/client/BankScreen.class"
+          ],
+          "DialogueNodeGui": [
+            "net/dochi/gameeditor/dialogue/DialogueNodeGui.class"
+          ],
+          "TeleporterEditorScreen": [
+            "net/dochi/gameeditor/client/TeleporterEditorScreen.class"
+          ],
+          "QuestObjectiveConditionUi": [
+            "net/dochi/gameeditor/client/QuestObjectiveConditionUi.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_rpg_maker-0.3.4-neoforge-1.21.1.jar",
+        "sha256": "22c228177d8b4f70184b103d152f02b2d1ba7b01b5ff872b35fe5169fdd673ba",
+        "packagedClasses": {
+          "BankScreen": [
+            "net/dochi/gameeditor/client/BankScreen.class"
+          ],
+          "DialogueNodeGui": [
+            "net/dochi/gameeditor/dialogue/DialogueNodeGui.class"
+          ],
+          "TeleporterEditorScreen": [
+            "net/dochi/gameeditor/client/TeleporterEditorScreen.class"
+          ],
+          "QuestObjectiveConditionUi": [
+            "net/dochi/gameeditor/client/QuestObjectiveConditionUi.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_rpg_maker-0.3.4-fabric-26.3.jar",
+        "sha256": "333e37b4373dc8eef5d56be42de57bbbfd9dc1abbe35dbb296b2270b415ced41",
+        "packagedClasses": {
+          "BankScreen": [
+            "net/dochi/gameeditor/client/BankScreen.class"
+          ],
+          "DialogueNodeGui": [
+            "net/dochi/gameeditor/dialogue/DialogueNodeGui.class"
+          ],
+          "TeleporterEditorScreen": [
+            "net/dochi/gameeditor/client/TeleporterEditorScreen.class"
+          ],
+          "QuestObjectiveConditionUi": [
+            "net/dochi/gameeditor/client/QuestObjectiveConditionUi.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_rpg_maker-0.3.4-neoforge-26.3.jar",
+        "sha256": "5333f171d13ebc8002791647ccb2b974ea426da473750ff25e1054e6de610106",
+        "packagedClasses": {
+          "BankScreen": [
+            "net/dochi/gameeditor/client/BankScreen.class"
+          ],
+          "DialogueNodeGui": [
+            "net/dochi/gameeditor/dialogue/DialogueNodeGui.class"
+          ],
+          "TeleporterEditorScreen": [
+            "net/dochi/gameeditor/client/TeleporterEditorScreen.class"
+          ],
+          "QuestObjectiveConditionUi": [
+            "net/dochi/gameeditor/client/QuestObjectiveConditionUi.class"
+          ]
+        }
+      }
+    ],
+    "DCE": [
+      {
+        "file": "dochi_cobblemon_editor-0.3.2-fabric-1.21.1.jar",
+        "sha256": "a9d5623dc8bcfb1ea64763f8689ed9f5c52ecf985bffac0376e82de94b6f0c29",
+        "packagedClasses": {
+          "PhoneTrainerPolicyScreen": [
+            "net/hodu/cobblenpc/client/PhoneTrainerPolicyScreen.class"
+          ],
+          "PokeBallEditorScreen": [
+            "net/hodu/cobblenpc/client/PokeBallEditorScreen.class"
+          ],
+          "CobbleSpawnerEncounters": [
+            "net/hodu/cobblenpc/CobbleSpawnerEncounters.class"
+          ],
+          "DceCoreRuntime": [
+            "net/hodu/dce/core/DceCoreRuntime.class"
+          ]
+        }
+      },
+      {
+        "file": "dochi_cobblemon_editor-0.3.2-neoforge-1.21.1.jar",
+        "sha256": "f4646c362d1a7d4b2cec29ca73c82f839ea67cbc964504ed3925bc673a487f71",
+        "packagedClasses": {
+          "PhoneTrainerPolicyScreen": [
+            "net/hodu/cobblenpc/client/PhoneTrainerPolicyScreen.class"
+          ],
+          "PokeBallEditorScreen": [
+            "net/hodu/cobblenpc/client/PokeBallEditorScreen.class"
+          ],
+          "CobbleSpawnerEncounters": [
+            "net/hodu/cobblenpc/CobbleSpawnerEncounters.class"
+          ],
+          "DceCoreRuntime": [
+            "net/hodu/dce/core/DceCoreRuntime.class"
+          ]
+        }
+      }
+    ]
+  },
+  "validation": {
+    "build": {
+      "documents": 1000
+    },
+    "docs": {
+      "modCards": 12,
+      "imageReferences": 1727,
+      "videoReferences": 325,
+      "brokenRoutes": 0
+    },
+    "translations": {
+      "portugueseSpanishFrenchComparisons": 600
+    },
+    "desktopAndMobile": {
+      "views": 110,
+      "routes": [
+        "mob-editor/battleworks-mob-presets",
+        "mob-editor/battleworks-hit-regions",
+        "dochi-npc-core/npc-core-names-poses",
+        "dochi-npc-core/npc-core-nature-travel",
+        "core/bank-editor",
+        "core-fabric/bank-editor",
+        "core/teleporter",
+        "drm-cobblemon-editor/cobblemon-phone",
+        "drm-cobblemon-editor/cobblemon-dce-spawner",
+        "drm-cobblemon-editor/cobblemon-pokeball-editor",
+        "drm-cobblemon-editor/cobblemon-editor-setup"
+      ],
+      "errors": [],
+      "viewports": [
+        390,
+        1440
+      ],
+      "languages": [
+        "ko",
+        "en",
+        "pt",
+        "es",
+        "fr"
+      ]
+    },
+    "video": {
+      "desktopAndMobileViews": 180,
+      "uniqueRecordings": 15,
+      "checks": [
+        "autoplay",
+        "mute",
+        "seek",
+        "pause",
+        "loop",
+        "MP4 fallback",
+        "reduced motion"
+      ],
+      "errors": []
+    },
+    "originalDocsBackup": "_backups/docs-refresh-20261129-four-mods/"
+  }
+}

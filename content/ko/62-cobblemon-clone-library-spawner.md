@@ -7,13 +7,15 @@ product: drm-cobblemon-editor
 category: 클론과 스포너
 section: world-tools
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.2
 audience: 코블몬 NPC를 재사용하거나 웨이브로 소환하는 제작자
 tags:
   - clone-library
   - npc-spawner
   - soul-stone
 ---
+
+이 페이지에서는 기존 DRM 스포너와 클론을 다룹니다. 풀숲 조우와 독립 실행용 블록은 [DCE 스포너로 풀숲 조우 만들기](#drm-cobblemon-editor/cobblemon-dce-spawner).
 
 ## 완성한 트레이너를 다시 배치하기
 

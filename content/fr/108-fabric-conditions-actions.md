@@ -7,7 +7,7 @@ product: core-fabric
 category: Systèmes centraux
 section: dialogue-editor
 status: Stable
-version: 0.3.1
+version: 0.3.4
 audience: Script / créateurs de données
 tags:
   - condition
@@ -21,6 +21,8 @@ translationMethod: assisted
 **Condition list** contrôle si un choix est visible. **Choice actions** contrôle ce que le clic fait. « N’a pas reçu le cadeau » est une condition; « donner des pommes et enregistrer la réclamation » est une action.
 
 Sélectionnez un nœud général, ouvrez **Choices**, puis sélectionnez le choix sur la gauche. **Label** à droite se trouve le texte du bouton du joueur. Les deux onglets ci-dessous modifient les conditions et les actions séparément.
+
+Dans une condition **Quest Objective**, choisissez la quête, puis un objectif qui y est défini. Vérifiez son ID si les noms se ressemblent. Un objectif absent ou supprimé fait échouer la condition. Utilisez une condition de quête distincte pour vérifier la quête entière.
 
 ## Montrez-le seulement avant que le cadeau ne soit réclamé
 

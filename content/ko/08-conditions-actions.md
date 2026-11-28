@@ -7,7 +7,7 @@ product: core
 category: 다이얼로그 에디터
 section: dialogue-editor
 status: 안내
-version: 0.3.1
+version: 0.3.4
 audience: 대화 제작자
 tags:
   - condition
@@ -19,6 +19,8 @@ tags:
 일반 대화 노드의 **Choices**에서 선택지 하나를 고릅니다. **Label**은 버튼 글자, **Condition list**는 버튼이 보일 조건, **Choice actions**는 눌렀을 때 실행할 동작입니다.
 
 ‘선물을 아직 안 받은 사람’은 조건이고, ‘사과를 주고 받은 것으로 기록하기’는 액션입니다. 조건만 만들면 사과가 지급되지 않고, 지급 액션만 만들면 다시 받을 수 있습니다.
+
+**Quest Objective** 조건은 먼저 퀘스트를 고르고 그 퀘스트에 정의된 목표를 하나 고릅니다. 제목이 비슷한 목표는 ID를 확인하세요. 선택한 목표가 없거나 삭제됐으면 조건은 통과하지 않습니다. 전체 퀘스트 완료 여부는 목적에 맞는 별도 퀘스트 조건으로 확인합니다.
 
 ## Forge에서 보상 예제 불러오기
 

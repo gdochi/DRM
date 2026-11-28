@@ -7,7 +7,7 @@ product: mob-editor
 section: start
 category: BattleWorks
 status: Guide
-version: 0.1.7
+version: 0.1.9
 audience: Beginners and combat creators
 tags:
   - battleworks
@@ -15,6 +15,12 @@ tags:
 ---
 
 BattleWorks 0.1.7 also offers [Simple edit and attack recipes](#mob-editor/battleworks-authoring). This page keeps the Build Assist exercise so you can learn each value. Open it with the wand or optional DRM Core, and use Detailed edit for the stage settings below. The 0.1.6 captures retain their original versions.
+
+## Change damage in the in-game lesson
+
+In a blank draft, open **Make your first attack → Edit this example**. Change **Damage** from 6 to 10 and use **Preview this attack** to check the preview value and contact timing. **Learn hit timing** opens the next lesson. Use the steps below to save and apply a combat file for the world.
+
+![Open the first attack example and preview the attack with damage set to 10.](assets/media/guides/four-mods-20261129/battleworks-practice-damage.mp4 "BattleWorks 0.1.9 / NeoForge 1.21.1, English UI. Edit this example → Damage from 6 to 10 → Preview this attack.")
 
 ## What you will build
 
