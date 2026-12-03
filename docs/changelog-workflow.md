@@ -17,6 +17,8 @@
 
 ## 공개 기준
 
+- 2026-12-03 사용자 요청으로 코블몬 에디터 0.3.3의 `[LOG] Change Log/Dochi's Cobblemon Editor/0.3.3.md` 원문 9개 항목을 작성자 기록으로 반영한다. 공통 변경은 Fabric·NeoForge 1.21.1에 표시한다. 몬스터볼 프리셋 개선은 Fabric 1.21.1, 몬스터볼 에디터 추가는 NeoForge 1.21.1에 표시한다.
+
 - 2026-11-29 사용자 요청으로 BattleWorks 0.1.9의 `[LOG] Change Log/배틀워크스/0.1.9.md` 원문 25개 항목을 작성자 기록으로 반영한다. 공통 변경은 Forge 1.20.1과 Fabric·NeoForge 1.21.1/26.3에 표시한다. TaCZ 연동과 Ashline Marshal 변경은 Forge 1.20.1 및 Fabric·NeoForge 1.21.1에, Punish Shield 충돌 수정은 Forge 1.20.1에만 표시한다.
 
 - 2026-11-29 사용자 요청으로 DRM 0.3.4의 `[LOG] Change Log/DRM/0.3.4.md` 원문 25개 항목을 작성자 기록으로 반영한다. 공통 변경 24개는 Forge 1.20.1과 Fabric·NeoForge 1.21.1/26.3에 표시한다. DNPC 대화 초상화의 GeckoLib 스킨 수정은 Fabric·NeoForge 1.21.1/26.3에만 표시한다.

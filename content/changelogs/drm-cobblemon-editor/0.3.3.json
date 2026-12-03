@@ -1,0 +1,19 @@
+{
+  "product": "drm-cobblemon-editor",
+  "version": "0.3.3",
+  "projectId": 1614833,
+  "source": "author",
+  "publishedAt": "2026-12-03T14:24:37.000Z",
+  "environments": [
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## Dochi's Cobblemon Editor\r\n### 0.3.3 Change Log\r\n> Dochi NPC Cobblebike driving requires Dochi NPC and DRM with its actor API.\r\n> Existing hidden trainer encounters continue to work.\r\n#### Global\r\n##### Added\r\n* Added 15 rideable Cobblebikes with adjustable riding performance and Pokémon party bonuses.\r\n* Added subtitle-only trainer dialogue layouts with transparent backgrounds and hidden choice buttons.\r\n* Added support for spawning saved Dochi NPC templates from the DCE Spawner.\r\n* Added regular Pokémon spawning with configurable species, level ranges, and weights.\r\n* Added trainer battle rewards that complete DRM quests or individual objectives.\r\n##### Fixed\r\n* Fixed a potential startup crash with mods that replace third-person held-item rendering.\r\n##### Changed\r\n* Changed DCE Spawner setup to select a spawn target and method separately.\r\n#### Fabric 1.21.1\r\n##### Improved\r\n* Improved eight Poké Ball presets with painted shells and matching inventory icons in saved templates.\r\n#### NeoForge 1.21.1\r\n##### Added\r\n* Added the Poké Ball Editor to save, load, and preview custom designs.\r\n",
+  "html": "<blockquote>\n<p>Dochi NPC Cobblebike driving requires Dochi NPC and DRM with its actor API.</p>\n<p>Existing hidden trainer encounters continue to work.</p>\n</blockquote>\n<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added 15 rideable Cobblebikes with adjustable riding performance and Pokémon party bonuses.</li>\n<li>Added subtitle-only trainer dialogue layouts with transparent backgrounds and hidden choice buttons.</li>\n<li>Added support for spawning saved Dochi NPC templates from the DCE Spawner.</li>\n<li>Added regular Pokémon spawning with configurable species, level ranges, and weights.</li>\n<li>Added trainer battle rewards that complete DRM quests or individual objectives.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed a potential startup crash with mods that replace third-person held-item rendering.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed DCE Spawner setup to select a spawn target and method separately.</li>\n</ul>\n<h4>Fabric 1.21.1</h4>\n<h5>Improved</h5>\n<ul>\n<li>Improved eight Poké Ball presets with painted shells and matching inventory icons in saved templates.</li>\n</ul>\n<h4>NeoForge 1.21.1</h4>\n<h5>Added</h5>\n<ul>\n<li>Added the Poké Ball Editor to save, load, and preview custom designs.</li>\n</ul>\n"
+}
