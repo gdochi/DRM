@@ -1,0 +1,15 @@
+{
+  "product": "core",
+  "version": "0.3.5",
+  "projectId": 1575859,
+  "source": "author",
+  "publishedAt": "2026-12-04T13:46:14.273Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    }
+  ],
+  "markdown": "## DRM\n### 0.3.5 Change Log\n#### Global\n##### Fixed\n* Fixed repeatable quests unlocking immediately when configured with extremely long cooldowns.\n* Fixed the Korean wording for adjusting bank interest.\n##### Improved\n* Improved currency HUD refreshes by avoiding unnecessary disk reads when the server sends no currencies.\n* Improved server performance during playback of scenes with many timed events.\n#### Forge 1.20.1\n##### Fixed\n* Fixed NPC Shop purchase rows expanding together when a product has a long name or price.\n#### Fabric & NeoForge 1.21.1 / Fabric & NeoForge 26.3\n##### Changed\n* Changed the NPC Spawner's appearance to a stepped red crystal on a dark iron pedestal.\n##### Improved\n* Improved nearby player detection for NPC Spawners while preserving addon spawn conditions.\n#### NeoForge 1.21.1 / NeoForge 26.3\n##### Fixed\n* Fixed quests set to manual turn-in completing automatically when players met their objectives.\n",
+  "html": "<h4>Global</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed repeatable quests unlocking immediately when configured with extremely long cooldowns.</li>\n<li>Fixed the Korean wording for adjusting bank interest.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved currency HUD refreshes by avoiding unnecessary disk reads when the server sends no currencies.</li>\n<li>Improved server performance during playback of scenes with many timed events.</li>\n</ul>\n<h4>Forge 1.20.1</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed NPC Shop purchase rows expanding together when a product has a long name or price.</li>\n</ul>\n<h4>Fabric &amp; NeoForge 1.21.1 / Fabric &amp; NeoForge 26.3</h4>\n<h5>Changed</h5>\n<ul>\n<li>Changed the NPC Spawner's appearance to a stepped red crystal on a dark iron pedestal.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved nearby player detection for NPC Spawners while preserving addon spawn conditions.</li>\n</ul>\n<h4>NeoForge 1.21.1 / NeoForge 26.3</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed quests set to manual turn-in completing automatically when players met their objectives.</li>\n</ul>\n"
+}
