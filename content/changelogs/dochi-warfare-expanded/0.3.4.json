@@ -1,0 +1,23 @@
+{
+  "product": "dochi-warfare-expanded",
+  "version": "0.3.4",
+  "projectId": 1723538,
+  "source": "author",
+  "publishedAt": "2026-12-04T13:24:29.010Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## DWE\n### 0.3.4 Change Log\n> **Important:** Use the same DWE 0.3.4 build on the client and server.\n#### Global\n##### Added\n* Added an admin command to reset a player's tactical cooldowns for one group or all groups.\n* Added a server setting for the maximum number of chunks per tactical order.\n##### Fixed\n* Fixed bombardment aircraft flying higher than their configured altitude over flat terrain.\n* Fixed bombardment aircraft staying above their configured altitude after clearing terrain.\n* Fixed bombardment aircraft ending successful passes before crossing the target.\n##### Changed\n* Changed the minimum bombardment altitude to 10 blocks above the target.\n##### Improved\n* Improved tactical equipment artwork with an analog radio dial and a clearer handheld tablet map.\n* Improved tactical designation with device status icons beside the gauge and a separate directional ground marker.\n* Improved tactical order reload messages to show how many orders are ready to use.\n* Improved tactical order feedback by showing failure reasons in chat, including the configured chunk limit.\n* Improved heading input by automatically wrapping angles for bombardment and fire support.\n",
+  "html": "<h3>0.3.4 Change Log</h3>\n<blockquote><p><strong>Important:</strong> Use the same DWE 0.3.4 build on the client and server.</p></blockquote>\n<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added an admin command to reset a player's tactical cooldowns for one group or all groups.</li>\n<li>Added a server setting for the maximum number of chunks per tactical order.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed bombardment aircraft flying higher than their configured altitude over flat terrain.</li>\n<li>Fixed bombardment aircraft staying above their configured altitude after clearing terrain.</li>\n<li>Fixed bombardment aircraft ending successful passes before crossing the target.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed the minimum bombardment altitude to 10 blocks above the target.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved tactical equipment artwork with an analog radio dial and a clearer handheld tablet map.</li>\n<li>Improved tactical designation with device status icons beside the gauge and a separate directional ground marker.</li>\n<li>Improved tactical order reload messages to show how many orders are ready to use.</li>\n<li>Improved tactical order feedback by showing failure reasons in chat, including the configured chunk limit.</li>\n<li>Improved heading input by automatically wrapping angles for bombardment and fire support.</li>\n</ul>\n"
+}
