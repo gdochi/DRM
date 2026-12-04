@@ -1,0 +1,31 @@
+{
+  "product": "dochi-npc-core",
+  "version": "0.1.7",
+  "projectId": 1764663,
+  "source": "author",
+  "publishedAt": "2026-12-04T10:40:19.816Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## DNPC\n### 0.1.7 Change Log\n#### Global\n##### Added\n* Added NPC kill reputation penalties with group defaults and per-NPC overrides in Relationships.\n* Added per-NPC X, Y, and Z model position offsets to the Appearance editor.\n##### Fixed\n* Fixed NPCs using the default greeting standing up when right-clicked while sitting or lying down.\n##### Changed\n* Changed Mods Config to match the DRM layout and group keybind and NPC editing settings.\n##### Improved\n* Improved standalone UI visuals with textured controls when the DRM interface is unavailable.\n#### Fabric & NeoForge 26.3\n##### Fixed\n* Fixed a client crash while carrying a DNPC with Carry On.\n",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added NPC kill reputation penalties with group defaults and per-NPC overrides in Relationships.</li>\n<li>Added per-NPC X, Y, and Z model position offsets to the Appearance editor.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed NPCs using the default greeting standing up when right-clicked while sitting or lying down.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed Mods Config to match the DRM layout and group keybind and NPC editing settings.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved standalone UI visuals with textured controls when the DRM interface is unavailable.</li>\n</ul>\n<h4>Fabric &amp; NeoForge 26.3</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed a client crash while carrying a DNPC with Carry On.</li>\n</ul>\n"
+}
