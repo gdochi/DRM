@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Opérations
 section: operations
 status: Projet
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 audience: Opérateurs de serveur et éditeurs de contenu
 tags:
   - paths
@@ -19,7 +19,7 @@ translationMethod: assisted
 
 En Créatif ou en tant qu’opérateur, exécutez `/dce` ou utilisez **DCE Core** (`dochi_cobblemon_editor:dce_core`) depuis son onglet créatif. DCE intègre son propre noyau. Les générateurs et objets DRM et l’association DNPC par DRM utilisent les mods correspondants.
 
-[Installation actuelle](#drm-cobblemon-editor/cobblemon-editor-setup) · [Créer des rencontres dans l’herbe avec DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Contacts et appels du Cobblephone](#drm-cobblemon-editor/cobblemon-phone)
+[Installation actuelle](#drm-cobblemon-editor/cobblemon-editor-setup) · [Faites apparaître des PNJ et des Pokémon avec DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Roulez, placez et réglez les Cobblebikes](#drm-cobblemon-editor/cobblemon-cobblebike) · [Contacts et appels du Cobblephone](#drm-cobblemon-editor/cobblemon-phone)
 
 ## Vérifiez d'abord le fichier enregistré et la liaison PNJ
 

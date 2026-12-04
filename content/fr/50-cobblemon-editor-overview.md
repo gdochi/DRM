@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Aperçu général
 section: overview
 status: Projet
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 audience: Créateurs construisant Cobblemon PNJ et magasins
 tags:
   - cobblemon
@@ -21,10 +21,13 @@ translationMethod: assisted
 
 En Créatif ou en tant qu’opérateur, exécutez `/dce` ou utilisez **DCE Core** (`dochi_cobblemon_editor:dce_core`) depuis son onglet créatif. DCE intègre son propre noyau. Les générateurs et objets DRM et l’association DNPC par DRM utilisent les mods correspondants.
 
+La version 0.3.3 ajoute 15 Cobblebikes, les modèles DNPC et l’apparition ordinaire de Pokémon dans DCE Spawner, les récompenses de quête DRM et les dialogues d’entraîneur sous forme de sous-titres.
+
 - [Installation actuelle](#drm-cobblemon-editor/cobblemon-editor-setup)
-- [Créer des rencontres dans l’herbe avec DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner)
+- [Faites apparaître des PNJ et des Pokémon avec DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner)
+- [Roulez, placez et réglez les Cobblebikes](#drm-cobblemon-editor/cobblemon-cobblebike)
 - [Contacts et appels du Cobblephone](#drm-cobblemon-editor/cobblemon-phone)
-- [Concevoir une Poké Ball personnalisée](#drm-cobblemon-editor/cobblemon-pokeball-editor)
+- [Enregistrez des modèles de Poké Ball](#drm-cobblemon-editor/cobblemon-pokeball-editor)
 - [Remise de Pokémon et quêtes externes](#drm-cobblemon-editor/cobblemon-trainer-quests)
 - [IA et règles de combat](#drm-cobblemon-editor/cobblemon-battle-rules)
 

@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Draft
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.3
 audience: 조건부 전투와 결과 처리를 설계하는 제작자
 tags:
   - conditions
@@ -175,3 +175,7 @@ Pokemon Itself는 포켓몬 한 마리와 Cobblemon PVE 전투를 만들고 같�
 ## 배틀 후 DRM 대화
 
 애프터 액션에서 **배틀 후 대화 열기**를 고르고 🔍로 대화 세트를 지정합니다. 승리·패배·도주·포획·종료 조건, 확률과 반복 정책을 다른 액션처럼 설정합니다. DNPC 트레이너에서도 사용하며 전투 잠금·복귀가 끝난 뒤 대화를 엽니다. 그 대화에 `go_battle`을 넣을 필요는 없습니다. 실행하지 못한 액션은 기존 미실행 액션 저장·재시도 흐름을 사용합니다.
+
+## 배틀 결과로 DRM 퀘스트 진행하기
+
+**Battle Config → After Actions**에서 승리 등 발동할 배틀 결과를 정한 뒤 **Complete DRM Quest** 또는 **Complete DRM Objective**를 추가합니다. 🔍에서 서버에 저장한 퀘스트를 고르고, 개별 목표를 완료하는 액션이면 해당 퀘스트의 목표도 고릅니다. 저장 뒤 그 트레이너와 배틀하고 DRM 퀘스트 저널의 진행을 확인합니다. 이 두 보상은 DRM 퀘스트를 사용하는 서버에서 설정합니다.

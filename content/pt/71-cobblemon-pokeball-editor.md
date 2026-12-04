@@ -1,13 +1,13 @@
 ---
-title: Crie uma Poké Bola personalizada
+title: Salve modelos de design de Poké Bola
 slug: cobblemon-pokeball-editor
 order: 572
-description: Edite as texturas de lançamento e inventário, salve um desenho e registre um item separado.
+description: Edite o modelo lançado e o ícone de inventário da Poké Bola e salve o design como modelo.
 product: drm-cobblemon-editor
 section: operations
 category: Poké Ball Editor
 status: Guide
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 tags:
   - cobblemon
   - pokeball
@@ -15,18 +15,14 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Crie um rascunho
+## Crie e reabra um design
 
-1. Abra o **Poké Ball Editor** por `/dce` e selecione **Base ball**. Abra um desenho integrado em **Templates** ou escolha **Create New**.
-2. Ajuste a textura de lançamento e o ícone do inventário separadamente. Escolha texturas de um pacote ou use as cores e ferramentas de pintura do editor. Compare o modelo lançado e o ícone na prévia.
-3. Use **Save As** para salvar no servidor. Abra o arquivo novamente em **Templates → Load**. Para trocar a aparência da bola de base escolhida, aplique a alteração com essa bola selecionada.
+1. Abra **Poké Ball Editor** por `/dce`. Em **Templates**, abra uma bola base, uma predefinição integrada ou um design salvo.
+2. Confira as texturas de lançamento e inventário separadamente. Use ferramentas de pintura ou texturas e compare as prévias.
+3. Use **Save As** para nomear e salvar o design no servidor. Reabra por **Load** ou **Templates**. Para atualizar o mesmo arquivo, use **Save**.
 
-![O editor mostra o modelo lançado, o ícone no inventário e a lista de desenhos.](assets/media/guides/four-mods-20261129/dce-pokeball-editor.png "DCE 0.3.2 / NeoForge 1.21.1, interface em inglês. Compare as duas texturas na prévia antes de registrar.")
+Na versão 0.3.3, o editor salva, abre e pré-visualiza modelos. As bolas base de Cobblemon mantêm o visual original no inventário e no lançamento. A versão 0.3.3 removeu do editor o registro de itens e a edição de receitas.
 
-## Registre um item separado
+![Prévias do modelo lançado e do ícone da Poké Bola](assets/media/guides/four-mods-20261129/dce-pokeball-editor.png "DCE 0.3.2 / NeoForge 1.21.1, interface em inglês. A imagem mostra as duas prévias.")
 
-1. Em **Registered items**, indique um novo ID, como `dochi_cobblemon_editor:harbor_ball`. **Register current design** salva o visual e a bola de base e põe o item na fila para registro.
-2. No modo solo, reinicie o Minecraft por completo. Em um servidor dedicado, confira o registro depois de reiniciar o servidor e reconectar com clientes reiniciados. Abra a bola em **Registered items** e confira o ícone e o lançamento no jogo. Antes de reiniciar um servidor dedicado, distribua as definições de `config/dochi_cobblemon_editor/pokeball_items.json` do servidor para o mesmo caminho em cada cliente.
-3. Em **Crafting Recipe**, você pode ativar uma receita personalizada com ou sem forma, definir os ingredientes e a quantidade produzida e aplicar ao mundo.
-
-[Instalação e ferramentas de operador](#drm-cobblemon-editor/cobblemon-editor-setup)
+[Instalação e ferramentas do operador](#drm-cobblemon-editor/cobblemon-editor-setup)

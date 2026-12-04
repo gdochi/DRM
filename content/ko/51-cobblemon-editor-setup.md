@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: 설치
 section: setup
 status: Draft
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 audience: 서버 운영자와 처음 설치하는 제작자
 tags:
   - setup
@@ -15,13 +15,17 @@ tags:
   - npc
 ---
 
-## DCE 0.3.2 설치와 독립 실행
+## DCE 0.3.3 설치와 독립 실행
 
 Minecraft **1.21.1 / Java 21**에서 같은 로더용 **DCE**와 **Cobblemon**을 설치합니다. Fabric은 설치한 모드가 요구하는 Fabric API를 준비하고, 설정 화면을 열려면 Mod Menu를 설치합니다. NeoForge에서는 내장 모드 목록에서 DCE 설정을 엽니다. 멀티플레이는 서버와 클라이언트의 로더 및 모드를 맞춥니다.
 
 운영자 또는 크리에이티브에서 `/dce`를 실행하거나 크리에이티브 탭의 **DCE Core**(`dochi_cobblemon_editor:dce_core`)를 사용합니다. DCE에는 전용 코어가 들어 있습니다. 기존 DRM 스포너·아이템과 DRM을 통한 DNPC 연결에는 해당 모드를 함께 설치합니다.
 
 코블몬 내장 트레이너는 DCE Core로 우클릭하거나 `/dce editor <target>`으로 직접 엽니다. DRM을 설치했다면 DRM Core도 사용할 수 있습니다. 수정한 파티와 규칙은 상단 **Apply**로 대상에게 적용한 뒤 시험합니다. 아래 실습은 DRM과 DNPC를 연결하는 경우입니다.
+
+**0.3.3으로 업데이트한 뒤** 기존 스포너를 열어 소환 대상과 방식을 확인하세요. 크리에이티브 탭에서 코블바이크 키트와 설치기를 꺼낼 수 있고, `/dce`에서 주행 성능을 편집할 수 있습니다.
+
+[DCE 스포너로 NPC·포켓몬 소환과 풀숲 조우 만들기](#drm-cobblemon-editor/cobblemon-dce-spawner) · [코블바이크 탑승·설치·성능 편집](#drm-cobblemon-editor/cobblemon-cobblebike)
 
 ![게임에서 dce 명령으로 DCE의 편집기 선택기를 엽니다.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, 영문 UI. DCE 코어의 편집기 선택 화면입니다.")
 

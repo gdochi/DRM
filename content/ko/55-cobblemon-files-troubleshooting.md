@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: 운영
 section: operations
 status: Draft
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 audience: 서버 운영자와 콘텐츠 배포자
 tags:
   - paths
@@ -17,7 +17,7 @@ tags:
 
 운영자 또는 크리에이티브에서 `/dce`를 실행하거나 크리에이티브 탭의 **DCE Core**(`dochi_cobblemon_editor:dce_core`)를 사용합니다. DCE에는 전용 코어가 들어 있습니다. 기존 DRM 스포너·아이템과 DRM을 통한 DNPC 연결에는 해당 모드를 함께 설치합니다.
 
-[최신 설치 안내](#drm-cobblemon-editor/cobblemon-editor-setup) · [DCE 스포너로 풀숲 조우 만들기](#drm-cobblemon-editor/cobblemon-dce-spawner) · [코블폰 연락처와 통화](#drm-cobblemon-editor/cobblemon-phone)
+[최신 설치 안내](#drm-cobblemon-editor/cobblemon-editor-setup) · [DCE 스포너로 NPC·포켓몬 소환과 풀숲 조우 만들기](#drm-cobblemon-editor/cobblemon-dce-spawner) · [코블바이크 탑승·설치·성능 편집](#drm-cobblemon-editor/cobblemon-cobblebike) · [코블폰 연락처와 통화](#drm-cobblemon-editor/cobblemon-phone)
 
 ## 저장한 파일과 NPC 연결부터 확인하기
 

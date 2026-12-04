@@ -1,6 +1,64 @@
 {
   "description": "Screenshot environments from reviewed capture records; these describe the images, not a mod compatibility matrix.",
   "captures": {
+    "assets/media/guides/dce-033/spawner-modes.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/dce-033/spawner-modes.png",
+      "webm": "assets/media/guides/dce-033/spawner-modes.webm",
+      "durationMs": 18161.64
+    },
+    "assets/media/guides/dce-033/spawner-modes.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dce-033/cobblebike-editor.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dce-033/cobblebike-first-ride.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/dce-033/cobblebike-first-ride.png",
+      "webm": "assets/media/guides/dce-033/cobblebike-first-ride.webm",
+      "durationMs": 15900
+    },
+    "assets/media/guides/dce-033/cobblebike-first-ride.png": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dce-033/cobblebike-installer.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "poster": "assets/media/guides/dce-033/cobblebike-installer.png",
+      "webm": "assets/media/guides/dce-033/cobblebike-installer.webm",
+      "durationMs": 6700
+    },
+    "assets/media/guides/dce-033/cobblebike-installer.png": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
     "assets/media/guides/cobble-release-20261109/badge-create.mp4": {
       "minecraft": "1.21.1",
       "loader": "NeoForge",

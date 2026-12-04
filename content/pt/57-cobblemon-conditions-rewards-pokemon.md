@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Cobblemon Editor
 section: trainer
 status: Rascunho
-version: Fabric / NeoForge 0.2.9
+version: Fabric / NeoForge 0.3.3
 audience: Criadores construindo batalhas condicionais e Pokémon NPCs
 tags:
   - conditions
@@ -128,3 +128,7 @@ A remoção consciente de componentes corresponde tanto à identificação quant
 ## Pós-batalha DRM diálogo
 
 Escolha **Open dialogue after battle** em After Actions e procure por um conjunto de diálogos. Configure as condições de resultado, probabilidade e repetição como com outras ações. DNPC Treinadores apoiam esse caminho depois que a batalha trava e retornam ao final. O diálogo não precisa de `go_battle`. Ações não executadas usam o armazenamento de ação pendente existente e o fluxo de trabalho de repetição.
+
+## Avance uma missão DRM após a batalha
+
+Em **Battle Config → After Actions**, escolha o resultado que dispara a ação, como vitória. Adicione **Complete DRM Quest** ou **Complete DRM Objective**. Use 🔍 para escolher uma missão do servidor e, na segunda opção, o objetivo. Salve, enfrente o treinador e confira o diário de missões do DRM. As duas ações usam as missões DRM do servidor.

@@ -979,11 +979,27 @@
           "label_ru": "Клоны и спавнеры",
           "label_zh": "克隆与生成器",
           "label_ja": "クローンとスポナー",
-          "description": "Add travel, popups and NPC appearances, or manage a world.",
-          "description_ko": "이동 지점·팝업·NPC 외형을 만들고 월드를 관리합니다.",
-          "description_ru": "Многоразовые клоны тренеров/покемонов и DRM Core NPC Spawner.",
-          "description_zh": "可复用的训练师/宝可梦克隆与 DRM Core NPC Spawner。",
-          "description_ja": "再利用できるトレーナー／ポケモンクローンとDRM Core NPC Spawner。"
+          "description": "Reuse saved NPCs and set up Pokémon spawns and grass encounters.",
+          "description_ko": "저장한 NPC를 재사용하고 포켓몬 일반 소환과 풀숲 조우를 설정합니다.",
+          "description_pt": "Reutilize NPCs e configure a geração de Pokémon e encontros na grama.",
+          "description_es": "Reutiliza PNJ y configura la aparición de Pokémon y los encuentros en la hierba.",
+          "description_fr": "Réutilisez des PNJ et configurez les apparitions de Pokémon et les rencontres dans l’herbe.",
+          "description_ru": "Повторно используйте сохранённых NPC и настройте появление покемонов и встречи в траве.",
+          "description_zh": "复用已保存的 NPC，并设置宝可梦生成和草丛遭遇。",
+          "description_ja": "保存済みのNPCを再利用し、ポケモンのスポーンと草むらでの遭遇を設定します。"
+        },
+        {
+          "id": "cobblebike",
+          "label": "Cobblebike",
+          "label_ko": "코블바이크",
+          "description": "Ride and install bikes, then tune performance and party bonuses.",
+          "description_ko": "코블바이크를 타고 설치하고 주행 성능과 파티 보너스를 설정합니다.",
+          "description_pt": "Pilote e instale bicicletas e ajuste o desempenho e os bônus de equipe.",
+          "description_es": "Monta e instala bicicletas y ajusta su rendimiento y las bonificaciones de equipo.",
+          "description_fr": "Roulez, installez des vélos et réglez leurs performances et les bonus d’équipe.",
+          "description_ru": "Катайтесь, устанавливайте велосипеды и настраивайте их характеристики и бонусы команды.",
+          "description_zh": "骑乘并安装自行车，调整性能与队伍加成。",
+          "description_ja": "自転車に乗って設置し、走行性能と手持ちボーナスを調整します。"
         },
         {
           "id": "operations",

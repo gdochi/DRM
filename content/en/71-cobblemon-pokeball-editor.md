@@ -1,30 +1,26 @@
 ---
-title: Design a custom Poké Ball
+title: Save Poké Ball design templates
 slug: cobblemon-pokeball-editor
 order: 572
-description: Edit thrown and inventory textures, save a design and register it as a separate item.
+description: Edit a Poké Ball’s thrown model and inventory icon and save the design as a template.
 product: drm-cobblemon-editor
 section: operations
 category: Poké Ball Editor
 status: Guide
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 tags:
   - cobblemon
   - pokeball
 ---
 
-## Create a design draft
+## Create and reopen a design
 
-1. Open **Poké Ball Editor** from `/dce` and select a **Base ball**. Open a built-in design under **Templates** or choose **Create New**.
-2. Set the thrown texture and inventory icon separately. Choose textures from a resource pack or use the editor's colors and paint tools. Compare the thrown model and item icon in the preview.
-3. Use **Save As** to store the design on the server. Reopen it from **Templates → Load**. To change the selected base ball's appearance, use the editor's apply action with that ball selected.
+1. Open **Poké Ball Editor** from `/dce`. Under **Templates**, open a base ball, a built-in preset or a saved design.
+2. Inspect the thrown texture and inventory icon separately. Use the paint tools or textures and compare the two previews.
+3. Choose **Save As** to name and save the design on the server. Reopen it from **Load** or **Templates**. Use **Save** to update the same file.
 
-![The Poké Ball Editor shows the thrown model, inventory icon and design list.](assets/media/guides/four-mods-20261129/dce-pokeball-editor.png "DCE 0.3.2 / NeoForge 1.21.1, English UI. Compare the separate texture previews before registering.")
+In 0.3.3, the editor saves, loads and previews design templates. Cobblemon’s base balls keep their original inventory and thrown appearance. Item registration and recipe editing were removed from the editor in 0.3.3.
 
-## Register a separate ball item
-
-1. In **Registered items**, set a new ID such as `dochi_cobblemon_editor:harbor_ball`. **Register current design** saves the appearance and base ball and queues the item for registration.
-2. For single-player, fully restart Minecraft. On a dedicated server, check registration after restarting the server and reconnecting from restarted clients. Open the new ball in **Registered items**, then check its inventory icon and thrown appearance in game. Before restarting a dedicated server, distribute its `config/dochi_cobblemon_editor/pokeball_items.json` registry definitions to the same path on each client.
-3. In **Crafting Recipe**, you can enable a custom shaped or shapeless recipe, set ingredients and output count, then apply it to the world.
+![Thrown model and inventory icon previews in Poké Ball Editor](assets/media/guides/four-mods-20261129/dce-pokeball-editor.png "DCE 0.3.2 / NeoForge 1.21.1, English UI. The frame shows the two appearance previews.")
 
 [Installation and operator tools](#drm-cobblemon-editor/cobblemon-editor-setup)

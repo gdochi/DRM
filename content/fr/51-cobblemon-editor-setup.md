@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Configuration
 section: setup
 status: Projet
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 audience: Opérateurs de serveur et créateurs débutants
 tags:
   - setup
@@ -17,13 +17,17 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Installer et ouvrir DCE 0.3.2 en autonome
+## Installer et ouvrir DCE 0.3.3 en autonome
 
 Installez **DCE** et **Cobblemon** pour le même chargeur sous **Minecraft 1.21.1 / Java 21**. Sous Fabric, installez la Fabric API requise et utilisez Mod Menu pour ouvrir les paramètres. Sous NeoForge, utilisez la liste de mods intégrée. En multijoueur, utilisez le même chargeur et les mêmes mods sur le serveur et les clients.
 
 En Créatif ou en tant qu’opérateur, exécutez `/dce` ou utilisez **DCE Core** (`dochi_cobblemon_editor:dce_core`) depuis son onglet créatif. DCE intègre son propre noyau. Les générateurs et objets DRM et l’association DNPC par DRM utilisent les mods correspondants.
 
 Pour modifier un dresseur intégré à Cobblemon, faites un clic droit avec DCE Core ou utilisez `/dce editor <target>`. DRM Core fonctionne également s’il est installé. Utilisez **Apply** dans la barre pour appliquer l’équipe et les règles, puis testez. L’exercice ci-dessous utilise DRM avec DNPC.
+
+**Après la mise à jour vers 0.3.3**, ouvrez les générateurs existants et vérifiez leur cible et leur méthode. Les kits et l’installateur Cobblebike se trouvent dans l’onglet Créatif. Ouvrez l’éditeur depuis `/dce` pour régler la conduite.
+
+[Faites apparaître des PNJ et des Pokémon avec DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Roulez, placez et réglez les Cobblebikes](#drm-cobblemon-editor/cobblemon-cobblebike)
 
 ![Exécutez dce dans le jeu pour ouvrir le sélecteur DCE.](assets/media/guides/four-mods-20261129/dce-standalone-menu.mp4 "DCE 0.3.2 / NeoForge 1.21.1, interface en anglais. Sélecteur intégré au noyau DCE.")
 

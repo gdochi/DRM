@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Operations
 section: operations
 status: Draft
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.3
 audience: Server operators and content publishers
 tags:
   - paths
@@ -17,7 +17,7 @@ tags:
 
 In Creative or as an operator, run `/dce` or use **DCE Core** (`dochi_cobblemon_editor:dce_core`) from its Creative tab. DCE bundles its own core. Existing DRM spawners and items and DRM-backed DNPC binding use their respective installed mods.
 
-[Current installation](#drm-cobblemon-editor/cobblemon-editor-setup) · [Build grass encounters with DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Cobblephone contacts and calls](#drm-cobblemon-editor/cobblemon-phone)
+[Current installation](#drm-cobblemon-editor/cobblemon-editor-setup) · [Spawn NPCs and Pokémon with DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Ride, place and tune Cobblebikes](#drm-cobblemon-editor/cobblemon-cobblebike) · [Cobblephone contacts and calls](#drm-cobblemon-editor/cobblemon-phone)
 
 ## Check the saved file and NPC binding first
 
