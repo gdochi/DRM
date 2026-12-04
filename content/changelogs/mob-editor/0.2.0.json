@@ -1,0 +1,31 @@
+{
+  "product": "mob-editor",
+  "projectId": 1682651,
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "version": "0.2.0",
+  "source": "author",
+  "publishedAt": "2026-12-04T13:53:48.446Z",
+  "markdown": "## 배틀워크스\n### 0.2.0 Change Log\n#### Global\n##### Added\n* Added 13 summonable human and animal zombie presets with unique attacks and eight animated transformations.\n* Added projectile collision presets with searchable damage types and status effects, explosions, ignition, and block sticking.\n* Added optional projectile bursts when an advanced hit region breaks.\n* Added Rune Shard as a ranged attack for the Floating Rune Core.\n##### Fixed\n* Fixed volleys exceeding the active projectile limit per mob.\n* Fixed a pattern inspector divider crossing settings text while scrolling.\n##### Changed\n* Changed Lernaean Hydra's acid globs to poison targets and stick to struck blocks.\n##### Improved\n* Improved server performance when many BattleWorks mobs are idle or fighting.\n* Improved frame rates when rendering groups of BattleWorks mobs.\n",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added 13 summonable human and animal zombie presets with unique attacks and eight animated transformations.</li>\n<li>Added projectile collision presets with searchable damage types and status effects, explosions, ignition, and block sticking.</li>\n<li>Added optional projectile bursts when an advanced hit region breaks.</li>\n<li>Added Rune Shard as a ranged attack for the Floating Rune Core.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed volleys exceeding the active projectile limit per mob.</li>\n<li>Fixed a pattern inspector divider crossing settings text while scrolling.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed Lernaean Hydra's acid globs to poison targets and stick to struck blocks.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved server performance when many BattleWorks mobs are idle or fighting.</li>\n<li>Improved frame rates when rendering groups of BattleWorks mobs.</li>\n</ul>\n"
+}
