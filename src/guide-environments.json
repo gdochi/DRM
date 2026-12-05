@@ -1,6 +1,61 @@
 {
   "description": "Screenshot environments from reviewed capture records; these describe the images, not a mod compatibility matrix.",
   "captures": {
+    "assets/media/guides/dce-033/spawner-trainer-template.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 900
+    },
+    "assets/media/guides/dce-033/spawner-trainer-world.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 900
+    },
+    "assets/media/guides/dce-033/spawner-trainer-management.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 900
+    },
+    "assets/media/guides/dce-033/spawner-trainer-workflow.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 900,
+      "poster": "assets/media/guides/dce-033/spawner-trainer-world.png",
+      "webm": "assets/media/guides/dce-033/spawner-trainer-workflow.webm",
+      "durationMs": 29693.88
+    },
+    "assets/media/guides/dce-033/cobbleball-editor.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 900
+    },
+    "assets/media/guides/dce-033/cobbleball-template-workflow.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 900,
+      "poster": "assets/media/guides/dce-033/cobbleball-template-workflow.png",
+      "webm": "assets/media/guides/dce-033/cobbleball-template-workflow.webm",
+      "durationMs": 21552.86
+    },
+    "assets/media/guides/dce-033/cobbleball-template-workflow.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1600,
+      "height": 900
+    },
     "assets/media/guides/dce-033/spawner-modes.mp4": {
       "minecraft": "1.21.1",
       "loader": "NeoForge",

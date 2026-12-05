@@ -25,7 +25,7 @@ tags:
 - [DCE 스포너로 NPC·포켓몬 소환과 풀숲 조우 만들기](#drm-cobblemon-editor/cobblemon-dce-spawner)
 - [코블바이크 탑승·설치·성능 편집](#drm-cobblemon-editor/cobblemon-cobblebike)
 - [코블폰 연락처와 통화](#drm-cobblemon-editor/cobblemon-phone)
-- [포켓볼 디자인 템플릿 저장하기](#drm-cobblemon-editor/cobblemon-pokeball-editor)
+- [코블볼 디자인 템플릿 저장하기](#drm-cobblemon-editor/cobblemon-pokeball-editor)
 - [포켓몬 인도와 외부 퀘스트](#drm-cobblemon-editor/cobblemon-trainer-quests)
 - [AI와 배틀 규칙](#drm-cobblemon-editor/cobblemon-battle-rules)
 

@@ -2,7 +2,7 @@
 title: Faire apparaître des PNJ et des Pokémon avec DCE Spawner
 slug: cobblemon-dce-spawner
 order: 568
-description: Utilisez des modèles DNPC ou des Pokémon sauvages et configurez les combats dans l’herbe avec DCE 0.3.3.
+description: Faites apparaître des dresseurs, réglez les déclencheurs et gérez les PNJ actifs. Configurez les apparitions de Pokémon et les combats sauvages dans l’herbe.
 product: drm-cobblemon-editor
 section: world-tools
 category: DCE Spawner
@@ -19,7 +19,7 @@ translationMethod: assisted
 
 1. Placez un **DCE Spawner** (`cobble_npc_core:npc_spawner`) depuis l’onglet Créatif. Avec les droits d’édition, faites un clic droit en tenant **DCE Core**.
 2. Choisissez **Spawn Target** et vérifiez **Spawn Method**. Le premier onglet dépend de la combinaison.
-3. Réglez la source et le déclencheur, activez **Spawner enabled**, puis cliquez sur **Save Spawner**. Le monde conserve les réglages précédents jusqu’à l’enregistrement.
+3. Après avoir réglé le mode ou le déclencheur, vérifiez **Spawner enabled** et cliquez sur **Save Spawner**. L’ajout et le retrait d’une source PNJ ainsi que **Save Weight** s’appliquent immédiatement sur le serveur.
 
 | Objectif | Spawn Target | Spawn Method | Onglet |
 | --- | --- | --- | --- |
@@ -29,11 +29,34 @@ translationMethod: assisted
 
 ![Passez des PNJ à l’apparition ordinaire de Pokémon puis aux rencontres dans l’herbe en 0.3.3.](assets/media/guides/dce-033/spawner-modes.mp4 "DCE 0.3.3 / NeoForge 1.21.1, interface anglaise. Saisissez Lixy et repérez les champs de zone et de chance de rencontre.")
 
-## Faites apparaître un modèle DNPC enregistré
+## Faites apparaître votre premier dresseur
 
-Enregistrez le PNJ comme modèle dans DNPC. Pour un entraîneur, liez son équipe, les règles et sa présentation avant d’enregistrer. Sous **NPC → Regular Spawn → NPC Sources**, sélectionnez **Add NPC Source**, recherchez son nom et choisissez l’entrée **DNPC Template**. La liste peut aussi proposer les PNJ DCE enregistrés et les Soul Stones remplies.
+1. Créez un DNPC et activez **Trainer Battle** dans **Trainer Editor** de DCE. Configurez une équipe **vs Trainer**, choisissez **Interaction**, puis validez avec **Apply** sur le PNJ. Associez une présentation selon vos besoins. Interagissez avec le PNJ d’origine à mains vides pour vérifier les réglages. [Configurer un premier dresseur](#drm-cobblemon-editor/cobblemon-editor-setup)
+2. Rouvrez le même PNJ dans l’éditeur DNPC et utilisez **Save to NPC → Save As** pour enregistrer le modèle `route_trainer`. Appliquez les changements d’apparence ou d’équipe au PNJ d’origine avant de réenregistrer son modèle. [Enregistrer un modèle DNPC](#dochi-npc-core/npc-core-templates)
+3. Sur le générateur, ouvrez **NPC → Regular Spawn → Spawn**. Pour un essai près d’un chemin, choisissez **While target is nearby** et réglez **Target radius** sur 8, **Max active** sur 1 et **Cooldown (ticks)** sur 200. Utilisez **Offset X/Y/Z** pour poser les pieds du dresseur sur un sol plat, réglez **Random radius** sur 0, puis cliquez sur **Save Spawner**.
+4. Dans **NPC Sources → Add NPC Source**, recherchez le modèle puis ajoutez l’entrée **DNPC Template**. La même liste peut contenir les **Saved NPC** de DCE et les **Filled Soul Stone**. L’ajout d’une source active le générateur.
+5. En Survie, entrez dans le rayon avec une équipe prête à combattre. Lorsque le dresseur apparaît, interagissez à mains vides pour démarrer le combat. Le déclenchement de l’apparition et celui du combat se règlent séparément.
 
-Sélectionnez une entrée assignée pour modifier son poids. Un poids élevé augmente sa part dans les tirages. Sous **Spawn**, réglez le déclencheur et la position. Pour tester **When target enters**, sortez du rayon puis revenez. L’entraîneur utilise les règles et la présentation liées.
+![Ajoutez un modèle de dresseur, faites apparaître le PNJ et gérez-le dans le monde.](assets/media/guides/dce-033/spawner-trainer-workflow.mp4 "Enregistrement en jeu dans DCE 0.3.3 / NeoForge 1.21.1. Ajoutez le modèle, déclenchez l’apparition en Survie, enregistrez le poids, activez Remove when inactive et désactivez le générateur pour retirer le PNJ.")
+
+![Sélection de route_trainer dans le sélecteur de modèles DNPC.](assets/media/guides/dce-033/spawner-trainer-template.png "DCE 0.3.3 / NeoForge 1.21.1, interface en anglais. Recherchez le modèle de dresseur enregistré et ajoutez-le au générateur.")
+
+![Trail Trainer apparaît près du chemin.](assets/media/guides/dce-033/spawner-trainer-world.png "DCE 0.3.3 / NeoForge 1.21.1. Le dresseur apparaît lorsque le joueur en Survie entre dans le rayon de déclenchement.")
+
+## Réglez les déclencheurs et gérez les dresseurs apparus
+
+| Déclencheur sous **Spawn** | Quand les dresseurs apparaissent |
+| --- | --- |
+| **Continuous** | Remplace un PNJ à la fois lorsqu’une place se libère, selon le délai. Activez **Require target** pour exiger également un joueur admissible dans le rayon. |
+| **While target is nearby** | Remplace un PNJ à la fois tant qu’un joueur admissible reste dans le rayon. |
+| **When target enters** | Tente de faire apparaître jusqu’à **Wave size** PNJ lorsque le premier joueur admissible entre dans la zone. Un aller-retour ne déclenche pas une autre vague tant qu’un autre joueur admissible reste dans la zone. |
+| **On redstone pulse** | Tente de faire apparaître jusqu’à **Wave size** PNJ à chaque passage du signal de redstone de l’état éteint à l’état allumé. Un levier laissé en position allumée ne déclenche qu’une vague. |
+
+- Utilisez **Conditions → Use conditions** pour filtrer les joueurs. Les joueurs en Créatif ou en Spectateur ne comptent pas. **Max active** limite le nombre de PNJ présents simultanément dans chaque mode.
+- Pour mélanger plusieurs dresseurs, définissez le **Weight** de chaque ligne sous **NPC Sources**, puis cliquez sur **Save Weight**. Deux poids de 300 et 100 donnent un rapport de 3:1. La modification s’applique aux prochaines apparitions. Utilisez **Remove NPC** pour retirer une source. **Remove All** apparaît lorsque deux sources ou plus sont affectées.
+- Consultez **Active spawns** et **Last state** pour voir le nombre actuel et le dernier résultat. Pour arrêter les nouvelles apparitions, désactivez **Spawner enabled** et enregistrez. Pour retirer les PNJ déjà apparus, activez **Remove when inactive** ou utilisez **Remove All** pour vider aussi la liste des sources. Le mode par impulsion ne propose pas **Remove when inactive**. Si un dresseur est réservé par un combat, réessayez après la fin du combat.
+
+![Vérifiez le dresseur actif et enregistrez le poids de la source.](assets/media/guides/dce-033/spawner-trainer-management.png "DCE 0.3.3 / NeoForge 1.21.1, interface en anglais. Active spawns affiche 1 quand le poids est enregistré à 300.")
 
 ## Faites apparaître des Pokémon dans le monde
 
@@ -76,3 +99,4 @@ Noyau en main, repérez au contour cyan un générateur masqué dans **Effects**
 | L’ancien mode reste actif | Cliquez sur **Save Spawner** et vérifiez la confirmation et **Spawner enabled**. |
 | L’herbe ne déclenche pas de combat | Vérifiez le mode Survie, l’équipe, la hauteur de la zone, le délai et la chance par pas. |
 | Les apparitions ordinaires s’arrêtent | Vérifiez la redstone, les conditions, **Max active** et l’espace au point d’apparition. |
+| Le dresseur apparaît, mais le combat ne démarre pas | Vérifiez que vous avez appliqué **Trainer Battle** et **Interaction** sur le PNJ d’origine avant d’enregistrer le modèle. Amenez une équipe prête à combattre et interagissez à mains vides avec le PNJ apparu. |

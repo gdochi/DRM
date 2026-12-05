@@ -17,7 +17,7 @@ translationMethod: assisted
 
 ## Faça o primeiro passeio
 
-Pegue um kit na aba **Dochi's Cobblemon Editor** do Criativo. Clique com o botão direito com o kit em um lugar aberto e seco ou carregue-o e pressione **V**, a tecla padrão de **Mount Cobblebike**. Você também pode usar o botão direito ou V perto de uma bicicleta permitida. Em caso de conflito, altere **Mount Cobblebike** nos controles.
+Pegue um kit na aba **Dochi's Cobblemon Editor** do Criativo. Clique com o botão direito com o kit em um lugar aberto e seco ou pressione **V**, a tecla padrão de **Mount Cobblebike**. V procura primeiro um kit em uma das mãos, depois uma bicicleta acessível e visível a até quatro blocos e por fim um kit no inventário. Também é possível clicar com o botão direito em uma bicicleta compartilhada sem se agachar. Em caso de conflito, altere **Mount Cobblebike** nos controles.
 
 | Tecla padrão | Ação |
 | --- | --- |
@@ -26,7 +26,7 @@ Pegue um kit na aba **Dochi's Cobblemon Editor** do Criativo. Clique com o botã
 | Espaço | Saltar no chão se a predefinição permitir |
 | Shift esquerdo | Desmontar |
 
-Solte as teclas para continuar por inércia. O som muda com a velocidade. A bicicleta de um kit pessoal tem dono. Se ela for recolhida por morte, teleporte ou desconexão com o inventário cheio, libere um espaço para recuperá-la.
+Solte as teclas para continuar por inércia. O som muda com a velocidade. No Sobrevivência, colocar uma bicicleta pessoal usa um kit. Depois de desmontar, agache e clique com o botão direito na sua bicicleta para recuperar o kit. Se o recolhimento automático ocorrer com o inventário cheio, libere um espaço para recebê-lo.
 
 ![Monte uma Cobblebike de Charmander e pilote em primeira e terceira pessoa.](assets/media/guides/dce-033/cobblebike-first-ride.mp4 "DCE 0.3.3 / Minecraft 1.21.1, interface em inglês. Monte com o kit e mude a câmera.")
 
@@ -55,7 +55,7 @@ Compare Rayquaza para velocidade máxima, Mewtwo para aceleração e frenagem e 
 ## Edite e atribua uma predefinição
 
 1. Abra **Cobblebike Editor** em `/dce` ou pelo seletor do DRM quando disponível.
-2. Escolha o modelo em **Cobblebike style**. Use **New preset** ou **Duplicate and assign**. Para Normal, **Frame palette** oferece seis cores.
+2. Em **Cobblebike style**, selecione o modelo. **New preset** cria e atribui uma predefinição com o desempenho padrão. **Duplicate and assign** copia e atribui o desempenho atual e as regras de bônus da equipe. Para Normal, **Frame palette** oferece seis cores.
 3. Em **Performance**, ajuste velocidade, marcha a ré, aceleração, frenagem e perda por inércia. Defina o degrau normal e **Run-up step height**, ativado ao atingir **Run-up speed**. **Hop height** controla o salto. Use **Create speed preset** para pistas rápidas ou **Create trick preset** para saltos curtos.
 4. Selecione **Save** e confira a confirmação. Os modelos que compartilham a predefinição recebem os ajustes. Atribua uma cópia para personalizar um só modelo. O servidor salva em `config/dochi_rpg_maker/cobble_npc/cobblebike/performance.json`.
 
@@ -69,7 +69,15 @@ Em **Abilities → Add ability**, habilite uma regra e defina tipo, espécie, ha
 
 ## Coloque um DNPC numa bicicleta
 
-A pilotagem do DNPC requer **Dochi NPC** e **DRM** com a API de atores. Ative **Allow DNPCs to ride** em uma bicicleta livre. Operadores podem usar `/cobblebike npc world` para indicar o DNPC vivo, a bicicleta e os pontos da rota. Use até 16 pontos em chunks carregados, com no máximo 128 blocos entre pontos adjacentes. Teste em um caminho contínuo no solo.
+A pilotagem do DNPC requer **Dochi NPC** e **DRM** com a API de atores. Os comandos a seguir exigem permissão de operador de nível 2. O exemplo usa um DNPC com a tag `bike_driver` e uma bicicleta do mundo com a tag `route_bike`. Substitua as tags e coordenadas pelas do seu mundo.
+
+```text
+/cobblebike npc world @e[tag=bike_driver,limit=1] @e[tag=route_bike,limit=1] 120 64 80
+/cobblebike npc via @e[tag=bike_driver,limit=1] 135 64 80
+/cobblebike npc stop @e[tag=bike_driver,limit=1]
+```
+
+Ative **Allow DNPCs to ride** na bicicleta do mundo e use um DNPC livre a até 32 blocos dela. Acrescente coordenadas ao fim do primeiro comando ou use o segundo para adicionar um ponto durante o trajeto. Use até 16 pontos, todos em chunks carregados, com no máximo 128 blocos por trecho, incluindo o primeiro. Comece com um caminho contínuo no chão. Use o terceiro comando para interromper o trajeto.
 
 ## Resolva problemas de pilotagem e ajustes
 

@@ -15,7 +15,7 @@ tags:
 
 ## Take your first ride
 
-Get a kit from the **Dochi's Cobblemon Editor** Creative tab. Right-click the kit in a clear, dry spot or carry it and press **V**, the default **Mount Cobblebike** key. You can also right-click or press V near a world bike you have permission to ride. Rebind **Mount Cobblebike** in Minecraft’s controls if it conflicts with another action.
+Get a kit from the **Dochi's Cobblemon Editor** Creative tab. Right-click the kit in a clear, dry spot or press **V**, the default **Mount Cobblebike** key. V checks for a kit in either hand first, then a rideable bike you can see within four blocks, then a kit in your inventory. You can also right-click a shared bike while standing. Rebind **Mount Cobblebike** in Minecraft’s controls if it conflicts with another action.
 
 | Default key | Action |
 | --- | --- |
@@ -24,7 +24,7 @@ Get a kit from the **Dochi's Cobblemon Editor** Creative tab. Right-click the ki
 | Space | Hop while grounded, if the preset allows it |
 | Left Shift | Dismount |
 
-Release the movement keys to coast. The riding sound changes with speed. A bike deployed from a personal kit belongs to its owner. If death, teleportation or logout recalls it while your inventory is full, clear a slot to get it back.
+Release the movement keys to coast. The riding sound changes with speed. In Survival, deploying a personal bike uses one kit. After dismounting, crouch and right-click your bike to retrieve the kit. If the bike is recalled automatically while your inventory is full, free a slot to receive it.
 
 ![Mount a Charmander Cobblebike and ride in first and third person.](assets/media/guides/dce-033/cobblebike-first-ride.mp4 "DCE 0.3.3 / Minecraft 1.21.1, English UI. Mount from the kit and switch perspectives.")
 
@@ -53,7 +53,7 @@ Compare Rayquaza for top speed, Mewtwo for acceleration and braking, and Lunala 
 ## Edit and assign a riding preset
 
 1. Open **Cobblebike Editor** from `/dce`. When DRM is installed, its editor selector also provides access.
-2. In **Cobblebike style**, select the model. Choose **New preset** or **Duplicate and assign** to copy the current preset and assign it to that model. For Normal, **Frame palette** offers six colors.
+2. In **Cobblebike style**, select the model. **New preset** creates and assigns a preset with default performance. **Duplicate and assign** copies and assigns the current performance and party bonus rules. For Normal, **Frame palette** offers six colors.
 3. Under **Performance**, adjust top and reverse speed, acceleration, braking and coasting drag. Set normal step height and **Run-up step height**, which takes effect once the bike reaches **Run-up speed**. **Hop height** controls the jump key. Start with **Create speed preset** for a fast course or **Create trick preset** for small jumps, then tune it.
 4. Select **Save** and check for the confirmation. Changes apply to all models sharing the preset. To tune one model independently, assign a copy of the preset. The server stores presets and assignments in `config/dochi_rpg_maker/cobble_npc/cobblebike/performance.json`.
 
@@ -67,7 +67,15 @@ Under **Abilities → Add ability**, enable a rule and set its conditions. Filte
 
 ## Put a DNPC on a bike
 
-DNPC riding requires **Dochi NPC** and **DRM** with its NPC actor API. To use an installed bike, enable **Allow DNPCs to ride** and choose an unoccupied bike and a live DNPC. Operators can use `/cobblebike npc world` to specify the NPC, bike and waypoint coordinates. Use up to 16 waypoints in loaded chunks, with adjacent points no more than 128 blocks apart. Test on a connected ground route first and confirm the NPC mounts and reaches its destination.
+DNPC riding requires **Dochi NPC** and **DRM** with the NPC Actor API. The following commands require operator permission level 2. The example uses a DNPC tagged `bike_driver` and a world bike tagged `route_bike`. Replace the tags and coordinates with the ones for your world.
+
+```text
+/cobblebike npc world @e[tag=bike_driver,limit=1] @e[tag=route_bike,limit=1] 120 64 80
+/cobblebike npc via @e[tag=bike_driver,limit=1] 135 64 80
+/cobblebike npc stop @e[tag=bike_driver,limit=1]
+```
+
+Enable **Allow DNPCs to ride** on the world bike and use a free DNPC within 32 blocks of it. Add coordinates to the end of the first command or use the second command to add a waypoint during a ride. Use at most 16 waypoints, all in loaded chunks. Keep each leg within 128 blocks, including the first leg. Start with a continuous path on the ground. Use the third command to stop the ride.
 
 ## Troubleshoot riding and settings
 

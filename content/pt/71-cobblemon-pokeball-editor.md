@@ -17,12 +17,19 @@ translationMethod: assisted
 
 ## Crie e reabra um design
 
-1. Abra **Poké Ball Editor** por `/dce`. Em **Templates**, abra uma bola base, uma predefinição integrada ou um design salvo.
-2. Confira as texturas de lançamento e inventário separadamente. Use ferramentas de pintura ou texturas e compare as prévias.
-3. Use **Save As** para nomear e salvar o design no servidor. Reabra por **Load** ou **Templates**. Para atualizar o mesmo arquivo, use **Save**.
+1. Abra **Poké Ball Editor** por `/dce`. Em **Templates**, selecione uma bola base, uma das oito predefinições ou um design salvo e clique em **Open template**.
+2. Edite a superfície do modelo lançado com o pincel, a borracha e o conta-gotas. Arraste com o botão direito para girar o modelo e use a roda para ajustar o zoom. Abra a tampa com **Open Lid** para verificar as partes que ficam escondidas.
+3. Use **Thrown ball texture** e **Inventory and slot texture** para selecionar arquivos PNG separados de um pacote de recursos. Insira um ID como `namespace:textures/file.png` e confira o modelo 3D e **Inventory preview**. Quem abrir o design precisa do mesmo pacote para ver as texturas referenciadas.
+4. Use **Save As** para nomear um novo design. Reabra por **Load** ou **Templates** e use **Save** para atualizar o arquivo. Se outra pessoa tiver salvo alterações antes, recarregue o arquivo ou use **Save As** para criar uma cópia.
 
-Na versão 0.3.3, o editor salva, abre e pré-visualiza modelos. As bolas base de Cobblemon mantêm o visual original no inventário e no lançamento. A versão 0.3.3 removeu do editor o registro de itens e a edição de receitas.
+![Dochi Ball com a tampa aberta e o ícone de inventário visível.](assets/media/guides/dce-033/cobbleball-editor.png "DCE 0.3.3 / NeoForge 1.21.1, interface em inglês. O ícone fica à esquerda e o modelo lançado, ao centro.")
 
-![Prévias do modelo lançado e do ícone da Poké Bola](assets/media/guides/four-mods-20261129/dce-pokeball-editor.png "DCE 0.3.2 / NeoForge 1.21.1, interface em inglês. A imagem mostra as duas prévias.")
+![Abra a predefinição Dochi Ball, gire o modelo e salve um novo modelo de design.](assets/media/guides/dce-033/cobbleball-template-workflow.mp4 "Gravação no jogo em DCE 0.3.3 / NeoForge 1.21.1. Selecione Dochi Ball em Templates, abra a tampa e salve com Save As.")
+
+## Arquivos no servidor e comportamento no jogo
+
+O servidor salva os modelos em JSON em `config/dochi_rpg_maker/cobblemon/pokeball_designs/designs/`. Para salvar ou excluir, é preciso ter permissão de edição. Em **Templates**, só os arquivos salvos podem ser excluídos.
+
+Os dois loaders da versão 0.3.3 permitem salvar, abrir e visualizar modelos. Salvar um modelo não registra um item, altera receitas nem muda a aparência das bolas base de Cobblemon no inventário ou no lançamento. Se o mundo já usa bolas personalizadas registradas, mantenha `config/dochi_cobblemon_editor/pokeball_items.json` ao atualizar.
 
 [Instalação e ferramentas do operador](#drm-cobblemon-editor/cobblemon-editor-setup)

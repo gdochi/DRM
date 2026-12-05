@@ -2,7 +2,7 @@
 title: Generar PNJ y Pokémon con DCE Spawner
 slug: cobblemon-dce-spawner
 order: 568
-description: Genera plantillas de DNPC o Pokémon salvajes y configura combates en la hierba en DCE 0.3.3.
+description: Genera entrenadores, configura los activadores y gestiona los PNJ activos. Configura las apariciones de Pokémon y los combates salvajes en la hierba.
 product: drm-cobblemon-editor
 section: world-tools
 category: DCE Spawner
@@ -19,7 +19,7 @@ translationMethod: assisted
 
 1. Coloca un **DCE Spawner** (`cobble_npc_core:npc_spawner`) de la pestaña de Creativo. Con permiso de edición, haz clic derecho mientras sostienes **DCE Core**.
 2. Elige **Spawn Target** y revisa **Spawn Method**. La primera pestaña cambia según la combinación.
-3. Configura la fuente y el activador, enciende **Spawner enabled** y selecciona **Save Spawner**. El mundo usa la configuración anterior hasta que guardes.
+3. Tras cambiar el modo o el activador, revisa **Spawner enabled** y pulsa **Save Spawner**. Añadir o quitar fuentes de PNJ y pulsar **Save Weight** actualiza el servidor de inmediato.
 
 | Objetivo | Spawn Target | Spawn Method | Pestaña |
 | --- | --- | --- | --- |
@@ -29,11 +29,34 @@ translationMethod: assisted
 
 ![Alterna entre PNJ, generación normal de Pokémon y encuentros en hierba en 0.3.3.](assets/media/guides/dce-033/spawner-modes.mp4 "DCE 0.3.3 / NeoForge 1.21.1, interfaz en inglés. Introduce Shinx y consulta el área y la probabilidad del encuentro.")
 
-## Genera una plantilla guardada de DNPC
+## Genera tu primer entrenador
 
-Guarda el PNJ como plantilla en DNPC. Si es un entrenador, vincula su equipo, reglas y presentación antes de guardarlo. En **NPC → Regular Spawn → NPC Sources**, pulsa **Add NPC Source**, busca el nombre y elige la entrada **DNPC Template**. La lista también puede mostrar PNJ guardados de DCE y Soul Stones llenas.
+1. Crea un DNPC y activa **Trainer Battle** en **Trainer Editor** de DCE. Configura un equipo **vs Trainer**, elige **Interaction** y pulsa **Apply** en el PNJ. Vincula una presentación si quieres usarla. Interactúa con el PNJ original con las manos vacías para comprobar la configuración. [Configura tu primer entrenador](#drm-cobblemon-editor/cobblemon-editor-setup)
+2. Vuelve a abrir ese PNJ en el editor de DNPC y usa **Save to NPC → Save As** para guardar la plantilla `route_trainer`. Cuando cambies el aspecto o el equipo, aplica los cambios al PNJ original antes de guardar de nuevo la plantilla. [Guarda una plantilla de DNPC](#dochi-npc-core/npc-core-templates)
+3. En el generador, abre **NPC → Regular Spawn → Spawn**. Para una prueba cerca del camino, elige **While target is nearby** y configura **Target radius** en 8, **Max active** en 1 y **Cooldown (ticks)** en 200. Usa **Offset X/Y/Z** para colocar al entrenador sobre suelo llano, pon **Random radius** en 0 y pulsa **Save Spawner**.
+4. En **NPC Sources → Add NPC Source**, busca la plantilla y añade la entrada **DNPC Template**. La misma lista puede mostrar entradas **Saved NPC** de DCE y objetos **Filled Soul Stone**. Añadir una fuente activa el generador.
+5. En Supervivencia, entra en el radio con un equipo capaz de combatir. Cuando aparezca el entrenador, interactúa con las manos vacías para iniciar el combate. El activador de aparición y el de combate se configuran por separado.
 
-Selecciona una entrada asignada para ajustar su peso. Un peso mayor aumenta su proporción de selección. En **Spawn**, configura el activador y la posición. Para probar **When target enters**, sal del radio y vuelve a entrar. El entrenador generado usa las reglas y la presentación vinculadas.
+![Registra la plantilla de entrenador, genera el PNJ en el mundo y gestiónalo.](assets/media/guides/dce-033/spawner-trainer-workflow.mp4 "Grabación en DCE 0.3.3 / NeoForge 1.21.1. Añade la plantilla, actívala en Supervivencia, guarda el peso y, para retirar al PNJ, activa Remove when inactive y desactiva el generador.")
+
+![Selección de route_trainer en el selector de plantillas de DNPC.](assets/media/guides/dce-033/spawner-trainer-template.png "DCE 0.3.3 / NeoForge 1.21.1, interfaz en inglés. Busca la plantilla guardada y añádela al generador.")
+
+![Trail Trainer aparece junto al camino.](assets/media/guides/dce-033/spawner-trainer-world.png "DCE 0.3.3 / NeoForge 1.21.1. El entrenador aparece cuando el jugador en Supervivencia entra en el radio de activación.")
+
+## Configura los activadores y gestiona los entrenadores generados
+
+| Activador en **Spawn** | Cuándo aparecen |
+| --- | --- |
+| **Continuous** | Repone un PNJ a la vez cuando hay hueco y termina la espera. Activa **Require target** para exigir también un jugador válido dentro del radio. |
+| **While target is nearby** | Repone un PNJ a la vez mientras haya un jugador válido en el radio. |
+| **When target enters** | Intenta generar hasta **Wave size** PNJ cuando el primer jugador válido entra en la zona. Salir y volver a entrar no activa otra oleada mientras quede otro jugador válido dentro. |
+| **On redstone pulse** | Intenta generar hasta **Wave size** PNJ cada vez que se enciende la señal de redstone. Una palanca que se queda encendida solo activa una oleada. |
+
+- Usa **Conditions → Use conditions** para filtrar a los jugadores. Los jugadores en Creativo o Espectador no cuentan. **Max active** limita el número de PNJ simultáneos en cualquier modo.
+- Para alternar entre entrenadores, ajusta el **Weight** de cada fila en **NPC Sources** y pulsa **Save Weight**. Con pesos de 300 y 100, la proporción de selección es 3:1. Los cambios se aplican a las próximas apariciones. Usa **Remove NPC** para quitar una fuente. **Remove All** aparece cuando hay dos o más fuentes asignadas.
+- Revisa **Active spawns** y **Last state** para ver el total actual y el último resultado. Para detener nuevas apariciones, desactiva **Spawner enabled** y guarda. Para retirar los PNJ existentes, activa **Remove when inactive** o usa **Remove All** para vaciar también la lista de fuentes. El modo de pulso no admite **Remove when inactive**. Si un entrenador está bloqueado por un combate, vuelve a intentarlo al terminar.
+
+![Comprueba el entrenador activo y guarda el peso de la fuente.](assets/media/guides/dce-033/spawner-trainer-management.png "DCE 0.3.3 / NeoForge 1.21.1, interfaz en inglés. Active spawns muestra 1 al guardar el peso en 300.")
 
 ## Genera Pokémon en el mundo
 
@@ -76,3 +99,4 @@ Con el núcleo en la mano, puedes localizar por su contorno cian un generador oc
 | Sigue activo el modo anterior | Pulsa **Save Spawner** y revisa la confirmación y **Spawner enabled**. |
 | La hierba no activa un combate | Comprueba Supervivencia, equipo, altura del área, intervalo y probabilidad por paso. |
 | La generación normal se detiene | Comprueba redstone, condiciones, **Max active** y espacio de aparición. |
+| El entrenador aparece, pero el combate no se inicia | Comprueba que aplicaste **Trainer Battle** e **Interaction** en el PNJ original antes de guardar la plantilla. Lleva un equipo listo para combatir e interactúa con el PNJ generado con las manos vacías. |

@@ -2,7 +2,7 @@
 title: Spawn NPCs and Pokémon with DCE Spawner
 slug: cobblemon-dce-spawner
 order: 568
-description: Spawn DNPC templates or wild Pokémon and configure grass battles in DCE 0.3.3.
+description: Spawn trainers, configure triggers and manage active NPCs. Set up regular Pokémon spawning and wild battles in grass.
 product: drm-cobblemon-editor
 section: world-tools
 category: DCE Spawner
@@ -17,7 +17,7 @@ tags:
 
 1. Place a **DCE Spawner** (`cobble_npc_core:npc_spawner`) from the Creative tab. With editing permission, right-click it while holding **DCE Core**.
 2. Choose **Spawn Target** and check **Spawn Method**. The first setup tab changes with the combination.
-3. After entering the source and trigger settings, turn on **Spawner enabled** and select **Save Spawner**. The world keeps using the previous settings until you save.
+3. After changing the mode or trigger, check **Spawner enabled** and select **Save Spawner**. Adding or removing an NPC source and selecting **Save Weight** update the server immediately.
 
 | Goal | Spawn Target | Spawn Method | Setup tab |
 | --- | --- | --- | --- |
@@ -27,12 +27,34 @@ tags:
 
 ![Switch between NPC sources, regular Pokémon spawning and grass encounters in 0.3.3.](assets/media/guides/dce-033/spawner-modes.mp4 "DCE 0.3.3 / NeoForge 1.21.1, English UI. Enter Shinx in Pokémon Sources and find the area and chance fields for a grass encounter.")
 
-## Spawn a saved DNPC template
+## Spawn your first trainer
 
-1. Save an NPC as a template in DNPC. For a trainer, attach its party, battle settings and presentation before saving the template.
-2. Choose **NPC → Regular Spawn → NPC Sources**. Select **Add NPC Source**, search for the template and choose the entry marked **DNPC Template**. The same list can show DCE saved NPCs and filled Soul Stones.
-3. In the assigned roster, select an NPC to adjust its weight. A greater weight gives that source a larger share of each spawn roll.
-4. Set the trigger and spawn position under **Spawn**. To test **When target enters**, leave the radius and walk back in. A spawned trainer uses its linked battle settings and presentation.
+1. Create a DNPC and enable **Trainer Battle** in DCE’s **Trainer Editor**. Set up a **vs Trainer** party, choose **Interaction**, and select **Apply** on the NPC. Assign a battle presentation if you want one. Interact with the original NPC with empty hands to check the setup. [Set up your first trainer](#drm-cobblemon-editor/cobblemon-editor-setup)
+2. Reopen the same NPC in the DNPC editor and use **Save to NPC → Save As** to save a template named `route_trainer`. When updating its appearance or party, apply the edits to the original NPC before saving the template again. [Save a DNPC template](#dochi-npc-core/npc-core-templates)
+3. Open **NPC → Regular Spawn → Spawn** on the spawner. For a trail-side test, choose **While target is nearby** and set **Target radius** to 8, **Max active** to 1, and **Cooldown (ticks)** to 200. Use **Offset X/Y/Z** to put the trainer’s feet on level ground, set **Random radius** to 0, and select **Save Spawner**.
+4. Under **NPC Sources → Add NPC Source**, search for the template and add the entry marked **DNPC Template**. The same list can show DCE **Saved NPC** entries and **Filled Soul Stone** items. Adding a source enables the spawner.
+5. Bring a battle-ready party into the trigger radius in Survival. When the trainer appears, interact with empty hands to start the battle. The spawn trigger and the trainer’s battle trigger are separate settings.
+
+![Register a trainer template, spawn it in the world and manage the active NPC.](assets/media/guides/dce-033/spawner-trainer-workflow.mp4 "DCE 0.3.3 / NeoForge 1.21.1 in-game recording. Add the template, trigger spawning in Survival, save the weight, then enable Remove when inactive and disable the spawner to retire the trainer.")
+
+![Select route_trainer in the DNPC template picker.](assets/media/guides/dce-033/spawner-trainer-template.png "DCE 0.3.3 / NeoForge 1.21.1, English UI. Find the saved trainer template and add it to the spawner.")
+
+![Trail Trainer appears by the path after spawning.](assets/media/guides/dce-033/spawner-trainer-world.png "DCE 0.3.3 / NeoForge 1.21.1. The trainer appears when the Survival player enters the trigger radius.")
+
+## Set triggers and manage spawned trainers
+
+| Trigger under **Spawn** | When trainers spawn |
+| --- | --- |
+| **Continuous** | Refills one NPC at a time as slots open up, subject to the cooldown. Enable **Require target** to also require an eligible player in range. |
+| **While target is nearby** | Refills one NPC at a time while an eligible player is in range. |
+| **When target enters** | Attempts a wave of up to **Wave size** when the zone changes from empty to occupied by an eligible player. Leaving and re-entering won’t trigger another wave while another eligible player remains. |
+| **On redstone pulse** | Attempts a wave of up to **Wave size** each time redstone switches from off to on. Holding a lever on triggers it once. |
+
+- Use **Conditions → Use conditions** to filter eligible players. Creative and Spectator players do not count. **Max active** caps concurrent spawns in each mode.
+- To mix several trainers, set **Weight** for each row in **NPC Sources** and select **Save Weight**. Two sources with weights of 300 and 100 yield a 3:1 selection ratio. Changes affect future spawns. Use **Remove NPC** to drop one source. **Remove All** appears when two or more sources are assigned.
+- Check **Active spawns** and **Last state** for the current count and latest result. To stop new spawns, turn off **Spawner enabled** and save. To retire existing spawns as well, enable **Remove when inactive**, or use **Remove All** to clear the source list too. Pulse mode does not support **Remove when inactive**. If a battle locks an active trainer, try again once it ends.
+
+![Check the active trainer and save the source weight.](assets/media/guides/dce-033/spawner-trainer-management.png "DCE 0.3.3 / NeoForge 1.21.1, English UI. Active spawns shows 1 when the weight is saved at 300.")
 
 ## Spawn Pokémon into the world
 
@@ -75,3 +97,4 @@ An editor holding the core can locate a spawner hidden under **Effects** by its 
 | The spawner still runs in the previous mode | Select **Save Spawner** and check the save status and **Spawner enabled**. |
 | Walking through grass does not start a battle | Check Survival mode, your battle-ready party, the area’s Y coordinates, cooldown and per-step chance. |
 | Regular spawning stops | Check redstone and target conditions, **Max active**, and space at the spawn point. |
+| A trainer appears but the battle does not start | Check that you applied **Trainer Battle** and **Interaction** on the original NPC before saving the template. Bring a battle-ready party and interact with the spawned NPC with empty hands. |

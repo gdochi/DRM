@@ -2,7 +2,7 @@
 title: Gerar NPCs e Pokémon com o DCE Spawner
 slug: cobblemon-dce-spawner
 order: 568
-description: Gere modelos do DNPC ou Pokémon selvagens e configure batalhas na grama no DCE 0.3.3.
+description: Gere treinadores, configure gatilhos e gerencie NPCs ativos. Configure aparições de Pokémon e batalhas selvagens na grama.
 product: drm-cobblemon-editor
 section: world-tools
 category: DCE Spawner
@@ -19,7 +19,7 @@ translationMethod: assisted
 
 1. Coloque um **DCE Spawner** (`cobble_npc_core:npc_spawner`) da aba do Criativo. Com permissão de edição, clique com o botão direito segurando o **DCE Core**.
 2. Escolha **Spawn Target** e confira **Spawn Method**. A primeira aba muda conforme a combinação.
-3. Configure a fonte e o gatilho, ative **Spawner enabled** e selecione **Save Spawner**. O mundo usa a configuração anterior até você salvar.
+3. Depois de ajustar o modo ou o gatilho, confira **Spawner enabled** e selecione **Save Spawner**. Adicionar ou remover uma fonte de NPC e usar **Save Weight** atualiza o servidor imediatamente.
 
 | Objetivo | Spawn Target | Spawn Method | Aba |
 | --- | --- | --- | --- |
@@ -29,11 +29,34 @@ translationMethod: assisted
 
 ![Alterne entre NPCs, geração comum de Pokémon e encontros na grama em 0.3.3.](assets/media/guides/dce-033/spawner-modes.mp4 "DCE 0.3.3 / NeoForge 1.21.1, interface em inglês. Adicione Shinx e veja a área e a chance de encontro.")
 
-## Gere um modelo salvo do DNPC
+## Gere seu primeiro treinador
 
-Salve o NPC como modelo no DNPC. Se for um treinador, vincule a equipe, as regras da batalha e a apresentação antes de salvar. Em **NPC → Regular Spawn → NPC Sources**, selecione **Add NPC Source**, pesquise o nome e escolha a entrada **DNPC Template**. A lista também pode oferecer NPCs salvos no DCE e Soul Stones preenchidas.
+1. Crie um DNPC e ative **Trainer Battle** no **Trainer Editor** do DCE. Configure uma equipe **vs Trainer**, escolha **Interaction** e clique em **Apply** no NPC. Se quiser, vincule uma apresentação de batalha. Interaja com o NPC original de mãos vazias para conferir. [Configure o primeiro treinador](#drm-cobblemon-editor/cobblemon-editor-setup)
+2. Reabra o mesmo NPC no editor do DNPC e use **Save to NPC → Save As** para salvar o modelo `route_trainer`. Ao atualizar a aparência ou a equipe, aplique as mudanças ao NPC original antes de salvar novamente o modelo. [Salvar um modelo DNPC](#dochi-npc-core/npc-core-templates)
+3. No gerador, abra **NPC → Regular Spawn → Spawn**. Para testar perto de um caminho, escolha **While target is nearby**, **Target radius** 8, **Max active** 1 e **Cooldown (ticks)** 200. Use **Offset X/Y/Z** para colocar os pés do treinador em chão plano, defina **Random radius** como 0 e clique em **Save Spawner**.
+4. Em **NPC Sources → Add NPC Source**, busque o nome e adicione o item **DNPC Template**. A lista também pode mostrar **Saved NPC** do DCE e **Filled Soul Stone**. Adicionar uma fonte ativa o gerador.
+5. No Sobrevivência, entre no raio com uma equipe apta para lutar. Quando o treinador aparecer, interaja de mãos vazias para iniciar a batalha. O gatilho de aparição e o de batalha são definidos separadamente.
 
-Selecione uma entrada atribuída para ajustar seu peso. Um peso maior aumenta a proporção de vezes que a fonte é sorteada. Em **Spawn**, ajuste o gatilho e o local. Para testar **When target enters**, saia do raio e entre de novo. O treinador gerado usa as regras e a apresentação vinculadas.
+![Cadastre o modelo do treinador, gere-o no mundo e gerencie o NPC ativo.](assets/media/guides/dce-033/spawner-trainer-workflow.mp4 "Gravação no jogo em DCE 0.3.3 / NeoForge 1.21.1. Adicione o modelo, acione o gerador no Sobrevivência, salve o peso, ative Remove when inactive e desative o gerador para recolher o NPC.")
+
+![Seleção de route_trainer no seletor de modelos do DNPC.](assets/media/guides/dce-033/spawner-trainer-template.png "DCE 0.3.3 / NeoForge 1.21.1, interface em inglês. Localize o modelo do treinador e adicione-o ao gerador.")
+
+![Trail Trainer aparece ao lado do caminho.](assets/media/guides/dce-033/spawner-trainer-world.png "DCE 0.3.3 / NeoForge 1.21.1. O treinador aparece quando o jogador no Sobrevivência entra no raio do gatilho.")
+
+## Configure gatilhos e gerencie os treinadores gerados
+
+| Gatilho em **Spawn** | Quando os treinadores aparecem |
+| --- | --- |
+| **Continuous** | Repõe um NPC por vez após o intervalo se houver vaga. Ative **Require target** para também exigir um jogador elegível dentro do raio. |
+| **While target is nearby** | Repõe um NPC por vez enquanto houver um jogador elegível no raio. |
+| **When target enters** | Tenta gerar até **Wave size** NPCs quando o primeiro jogador elegível entra no raio. Sair e entrar de novo não gera outra leva enquanto outro jogador elegível estiver na área. |
+| **On redstone pulse** | Tenta gerar até **Wave size** NPCs quando o sinal de redstone passa de desligado para ligado. Uma alavanca mantida ligada aciona o gerador uma vez. |
+
+- Use **Conditions → Use conditions** para filtrar os jogadores. Jogadores no Criativo ou Espectador não contam. **Max active** limita os NPCs simultâneos em cada modo.
+- Para variar os treinadores, defina o **Weight** de cada linha em **NPC Sources** e clique em **Save Weight**. Pesos de 300 e 100 dão uma proporção de 3:1. O ajuste vale para as próximas aparições. Use **Remove NPC** para remover uma fonte. **Remove All** aparece quando há duas ou mais fontes vinculadas.
+- Veja **Active spawns** e **Last state** para conferir o total atual e o último resultado. Para parar novas aparições, desative **Spawner enabled** e salve. Para recolher os NPCs existentes, ative **Remove when inactive**, ou use **Remove All** para também limpar a lista de fontes. O modo de pulso não oferece **Remove when inactive**. Se um treinador estiver ocupado em batalha, tente novamente após o fim.
+
+![Confira o treinador ativo e salve o peso da fonte.](assets/media/guides/dce-033/spawner-trainer-management.png "DCE 0.3.3 / NeoForge 1.21.1, interface em inglês. Active spawns mostra 1 quando o peso é salvo como 300.")
 
 ## Gere Pokémon no mundo
 
@@ -76,3 +99,4 @@ Com o núcleo na mão, o editor pode localizar por seu contorno ciano um gerador
 | O modo anterior continua ativo | Use **Save Spawner** e confira a mensagem de salvamento e **Spawner enabled**. |
 | Caminhar na grama não abre a batalha | Confira Sobrevivência, equipe, altura da área, intervalo e chance por passo. |
 | A geração comum parou | Confira redstone, condições, **Max active** e espaço no ponto de aparição. |
+| O treinador aparece, mas a batalha não começa | Confira se você aplicou **Trainer Battle** e **Interaction** ao NPC original antes de salvar o modelo. Leve uma equipe apta para lutar e interaja com o NPC gerado de mãos vazias. |

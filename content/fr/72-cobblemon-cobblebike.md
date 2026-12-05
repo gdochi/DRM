@@ -17,7 +17,7 @@ translationMethod: assisted
 
 ## Faites votre premier trajet
 
-Prenez un kit dans l’onglet Créatif **Dochi's Cobblemon Editor**. Faites un clic droit avec le kit sur un emplacement dégagé et sec, ou transportez-le et appuyez sur **V**, la touche par défaut de **Mount Cobblebike**. Vous pouvez aussi faire un clic droit ou appuyer sur V près d’un vélo accessible. En cas de conflit, modifiez **Mount Cobblebike** dans les commandes.
+Prenez un kit dans l’onglet Créatif **Dochi's Cobblemon Editor**. Faites un clic droit avec le kit sur un emplacement dégagé et sec, ou appuyez sur **V**, la touche par défaut de **Mount Cobblebike**. V cherche d’abord un kit dans une main, puis un vélo accessible et visible à quatre blocs ou moins, puis un kit dans l’inventaire. Vous pouvez aussi faire un clic droit sur un vélo partagé en restant debout. En cas de conflit, modifiez **Mount Cobblebike** dans les commandes.
 
 | Touche par défaut | Action |
 | --- | --- |
@@ -26,7 +26,7 @@ Prenez un kit dans l’onglet Créatif **Dochi's Cobblemon Editor**. Faites un c
 | Espace | Sauter au sol si le préréglage le permet |
 | Maj gauche | Descendre |
 
-Relâchez les commandes pour rouler en roue libre. Le son varie avec la vitesse. Un vélo déployé depuis un kit personnel appartient à son propriétaire. S’il est rappelé à la mort, au changement de position ou à la déconnexion alors que l’inventaire est plein, libérez une case pour le récupérer.
+Relâchez les commandes pour rouler en roue libre. Le son varie avec la vitesse. En Survie, déployer un vélo personnel utilise un kit. Après être descendu, accroupissez-vous et faites un clic droit sur votre vélo pour récupérer le kit. S’il est rappelé automatiquement alors que l’inventaire est plein, libérez une case pour le recevoir.
 
 ![Montez sur un Cobblebike Salamèche et roulez à la première et à la troisième personne.](assets/media/guides/dce-033/cobblebike-first-ride.mp4 "DCE 0.3.3 / Minecraft 1.21.1, interface anglaise. Montez depuis le kit et changez de caméra.")
 
@@ -55,7 +55,7 @@ Comparez Rayquaza pour sa vitesse, Mewtwo pour son accélération et son freinag
 ## Modifiez et attribuez un préréglage
 
 1. Ouvrez **Cobblebike Editor** depuis `/dce` ou depuis le sélecteur DRM si celui-ci est installé.
-2. Sélectionnez un modèle sous **Cobblebike style**. Utilisez **New preset** ou **Duplicate and assign**. Pour Normal, **Frame palette** propose six couleurs.
+2. Dans **Cobblebike style**, choisissez le modèle. **New preset** crée et attribue un préréglage aux performances par défaut. **Duplicate and assign** copie et attribue les performances actuelles et les règles de bonus d’équipe. Pour Normal, **Frame palette** propose six couleurs.
 3. Sous **Performance**, ajustez vitesse, marche arrière, accélération, freinage et perte de vitesse en roue libre. Réglez la hauteur de marche normale et **Run-up step height**, active à partir de **Run-up speed**. **Hop height** règle le saut. Partez de **Create speed preset** pour une piste rapide ou **Create trick preset** pour des sauts courts.
 4. Cliquez sur **Save** et vérifiez la confirmation. Les modèles qui partagent le préréglage reçoivent les changements. Attribuez une copie pour régler un seul modèle. Le serveur enregistre dans `config/dochi_rpg_maker/cobble_npc/cobblebike/performance.json`.
 
@@ -69,7 +69,15 @@ Sous **Abilities → Add ability**, activez une règle et réglez type, espèce,
 
 ## Faites monter un DNPC sur un vélo
 
-La conduite par un DNPC requiert **Dochi NPC** et **DRM** avec l’API d’acteurs. Activez **Allow DNPCs to ride** sur un vélo libre. En tant qu’opérateur, utilisez `/cobblebike npc world` pour préciser le DNPC vivant, le vélo et les coordonnées du trajet. Employez jusqu’à 16 points dans des chunks chargés, espacés de 128 blocs au maximum. Testez sur un trajet continu au sol.
+La conduite par un DNPC requiert **Dochi NPC** et **DRM** avec l’API d’acteurs. Les commandes suivantes nécessitent une permission d’opérateur de niveau 2. L’exemple utilise un DNPC portant le tag `bike_driver` et un vélo du monde portant le tag `route_bike`. Remplacez les tags et les coordonnées par ceux de votre monde.
+
+```text
+/cobblebike npc world @e[tag=bike_driver,limit=1] @e[tag=route_bike,limit=1] 120 64 80
+/cobblebike npc via @e[tag=bike_driver,limit=1] 135 64 80
+/cobblebike npc stop @e[tag=bike_driver,limit=1]
+```
+
+Activez **Allow DNPCs to ride** sur le vélo du monde et choisissez un DNPC libre à 32 blocs ou moins. Ajoutez des coordonnées à la fin de la première commande ou utilisez la deuxième pour ajouter une étape pendant le trajet. Utilisez jusqu’à 16 points dans des chunks chargés. Chaque segment, y compris le premier, peut mesurer jusqu’à 128 blocs. Commencez sur un trajet continu au sol. Utilisez la troisième commande pour interrompre le trajet.
 
 ## Résolvez les problèmes de conduite et de réglages
 
