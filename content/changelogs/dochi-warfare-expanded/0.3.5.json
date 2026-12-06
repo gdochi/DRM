@@ -1,0 +1,23 @@
+{
+  "product": "dochi-warfare-expanded",
+  "version": "0.3.5",
+  "projectId": 1723538,
+  "source": "author",
+  "publishedAt": "2026-12-06T10:37:25.798Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## DWE\n### 0.3.5 Change Log\n> Update DWE to 0.3.5 on both the client and server.\n#### Global\n##### Added\n* Added per-weapon toggles to Vehicle Support gimmick steps.\n* Added shared-group cooldown shading and remaining-time tooltips for tactical radios and tablets.\n##### Fixed\n* Fixed clipping in the vehicle Weapons tab and showed full weapon names and AI labels.\n* Fixed tactical bombardment aircraft disappearing too early as they flew farther from the player.\n* Fixed support aircraft vanishing when flying through areas the game had yet to render.\n##### Improved\n* Improved vehicle editor readability with clear, consistent dividers under card headings.\n* Improved ground visibility of tactical bombardment aircraft with a consistent, larger model size.\n",
+  "html": "<h3>0.3.5 Change Log</h3>\n<blockquote><p>Update DWE to 0.3.5 on both the client and server.</p></blockquote>\n<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added per-weapon toggles to Vehicle Support gimmick steps.</li>\n<li>Added shared-group cooldown shading and remaining-time tooltips for tactical radios and tablets.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed clipping in the vehicle Weapons tab and showed full weapon names and AI labels.</li>\n<li>Fixed tactical bombardment aircraft disappearing too early as they flew farther from the player.</li>\n<li>Fixed support aircraft vanishing when flying through areas the game had yet to render.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved vehicle editor readability with clear, consistent dividers under card headings.</li>\n<li>Improved ground visibility of tactical bombardment aircraft with a consistent, larger model size.</li>\n</ul>\n"
+}

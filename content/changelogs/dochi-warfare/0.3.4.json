@@ -1,0 +1,23 @@
+{
+  "product": "dochi-warfare",
+  "version": "0.3.4",
+  "projectId": 1553237,
+  "source": "author",
+  "publishedAt": "2026-12-06T10:37:25.798Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## DW\n### 0.3.4 Change Log\n#### Global\n##### Fixed\n* Fixed TaCZ weapons disappearing from Dochi NPC hands while idling with empty native loadout slots.\n* Fixed the Current left-hand gun editor to match the right hand, including weapon percentages and damage settings.\n##### Improved\n* Improved fixed and random-at-spawn gun presets with checkbox lists, bulk removal, and per-gun spawn percentages on both hands.\n* Improved NPC configuration readability with visible dividers beneath each card header.\n* Improved weighted gun presets by displaying each eligible preset's spawn chance as a percentage.\n#### Forge 1.20.1\n##### Added\n* Added Search Gun to equip either hand directly from your inventory or installed TaCZ and Point Blank catalogs.\n* Added built-in Double-Handed mode for CustomNPCs and Dochi NPCs using TaCZ pistols, with independent reloads and one-step equipping for Mobius Scorpion Twins.\n* Added per-hand gun presets with damage and reload settings, weighted spawn selection, and shared sets.\n##### Fixed\n* Fixed the left-hand gun preview and preset label spacing in the NPC gun editor.\n* Fixed NPCs retaliating against players removed from Targets while preserving player damage and retaliation against mobs.\n##### Changed\n* Changed the player entry in Targets by removing the redundant Excluded label.\n* Changed the Warfare editor to use gray steel panels, framed list selections, and a slimmer scrollbar.\n",
+  "html": "<h3>0.3.4 Change Log</h3>\n<h4>Global</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed TaCZ weapons disappearing from Dochi NPC hands while idling with empty native loadout slots.</li>\n<li>Fixed the Current left-hand gun editor to match the right hand, including weapon percentages and damage settings.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved fixed and random-at-spawn gun presets with checkbox lists, bulk removal, and per-gun spawn percentages on both hands.</li>\n<li>Improved NPC configuration readability with visible dividers beneath each card header.</li>\n<li>Improved weighted gun presets by displaying each eligible preset's spawn chance as a percentage.</li>\n</ul>\n<h4>Forge 1.20.1</h4>\n<h5>Added</h5>\n<ul>\n<li>Added Search Gun to equip either hand directly from your inventory or installed TaCZ and Point Blank catalogs.</li>\n<li>Added built-in Double-Handed mode for CustomNPCs and Dochi NPCs using TaCZ pistols, with independent reloads and one-step equipping for Mobius Scorpion Twins.</li>\n<li>Added per-hand gun presets with damage and reload settings, weighted spawn selection, and shared sets.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed the left-hand gun preview and preset label spacing in the NPC gun editor.</li>\n<li>Fixed NPCs retaliating against players removed from Targets while preserving player damage and retaliation against mobs.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed the player entry in Targets by removing the redundant Excluded label.</li>\n<li>Changed the Warfare editor to use gray steel panels, framed list selections, and a slimmer scrollbar.</li>\n</ul>\n"
+}
