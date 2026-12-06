@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> Les écrans, commandes et chemins de ce guide concernent **MWENT historique, inclus dans Minigames**.
+
 ## Référence du catalogue
 
 Ce **tableau de référence** couvre 335 les définitions intégrées et 89 les définitions facultatives des mods dans le fichier de production actuel 0.1.6. L'extraction de l'artefact réel a confirmé que ces définitions de cartes correspondent à 0.1.5. Lire les valeurs comme puissance / provisions. La puissance sans unité est —. Les résumés des capacités décrivent les définitions par défaut; utilisez l'inspection dans le jeu et le livre de règles pour les cibles légales, les statuts actuels et les explications complètes des mots clés.

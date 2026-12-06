@@ -1,10 +1,10 @@
 ---
-title: MWENT achat de cartes
+title: Obtention de cartes de MWENT historique
 slug: minigames-acquisition
 order: 1320
 description: Configurez les trades marchands, le butin de coffre, les pools pondérés et l'activation de profil.
 product: dochi-minigames
-category: MWENT achat de cartes
+category: Obtention de cartes de MWENT historique
 section: mwent
 status: Guide
 version: 0.1.6
@@ -13,7 +13,9 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Guide d'acquisition déplacé
+## Obtention de cartes de MWENT historique
+
+> Les menus, commandes et chemins de ce guide concernent **MWENT historique, inclus dans Minigames**.
 
 Voir [MWENT paramètres d'acquisition](#mwent/acquisition) pour les trades marchands, les coffres générés, les pools de cartes, le stockage de profil et Appliquer.
 

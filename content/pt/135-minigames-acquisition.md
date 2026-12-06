@@ -1,10 +1,10 @@
 ---
-title: MWENT aquisição de cartão
+title: Obtenção de cartas do MWENT legado
 slug: minigames-acquisition
 order: 1320
 description: Configurar comércios comerciais, saques no peito, piscinas ponderadas e ativação de perfil.
 product: dochi-minigames
-category: MWENT aquisição de cartão
+category: Obtenção de cartas do MWENT legado
 section: mwent
 status: Guia
 version: 0.1.6
@@ -13,7 +13,9 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Guia de aquisição movido
+## Obtenção de cartas do MWENT legado
+
+> Os menus, comandos e caminhos deste guia são do **MWENT legado, incluído no Minigames**.
 
 Veja [MWENT configurações de aquisição](#mwent/acquisition) para comércios comerciais, caixas geradas, pools de cartões, armazenamento de perfil e Aplicar.
 

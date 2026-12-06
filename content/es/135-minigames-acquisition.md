@@ -1,10 +1,10 @@
 ---
-title: MWENT adquisición de la tarjeta
+title: Obtención de cartas de MWENT clásico
 slug: minigames-acquisition
 order: 1320
 description: Configure operaciones comerciales, botín de pecho, piscinas ponderadas y activación de perfil.
 product: dochi-minigames
-category: MWENT adquisición de la tarjeta
+category: Obtención de cartas de MWENT clásico
 section: mwent
 status: Guía
 version: 0.1.6
@@ -13,7 +13,9 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Guía de adquisición movida
+## Obtención de cartas de MWENT clásico
+
+> Los menús, comandos y rutas de esta guía corresponden a **MWENT clásico, incluido en Minigames**.
 
 Consulte [MWENT configuración de adquisición](#mwent/acquisition) para operaciones mercantiles, cofres generados, grupos de tarjetas, almacenamiento de perfiles y Aplicar.
 

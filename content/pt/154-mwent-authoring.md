@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> As telas, comandos e caminhos deste guia são do **MWENT legado, incluído no Minigames**.
+
 ## Mapear um jogo para uma mesa
 
 Os operadores podem clicar com o botão direito do mouse em uma tabela com a mão vazia para selecionar um jogo salvo MWENT ou um perfil embutido. Múltiplas tabelas podem reutilizar um ID de jogo. Mapeamento não requer um novo JSON para cada bloco. A seleção do deck do jogador é separada das configurações do jogo do operador compartilhado.

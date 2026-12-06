@@ -1,8 +1,8 @@
 ---
-title: MWENT introdução e configuração
+title: Introdução e instalação do MWENT
 slug: start
 order: 1500
-description: Instale MWENT através de Minigames, aprenda as regras e inicie partidas de AI ou jogador.
+description: Instale MWENT ou consulte a documentação do MWENT legado.
 product: mwent
 category: Começando
 section: play
@@ -17,15 +17,15 @@ translationMethod: assisted
 
 **MWENT** é um jogo de cartas tático usando Minecraft criaturas e exércitos. Implantar cartas em soquetes fixos de frente e verso, combinar vizinhos, ordens e habilidades de líder, e gerenciar sua mão restante para ganhar duas rodadas. Suas estratégias de facção se inspiram no standalone online. **GWENT: The Witcher Card Game**, com cartões originais e interações construídas ao redor Minecraft Campos de batalha e soquetes fixos.
 
-MWENT está **incluído em Dochi`s Minigames**. Esta documentação dedicada não representa um download de mod separado. Seu primeiro lançamento público de Minigames foi **0.1.1**. Escolha o arquivo correto Minecraft e loader usando o guia de configuração do [Minigames](#dochi-minigames/minigames-setup).
+**MWENT** é um mod independente de jogo de cartas. A edição incluída nas versões antigas do Minigames se chama **MWENT legado**. A partir da próxima versão do Minigames, MWENT estará disponível como um mod separado. [MWENT legado](#dochi-minigames/minigames-mwent)
 
 ![MWENT batalha com dez cartas de mão, frente / costas linhas, pontuação e o controle de passagem.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minigames 0.1.5 / NeoForge 1.21.1, interface inglesa. Pontuações e marcadores redondos são deixados, sua mão está embaixo, e decks, cemitérios e passes redondos estão certos. Cada lado tem duas fileiras de nove tomadas.")
 
-## Linha de base de instalação e documentação
+## Instalação
 
-Instale as compilações correspondentes do Minigames no servidor e no cliente. Batalhas básicas, mesas e aulas funcionam sem DRM. Instale os requisitos da plataforma, como a API Fabric separadamente. DRM adiciona NPC, diálogo e integrações de moeda. Cartões opcionais exigem seu provedor e ativos reais. Minecraft 26.3 usa Java 25 e exclui CustomNPCs.
+Instale a mesma versão do MWENT no servidor e no cliente, conforme a versão do Minecraft e o carregador de mods. MWENT funciona de forma independente.
 
-Este guia explica a jogabilidade 0.1.6. Veja o [Liberar histórico](#mwent/releases) para mudanças de cartão anteriores.
+Os exemplos e imagens abaixo são da **edição incluída no Minigames**. Consulte o [histórico de cartas do MWENT legado](#mwent/releases).
 
 ## Aprenda jogando
 

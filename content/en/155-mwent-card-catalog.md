@@ -11,6 +11,8 @@ version: 0.1.6
 audience: Players / creators
 ---
 
+> The screens, commands and data paths in this guide are from **Legacy MWENT as bundled with Minigames**.
+
 ## Catalog baseline
 
 This **reference table** covers 335 built-in and 89 optional-mod definitions in the current 0.1.6 production file. Extraction from the actual artifact confirmed that these card definitions match 0.1.5. Read values as power / provisions. Non-unit power is —. Ability summaries describe default definitions; use in-game inspection and Rulebook for legal targets, current statuses and full keyword explanations.

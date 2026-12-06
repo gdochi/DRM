@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> Les écrans, commandes et chemins de ce guide concernent **MWENT historique, inclus dans Minigames**.
+
 ## Ouvrir l'éditeur
 
 Les mini-jeux **0.1.6** prennent en charge les cartes physiques et les packs dans les offres de villageois / errants-commerçants et le butin de poitrine généré. DRM est facultatif.

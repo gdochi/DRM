@@ -79,7 +79,7 @@
   }
 
   function changelogProduct(product) {
-    return product === "mwent" ? "dochi-minigames" : productFamily(product);
+    return productFamily(product);
   }
 
   function getChangelogReleases(product) {
@@ -678,7 +678,7 @@
     const tab = (label, href, active) => `<a href="${href}"${active ? ' aria-current="page"' : ""}>${escapeHtml(label)}</a>`;
     return `<section class="changelog-shell" data-changelog data-product="${escapeAttr(product)}" data-loader="${escapeAttr(loader)}" data-minecraft="${escapeAttr(minecraft)}" data-version="${escapeAttr(version)}">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="#home">Dochi's Wiki</a>${icon("chevron")}<span>${escapeHtml(changelogLabel(product))}</span></nav>
-      <header class="changelog-heading"><div><h1>${escapeHtml(changelogText("title"))}</h1><p>${escapeHtml(changelogLabel(product))}</p></div><label class="changelog-mod-picker"><span>${escapeHtml(changelogText("select"))}</span><select data-changelog-mod>${getWikiMods().filter(mod => mod.product !== "mwent" && hasChangelog(mod.product)).map(mod => `<option value="${escapeAttr(mod.product)}"${mod.product === productFamily(product) ? " selected" : ""}>${escapeHtml(modText(mod, "label") || modText(mod, "shortLabel"))}</option>`).join("")}</select></label></header>
+      <header class="changelog-heading"><div><h1>${escapeHtml(changelogText("title"))}</h1><p>${escapeHtml(changelogLabel(product))}</p></div><label class="changelog-mod-picker"><span>${escapeHtml(changelogText("select"))}</span><select data-changelog-mod>${getWikiMods().filter(mod => hasChangelog(mod.product)).map(mod => `<option value="${escapeAttr(mod.product)}"${mod.product === productFamily(product) ? " selected" : ""}>${escapeHtml(modText(mod, "label") || modText(mod, "shortLabel"))}</option>`).join("")}</select></label></header>
       ${renderProductTabs(release.product, "changelog")}
       <p class="changelog-lead">${escapeHtml(changelogText("lead"))}</p>
       <div class="changelog-filters"><div><h2>${escapeHtml(changelogText("loader"))}</h2><nav class="changelog-options" aria-label="${escapeAttr(changelogText("loader"))}">${loaders.map(item => tab(item, changelogLink(product, item), loader === item)).join("")}</nav></div>
@@ -692,6 +692,10 @@
   function renderPage(options = {}) {
     const route = parseHash();
     const { view, product } = route;
+    if (view === "changelog" && product === "mwent" && !route.invalid && !hasChangelog(product)) {
+      location.replace(cardHistoryLink(product));
+      return;
+    }
     if (view === "changelog" && config.products?.[product] && !route.invalid && changelogProduct(product) !== product) {
       location.replace(changelogLink(product, route.loader, route.minecraft, route.version));
       return;

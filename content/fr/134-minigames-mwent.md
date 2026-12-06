@@ -1,10 +1,10 @@
 ---
-title: MWENT jeux de cartes
+title: MWENT historique
 slug: minigames-mwent
 order: 1315
-description: MWENT jeux de cartes
+description: Ce guide présente les tables et les réglages des anciennes versions de Minigames.
 product: dochi-minigames
-category: MWENT jeux de cartes
+category: MWENT historique
 section: mwent
 status: Guide
 version: 0.1.6
@@ -13,9 +13,9 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Documentation dédiée MWENT
+## MWENT historique
 
-MWENT est inclus dans les Minijeux. Les informations de jeu et de carte ont maintenant une documentation dédiée ; aucun mod séparé n'est requis.
+Ce guide présente les tables et les réglages des anciennes versions de Minigames. **MWENT** est un mod de jeu de cartes autonome. L’édition incluse dans les anciennes versions de Minigames s’appelle **MWENT historique**. À partir de la prochaine version de Minigames, MWENT sera disponible sous forme de mod séparé. [MWENT](#mwent/start)
 
 ![MWENT sélectionné dans l'éditeur de mini-jeux, avec l'IA pratique, la politique de deck et le thème du champ de bataille sous Règles.](assets/media/guides/minigames-015-neo1211/minigames-mwent.png "Ecran créateur de Minigames 0.1.5 / NeoForge 1.21.1. Utilisez le guide de jeu ci-dessous pour apprendre à jouer, ou le guide de création dédié pour configurer les adversaires et les règles.")
 

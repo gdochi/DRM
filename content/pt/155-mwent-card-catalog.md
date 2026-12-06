@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> As telas, comandos e caminhos deste guia são do **MWENT legado, incluído no Minigames**.
+
 ## Linha de base do catálogo
 
 Isso. **tabela de referência** Capas 335 embutidos e 89 definições opcionais-mod na corrente 0.1.6 Arquivo de produção. A extração do artefato real confirmou que essas definições de cartas correspondem a 0.1.5. Leia valores como poder / provisões. O poder não-unitário é —. Resumos de habilidades descrevem definições padrão; use a inspeção no jogo e o Livro de Regras para alvos legais, status atual e explicações de palavras-chave completas.

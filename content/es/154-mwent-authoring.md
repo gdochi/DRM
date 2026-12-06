@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> Las pantallas, los comandos y las rutas de esta guía corresponden a **MWENT clásico, incluido en Minigames**.
+
 ## Asignar un juego a una mesa
 
 Los operadores pueden hacer clic con el botón derecho del ratón en una tabla con una mano vacía para seleccionar un juego guardado MWENT o un perfil incorporado. Múltiples tablas pueden reutilizar un ID de juego. El mapeo no requiere un nuevo JSON para cada bloque. La selección del mazo de jugadores es independiente de la configuración del juego del operador compartido.

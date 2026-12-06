@@ -2,7 +2,7 @@
 title: MWENT introduction and setup
 slug: start
 order: 1500
-description: Install MWENT through Minigames, learn the rules, and start AI or player matches.
+description: Install MWENT or find the documentation for Legacy MWENT.
 product: mwent
 category: Getting started
 section: play
@@ -15,15 +15,15 @@ audience: Players / server operators
 
 **MWENT** is a tactical card game using Minecraft creatures and armies. Deploy cards in fixed front/back-row sockets, combine neighbors, Orders and leader abilities, and manage your remaining hand to win two rounds. Its faction strategies draw inspiration from the standalone online **GWENT: The Witcher Card Game**, with original cards and interactions built around Minecraft battlefields and fixed sockets.
 
-MWENT is **included in Dochi`s Minigames**. This dedicated documentation does not represent a separate mod download. Its first public Minigames release was **0.1.1**. Choose the correct Minecraft and loader file using the [Minigames setup guide](#dochi-minigames/minigames-setup).
+**MWENT** is a standalone card game mod. The edition bundled with older versions of Minigames is called **Legacy MWENT**. Starting with the next Minigames release, MWENT will be available as a separate mod. [Legacy MWENT](#dochi-minigames/minigames-mwent)
 
 ![MWENT battle with ten hand cards, front/back rows, scores and the pass control.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minigames 0.1.5 / NeoForge 1.21.1, English UI. Scores and round markers are left, your hand is below, and decks, graveyards and Pass round are right. Each side has two rows of nine sockets.")
 
-## Installation and documentation baseline
+## Installation
 
-Install matching Minigames builds on the server and client. Basic battles, tables and lessons work without DRM. Install platform requirements such as Fabric API separately. DRM adds NPC, dialogue and currency integrations. Optional-mod cards require their provider and actual assets. Minecraft 26.3 uses Java 25 and excludes CustomNPCs.
+Install matching MWENT builds on the server and client for your Minecraft version and mod loader. MWENT runs on its own.
 
-This guide explains 0.1.6 gameplay. See the [release history](#mwent/releases) for earlier card changes.
+The gameplay examples and screenshots below are from the **Minigames edition**. See the [Legacy MWENT card history](#mwent/releases) for card details from those releases.
 
 ## Learn by Playing
 

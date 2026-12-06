@@ -11,6 +11,8 @@ version: 0.1.6
 audience: 제작자 / 서버 운영자
 ---
 
+> **뭰트**는 독립 카드 게임 모드입니다. 구버전 미니게임스에 포함된 판은 **레거시 뭰트**라고 부릅니다. 다음 미니게임스 버전부터 뭰트가 빠집니다. [레거시 뭰트](#dochi-minigames/minigames-mwent) · [뭰트](#mwent/start)
+
 ## 먼저 한 판 해보기
 
 [미니게임 테이블](#dochi-minigames/minigames-tables)을 놓고 게임을 고릅니다. DRM 없이도 사용할 수 있습니다.
@@ -32,7 +34,7 @@ audience: 제작자 / 서버 운영자
 
 ## 어떤 게임이 있나요?
 
-몬티홀·슬롯·기억력·두더지·타이밍·하이로우·사격장·**아이템 룰렛**과 카드 게임 **MWENT**가 있습니다. 경품·확률과 기계 조작은 [아이템 룰렛](#dochi-minigames/minigames-roulette)에서 확인하세요. [게임별 규칙](#dochi-minigames/minigames-rules-rewards)에서 플레이 방법과 보상을 정합니다. MWENT는 [전용 시작 안내](#mwent/start)를 사용하세요.
+몬티홀·슬롯·기억력·두더지·타이밍·하이로우·사격장·**아이템 룰렛**과 카드 게임 **레거시 뭰트**가 있습니다. 경품·확률과 기계 조작은 [아이템 룰렛](#dochi-minigames/minigames-roulette)에서 확인하세요. [게임별 규칙](#dochi-minigames/minigames-rules-rewards)에서 플레이 방법과 보상을 정합니다. MWENT는 [전용 시작 안내](#dochi-minigames/minigames-mwent)를 사용하세요.
 
 ## 내 게임으로 바꾸기
 

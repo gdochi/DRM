@@ -1,10 +1,10 @@
 ---
-title: Cambios de cartas por versión
+title: Historial de cartas de MWENT clásico
 slug: releases
 order: 1560
 description: Adiciones, comparaciones y especificaciones de cartas MWENT por versión de Minigames.
 product: mwent
-category: Cambios de cartas por versión
+category: Historial de cartas de MWENT clásico
 section: card-history
 status: Published
 version: 0.1.6
@@ -19,7 +19,7 @@ translationSource: en
 translationMethod: assisted
 ---
 
-MWENT utiliza los números de versión de Minigames. Elige una versión para consultar sus adiciones, comparaciones y especificaciones de cartas.
+Los números de esta página corresponden a versiones de **Minigames** que incluían MWENT clásico. MWENT tiene su propia numeración como mod independiente.
 ## Cambios de cartas por versión
 | Versión | Cambios de cartas |
 | --- | --- |
@@ -29,7 +29,7 @@ MWENT utiliza los números de versión de Minigames. Elige una versión para con
 | [0.1.2](#mwent/version-0-1-2) | Sin adiciones ni cambios de equilibrio respecto a 0.1.1 en los catálogos publicados para Fabric 1.21.1. |
 | [0.1.1](#mwent/version-0-1-1) | Debut público: 263 definiciones básicas y 89 opcionales, 352 en total, en el catálogo publicado para Fabric 1.21.1. |
 Estas comparaciones conservan el cargador y la versión de Minecraft registrados. Cada página detallada identifica sus archivos de origen y las versiones de las capturas.
-## Especificaciones actuales de cartas
+## Características de las cartas de MWENT clásico
 [Consultar poder, provisiones y habilidades de las cartas](#mwent/card-catalog).
 ## Registro de Minigames
 [Abre el registro de Minigames](#dochi-minigames/changelog-0-1-6) para los cambios generales del mod.

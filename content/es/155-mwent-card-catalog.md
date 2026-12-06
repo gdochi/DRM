@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> Las pantallas, los comandos y las rutas de esta guía corresponden a **MWENT clásico, incluido en Minigames**.
+
 ## Catálogo de línea base
 
 Esta ** tabla de referencia** cubre 335 definiciones incorporadas y 89 mod opcional en el archivo de producción actual 0.1.6. La extracción del artefacto real confirmó que estas definiciones de cartas coinciden con 0.1.5. Lea los valores como energía / provisiones. La potencia no unitaria es —. Los resúmenes de habilidades describen las definiciones predeterminadas; use la inspección en el juego y el libro de reglas para objetivos legales, estados actuales y explicaciones completas de palabras clave.

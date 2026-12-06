@@ -235,17 +235,16 @@
     {
       "id": "mwent",
       "cardHistoryPage": "releases",
-      "label": "MWENT — Minigames Card Game",
-      "label_ko": "뭰트 — 미니게임스 카드 게임",
+      "label": "MWENT",
+      "label_ko": "뭰트",
       "shortLabel": "MWENT",
       "shortLabel_ko": "뭰트",
-      "description": "Collect cards, build a faction deck and play against friends or AI.",
-      "description_ko": "카드를 모아 진영 덱을 만들고 친구나 AI와 겨룹니다.",
+      "description": "A standalone card game mod. Collect cards, build a faction deck and play against friends or AI.",
+      "description_ko": "독립 카드 게임 모드입니다. 카드를 모아 진영 덱을 만들고 친구나 AI와 겨룹니다.",
       "product": "mwent",
-      "curseForgeUrl": "https://www.curseforge.com/minecraft/mc-mods/dochi-s-minigames",
-      "logo": "assets/mod-logos/dochi_minigames.png",
-      "logoAlt": "MWENT — included in Dochi`s Minigames",
-      "logoAlt_ko": "Dochi`s Minigames에 포함된 뭰트"
+      "logo": "assets/mod-logos/mwent-square.png",
+      "logoAlt": "MWENT logo",
+      "logoAlt_ko": "뭰트 로고"
     },
     {
       "id": "dochi-minigames",
@@ -253,8 +252,8 @@
       "label_ko": "Dochi`s Minigames",
       "shortLabel": "Minigames",
       "shortLabel_ko": "미니게임스",
-      "description": "Place game tables for slots, memory, shooting and MWENT, with your own rules and rewards.",
-      "description_ko": "슬롯·기억력·사격장·MWENT 테이블을 놓고 규칙과 보상을 정합니다.",
+      "description": "Place game tables for slots, memory and shooting, with your own rules and rewards.",
+      "description_ko": "슬롯·기억력·사격장 테이블을 놓고 규칙과 보상을 정합니다.",
       "product": "dochi-minigames",
       "curseForgeUrl": "https://www.curseforge.com/minecraft/mc-mods/dochi-s-minigames",
       "logo": "assets/mod-logos/dochi_minigames.png",
@@ -1465,8 +1464,8 @@
       "label_ko": "Dochi`s Minigames",
       "shortLabel": "Minigames",
       "shortLabel_ko": "미니게임스",
-      "description": "Place game tables for slots, memory, shooting and MWENT, with your own rules and rewards.",
-      "description_ko": "슬롯·기억력·사격장·MWENT 테이블을 놓고 규칙과 보상을 정합니다.",
+      "description": "Place game tables for slots, memory and shooting, with your own rules and rewards.",
+      "description_ko": "슬롯·기억력·사격장 테이블을 놓고 규칙과 보상을 정합니다.",
       "accent": "blue",
       "sections": [
         {
@@ -1485,10 +1484,16 @@
         },
         {
           "id": "mwent",
-          "label": "MWENT",
-          "label_ko": "MWENT 카드 게임",
-          "description": "Build a deck and play the MWENT card game.",
-          "description_ko": "덱을 만들고 MWENT 카드 게임을 즐깁니다."
+          "label": "Legacy MWENT",
+          "label_ko": "레거시 뭰트",
+          "label_es": "MWENT clásico",
+          "label_fr": "MWENT historique",
+          "label_pt": "MWENT legado",
+          "label_ja": "旧版MWENT",
+          "label_ru": "Старая версия MWENT",
+          "label_zh": "旧版 MWENT",
+          "description": "Guides for MWENT as bundled with older versions of Minigames.",
+          "description_ko": "구버전 미니게임스에 포함된 뭰트 안내입니다."
         },
         {
           "id": "operations",
@@ -1622,7 +1627,7 @@
     },
     "mwent": {
       "label": "MWENT",
-      "label_ko": "MWENT / 뭰트",
+      "label_ko": "뭰트",
       "shortLabel": "MWENT",
       "shortLabel_ko": "뭰트",
       "description": "Collect cards, build a faction deck and play against friends or AI.",

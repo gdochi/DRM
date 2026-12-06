@@ -11,6 +11,8 @@ version: 0.1.6
 audience: Creators / server operators
 ---
 
+> The screens, commands and data paths in this guide are from **Legacy MWENT as bundled with Minigames**.
+
 ## Map a game to a table
 
 Operators can Shift-right-click a table with an empty hand to select a saved MWENT game or built-in profile. Multiple tables can reuse one game ID. Mapping does not require a new JSON for every block. Player deck selection is separate from shared operator game settings.

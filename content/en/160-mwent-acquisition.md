@@ -11,6 +11,8 @@ version: 0.1.6
 audience: Creators / server operators
 ---
 
+> The screens, commands and data paths in this guide are from **Legacy MWENT as bundled with Minigames**.
+
 ## Open the editor
 
 Minigames **0.1.6** supports physical cards and packs in villager/wandering-trader offers and generated chest loot. DRM is optional.

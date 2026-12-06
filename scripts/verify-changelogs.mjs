@@ -16,7 +16,8 @@ const { config, data } = await loadBuiltDocs(path.join(root, 'dist'));
 const context = { window: {} };
 vm.runInNewContext(await readFile(path.join(root, 'dist/assets/changelogs.js'), 'utf8'), context);
 const releases = JSON.parse(JSON.stringify(context.window.DOCHI_CHANGELOGS));
-const productFor = product => product === 'core-fabric' ? 'core' : product === 'mwent' ? 'dochi-minigames' : product;
+const productFor = product => product === 'core-fabric' ? 'core' : product;
+const hasChangelog = product => releases.some(release => productFor(release.product) === productFor(product));
 const link = r => `#changelog/${productFor(r.product)}/${r.loader}/${r.minecraft}/${r.version}`;
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.DOCHI_PLAYWRIGHT_MODULE || path.join(os.homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'));
@@ -68,8 +69,8 @@ try {
     for (const width of [320, 390, 768, 1440]) {
       await page.setViewportSize({ width, height: 1000 });
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `Home overflow ${locale} ${width}`);
-      assert.equal(await page.locator('.track-changelog').count(), config.wikiMods.filter(mod => !mod.hidden).length);
-      for (const group of await page.locator('.track-primary-actions').all()) {
+      assert.equal(await page.locator('.track-changelog').count(), config.wikiMods.filter(mod => !mod.hidden && hasChangelog(mod.product)).length);
+      for (const group of await page.locator('.track-primary-actions').filter({ has: page.locator('.track-changelog') }).all()) {
         const boxes = await group.locator('a').evaluateAll(links => links.map(link => { const r=link.getBoundingClientRect(); return {x:r.x,y:r.y,right:r.right,bottom:r.bottom}; }));
         assert(boxes[1].x >= boxes[0].right && Math.abs(boxes[1].y - boxes[0].y) < 1, `Changelog must sit right of Open docs: ${locale} ${width}`);
       }
@@ -86,11 +87,23 @@ try {
     await page.waitForSelector('[data-doc-page]');
     assert.equal(await page.locator('[data-doc-page]').getAttribute('data-doc'), slug);
     assert.equal(await page.locator('.doc-nav .nav-group').filter({ hasText: 'Change Log' }).count(), 0);
+    if (!hasChangelog(product)) {
+      assert.equal(await page.locator('.sidebar .product-tabs a[href^="#changelog/"]').count(), 0);
+      continue;
+    }
     await page.locator('.sidebar .product-tabs a[href^="#changelog/"]').evaluate(element => element.click());
     await page.waitForSelector('[data-changelog]');
     assert.equal(await page.locator('[data-changelog]').getAttribute('data-product'), productFor(product));
   }
-  checks.push('All 12 beginner guides retain navigation and expose the separate changelog; MWENT opens Minigames history.');
+  await go('#mwent/start');
+  assert(await page.locator('[data-doc-page] a[href="#dochi-minigames/minigames-mwent"]').count() > 0);
+  await go('#dochi-minigames/minigames-mwent');
+  assert(await page.locator('[data-doc-page] a[href="#mwent/start"]').count() > 0);
+  if (!hasChangelog('mwent')) {
+    await go('#changelog/mwent');
+    await page.waitForSelector('[data-doc-page][data-doc="releases"]');
+  }
+  checks.push('Beginner guides expose their own changelogs where available, and MWENT links to its legacy card history.');
 
   for (const doc of data.en.filter(doc => doc.section === 'releases')) {
     await go(`#${doc.product}/${doc.slug}`);

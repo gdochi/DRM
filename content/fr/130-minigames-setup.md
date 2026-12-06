@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> **MWENT** est un mod de jeu de cartes autonome. L’édition incluse dans les anciennes versions de Minigames s’appelle **MWENT historique**. À partir de la prochaine version de Minigames, MWENT sera disponible sous forme de mod séparé. [MWENT historique](#dochi-minigames/minigames-mwent) · [MWENT](#mwent/start)
+
 ## Jouer un tour en premier
 
 Placer a [table de mini-jeux](#dochi-minigames/minigames-tables) Choisissez un jeu. DRM n'est pas nécessaire.
@@ -34,7 +36,7 @@ Ces écrans anglais sont de **Minigames 0.1.5 / NeoForge 1.21.1**. Choisissez un
 
 ## Jeux disponibles
 
-Choisissez Monty Hall, slots, memory, whack, timing, high-low, shooting ou le jeu de cartes **MWENT**. Utilisation [règles du jeu](#dochi-minigames/minigames-rules-rewards) pour définir le jeu et les récompenses. MWENT a son propre [Guide de démarrage](#mwent/start).
+Choisissez Monty Hall, slots, memory, whack, timing, high-low, shooting ou le jeu de cartes **MWENT historique**. Utilisation [règles du jeu](#dochi-minigames/minigames-rules-rewards) pour définir le jeu et les récompenses. MWENT a son propre [Guide de démarrage](#dochi-minigames/minigames-mwent).
 
 **0.1.6 ajoute [Item Roulette](#dochi-minigames/minigames-roulette)** aux jeux existants, avec ses propres prix et cotes.
 

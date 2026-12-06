@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> Les écrans, commandes et chemins de ce guide concernent **MWENT historique, inclus dans Minigames**.
+
 ## Mapper un jeu à une table
 
 Les opérateurs peuvent Maj-clic droit sur une table avec une main vide pour sélectionner un enregistrement MWENT jeu ou profil intégré. Plusieurs tables peuvent réutiliser un ID de jeu. La cartographie ne nécessite pas un nouveau JSON pour chaque bloc. La sélection du deck joueur est séparée des paramètres de jeu de l'opérateur partagé.

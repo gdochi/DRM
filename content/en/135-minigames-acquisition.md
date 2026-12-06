@@ -1,17 +1,19 @@
 ---
-title: MWENT card acquisition
+title: Legacy MWENT card acquisition
 slug: minigames-acquisition
 order: 1320
 description: Configure merchant trades, chest loot, weighted pools and profile activation.
 product: dochi-minigames
-category: MWENT card acquisition
+category: Legacy MWENT card acquisition
 section: mwent
 status: Guide
 version: 0.1.6
 audience: Creators / server operators
 ---
 
-## Acquisition guide moved
+## Legacy MWENT card acquisition
+
+> The menus, commands and file paths in this guide are for **Legacy MWENT as bundled with Minigames**.
 
 See [MWENT acquisition settings](#mwent/acquisition) for merchant trades, generated chests, card pools, profile storage and Apply.
 

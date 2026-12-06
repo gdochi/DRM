@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> Las pantallas, los comandos y las rutas de esta guía corresponden a **MWENT clásico, incluido en Minigames**.
+
 ## Abra el editor
 
 Minigames **0.1.6 ** soporta tarjetas físicas y paquetes en ofertas de aldeanos/traders errantes y botín generado en el pecho. DRM es opcional.

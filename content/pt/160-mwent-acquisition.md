@@ -13,6 +13,8 @@ translationSource: en
 translationMethod: assisted
 ---
 
+> As telas, comandos e caminhos deste guia são do **MWENT legado, incluído no Minigames**.
+
 ## Abra o editor
 
 Minigames **0.1.6** suporta cartões físicos e pacotes em ofertas de aldeão/viajante-comerciante e gerou saques no peito. DRM é opcional.
