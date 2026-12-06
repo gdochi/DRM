@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 총기 연동
 section: integrations
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 총기 NPC 제작자
 tags:
   - TACZ
@@ -15,7 +15,9 @@ tags:
   - SuperbWarfare
 ---
 
-DW 0.3.3는 Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1용입니다. 차량 기능에는 별도 DWE와 SuperbWarfare가 필요합니다. 외부 모드는 [로더별 설치 안내](#dochi-warfare/warfare-setup)를 따르세요.
+[NPC 양손 사격 안내](#dochi-warfare/warfare-dual-wield)에서 TaCZ 권총 장착, 양손 프리셋, 사격과 한 손 재장전을 영상과 스크린샷으로 따라갈 수 있습니다.
+
+DW 0.3.4는 Forge 1.20.1, NeoForge 1.21.1, Fabric 1.21.1용입니다. 차량 기능에는 별도 DWE와 SuperbWarfare가 필요합니다. 외부 모드는 [로더별 설치 안내](#dochi-warfare/warfare-setup)를 따르세요.
 
 ## 다른 모드의 총을 NPC에게 주기
 

@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Apoyo de combate
 section: support
 status: Guía
-version: 0.3.3
+version: 0.3.5
 audience: Creadores de mapas y operadores
 translationSource: en
 translationMethod: assisted
@@ -45,6 +45,8 @@ Prueba un único evento antes de combinarlos. Continúa con [guardar, simular e 
 | Lifetime | Desde la generación, incluyendo el viaje |
 
 Al llegar, las unidades defienden los alrededores. Los vehículos terrestres necesitan una ruta transitable. Los helicópteros aparecen en el suelo y despegan con IA nativa; el Y de destino solicita altura de vuelo. Usa bombardeo/armas para aviones de ala fija.
+
+Usa **Weapons** para desactivar armas concretas del vehículo de apoyo. Los pasos nuevos y existentes empiezan con todas las armas activadas. Si cambias de vehículo en el mismo paso, configura las armas del nuevo vehículo. Los cambios guardados se aplican a la IA del vehículo al aparecer. En JSON, `disabled_weapons` guarda las claves originales de las armas.
 
 ## 2. Configura apoyo de armas
 

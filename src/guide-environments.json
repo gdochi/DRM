@@ -1,6 +1,82 @@
 {
   "description": "Screenshot environments from reviewed capture records; these describe the images, not a mod compatibility matrix.",
   "captures": {
+    "assets/media/guides/dw-034-dual-wield/gun-controls.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1200,
+      "height": 768
+    },
+    "assets/media/guides/dw-034-dual-wield/search-gun.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1200,
+      "height": 768
+    },
+    "assets/media/guides/dw-034-dual-wield/offhand-inventory.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1200,
+      "height": 768
+    },
+    "assets/media/guides/dw-034-dual-wield/search-gun.mp4": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1200,
+      "height": 768,
+      "durationMs": 11333,
+      "poster": "assets/media/guides/dw-034-dual-wield/search-gun.png",
+      "webm": "assets/media/guides/dw-034-dual-wield/search-gun.webm"
+    },
+    "assets/media/guides/dw-034-dual-wield/left-hand-random.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 900
+    },
+    "assets/media/guides/dw-034-dual-wield/twins-preview.png": {
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 800
+    },
+    "assets/media/guides/dw-034-dual-wield/dual-fire.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 960,
+      "height": 540
+    },
+    "assets/media/guides/dw-034-dual-wield/dual-fire.mp4": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 960,
+      "height": 540,
+      "durationMs": 7800,
+      "poster": "assets/media/guides/dw-034-dual-wield/dual-fire.png",
+      "webm": "assets/media/guides/dw-034-dual-wield/dual-fire.webm"
+    },
+    "assets/media/guides/dw-034-dual-wield/both-hands-aim.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1200,
+      "height": 750
+    },
+    "assets/media/guides/dw-034-dual-wield/left-hand-reload.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1200,
+      "height": 750
+    },
     "assets/media/guides/dce-033/spawner-trainer-template.png": {
       "minecraft": "1.21.1",
       "loader": "NeoForge",

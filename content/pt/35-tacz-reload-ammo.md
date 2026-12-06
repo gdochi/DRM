@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Ammo.
 section: ammo
 status: Rascunho
-version: 0.3.3
+version: 0.3.4
 audience: Criadores de NPC de armas de fogo
 tags:
   - reload
@@ -25,6 +25,8 @@ Em **Ammo**, habilite **Reload** e **Supply Ammo**, então comece com **Reload T
 
 ![Ver um guarda disparar três tiros, recarregar e voltar a disparar.](assets/media/guides/extra-videos-20261106/warfare-fire-reload.mp4 "DW 0.3.2 / TACZ 1.1.8 / DNPC 0.1.3 / NeoForge 1.21.1. Exemplo preparado: recarregar a cada três tiros. Demonstra disparos e recarga.")
 
+No modo de disparo duplo, cada mão recarrega separadamente. Use **Independent Reload Setup** para definir a política da esquerda. O [guia de disparo com duas armas para NPCs](#dochi-warfare/warfare-dual-wield) mostra em vídeos e capturas como equipar pistolas TaCZ, usar conjuntos e conferir o disparo e as recargas independentes.
+
 ## Modelo de munição
 
 Dochi's Warfare não faz NPCs gerenciados transportar munição de reposição TACZ, PointBlank, ou SuperbWarfare na mão. O NPC usa uma arma nativa suportada, enquanto a munição de reserva é representada pelos dados da DW:
@@ -41,6 +43,8 @@ Dochi's Warfare não faz NPCs gerenciados transportar munição de reposição T
 :::warning Não use munição.
 A munição NPC é gerenciada por `Ammo Stock`, estado de recarga de DW, e o estado de pilha nativo da arma operada. Não equipar munição física ou itens de revista para representar recargas de NPC.
 :::
+
+Para as armas TaCZ gerenciadas pelo DW, `guns.magazineSizeOverrides` na configuração comum define a capacidade do carregador pelo ID da arma no pacote. Use entradas como `pack:minigun=600`. Uma lista vazia usa a capacidade original, e a recarga continua consumindo a reserva do DW.
 
 ## Principais alternâncias
 

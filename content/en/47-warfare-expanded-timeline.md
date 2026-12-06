@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Combat support
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: First-time map creators and operators
 ---
 
@@ -59,6 +59,8 @@ Your goal is **one ground target, with the first release two seconds after invoc
 
 Count and interval may be disabled for point events. Use line/area tools for repeated releases. Markers show authored targets and directions; native physics determines actual impacts.
 
+**Altitude** is measured above the target and has a 10-block minimum. Since DWE 0.3.4, bombardment aircraft return to the configured altitude after clearing terrain and cross the target on successful passes. In 0.3.5, support aircraft stay visible longer when flying away or across areas outside the render range, and tactical bombardment aircraft use a larger model as seen from the ground.
+
 ## 3. Draw line and area bombing
 
 1. Choose **Line bombing** and drag along a ground corridor.
@@ -71,6 +73,8 @@ Count and interval may be disabled for point events. Use line/area tools for rep
 With first release at two seconds, four releases occur at **2.0 → 2.5 → 3.0 → 3.5 seconds**. An explicit count is per aircraft; areas may use several aircraft lanes. Count, native speed, and interval determine corridor length, so its input may lock. An empty count retains the native loadout.
 
 Heading is **0 south, 90 west, −90 east**. Check the world approach marker before relying on the number.
+
+Both bombardment and fire support wrap **Heading** values around a full turn.
 
 ## 4. Arrange several events
 

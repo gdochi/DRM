@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Véhicule AI
 section: vehicles
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Créateurs et opérateurs de scénarios
 tags:
   - SuperbWarfare
@@ -17,7 +17,7 @@ translationSource: en
 translationMethod: assisted
 ---
 
-**DWE 0.3.3** fournit les véhicules sur Forge 1.20.1, NeoForge 1.21.1 et Fabric 1.21.1. Voir [installation et fichiers](#dochi-warfare-expanded/expanded-overview), [réactions](#dochi-warfare-expanded/expanded-vehicle-gimmicks) et la [timeline remaniée](#dochi-warfare-expanded/expanded-support-timeline).
+**DWE 0.3.5** fournit les véhicules sur Forge 1.20.1, NeoForge 1.21.1 et Fabric 1.21.1. Voir [installation et fichiers](#dochi-warfare-expanded/expanded-overview), [réactions](#dochi-warfare-expanded/expanded-vehicle-gimmicks) et la [timeline remaniée](#dochi-warfare-expanded/expanded-support-timeline).
 
 DW reste le noyau obligatoire. Les API utilisées sont vérifiées sans imposer des numéros DW/DWE identiques. Voir [installation par chargeur](#dochi-warfare/warfare-setup) pour les dépendances externes.
 

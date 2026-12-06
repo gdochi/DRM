@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Ammo
 section: ammo
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: Firearm NPC creators
 tags:
   - reload
@@ -22,6 +22,8 @@ In **Ammo**, enable **Reload** and **Supply Ammo**, then start with **Reload Typ
 ![Ammo reload, reserves, regeneration and exhaustion settings.](assets/media/guides/warfare-031-neo1211/dw-ammo.png "DW 0.3.1 / NeoForge 1.21.1. Stock -1 gives unlimited reserves; Reload Duration 0 uses the gun’s native reload time. These reserves do not require an offhand magazine prop.")
 
 ![Watch a guard fire three shots, reload and resume firing.](assets/media/guides/extra-videos-20261106/warfare-fire-reload.mp4 "DW 0.3.2 / TACZ 1.1.8 / DNPC 0.1.3 / NeoForge 1.21.1. Prepared fixed-shot reload: three shots per reload. This clip demonstrates firing and reloading.")
+
+In dual-wield mode, the hands reload separately. Use **Independent Reload Setup** to give the left hand its own policy. Follow the [NPC dual-wield guide](#dochi-warfare/warfare-dual-wield) for TaCZ pistol selection, paired presets, firing, and independent reloads, with in-game footage and screenshots.
 
 ## Ammo model
 
@@ -39,6 +41,8 @@ Dochi's Warfare does not make managed NPCs carry spare TACZ, PointBlank, or Supe
 :::warning Do not use offhand ammo
 NPC ammo is managed by `Ammo Stock`, DW reload state, and the operated gun's native stack state. Do not equip physical ammo or magazine items to represent NPC reloads.
 :::
+
+For DW-managed TaCZ guns, `guns.magazineSizeOverrides` in the common config sets magazine capacity by gun-pack gun ID. Use entries such as `pack:minigun=600`. An empty list uses the native capacity, and reloading still consumes the DW reserve.
 
 ## Main toggles
 

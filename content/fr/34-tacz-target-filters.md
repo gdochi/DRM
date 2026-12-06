@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Objectifs
 section: targets
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Rencontres designers
 tags:
   - target
@@ -22,6 +22,8 @@ translationMethod: assisted
 Recherchez une cible telle que `minecraft:zombie` en haut de **Targets**, puis vérifiez sa rangée. **Type / View / Mods** filtrer le catalogue; **All / None** sélectionner ou effacer les entrées actuellement affichées.
 
 ![Cible la liste des entités avec Selected 0 et Tag Conditions ci-dessous.](assets/media/guides/warfare-031-neo1211/dw-targets.png "DW 0.3.1 / NeoForge 1.21.1. Cet exemple n'a aucune sélection explicite. Zéro ne signifie pas attaquer toutes les créatures ; l'hostilité et les règles de tag ci-dessous importent toujours.")
+
+Dans DW 0.3.4 pour Forge 1.20.1, retirer les joueurs des cibles valides dans **Targets** empêche aussi le PNJ de riposter contre ces joueurs. Ils peuvent toujours le blesser, et le PNJ continue de riposter aux créatures.
 
 ## Pourquoi les cibles ont besoin de soins supplémentaires
 

@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Configuration
 section: overview
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Opérateurs / créateurs de serveurs
 translationSource: en
 translationMethod: assisted
@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## Choisissez un pack véhicule
 
-Dans DWE 0.3.3, vérifiez chaque véhicule et arme. Le tableau conserve les **tests déplacement/tirs/rechargement de DW/DWE 0.3.1** ; il ne prouve pas une prise en charge générale de Fabric. Éditeur/simulation 0.3.2 ont été exécutés séparément sur Forge 1.20.1 et Fabric 1.21.1 ; ce tutoriel est filmé sur NeoForge 1.21.1.
+Dans DWE 0.3.5, vérifiez chaque véhicule et arme. Le tableau conserve les **tests déplacement/tirs/rechargement de DW/DWE 0.3.1** ; il ne prouve pas une prise en charge générale de Fabric. Éditeur/simulation 0.3.2 ont été exécutés séparément sur Forge 1.20.1 et Fabric 1.21.1 ; ce tutoriel est filmé sur NeoForge 1.21.1.
 
 | Pack | Minecraft / chargeur | Véhicules |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Dans DWE 0.3.3, vérifiez chaque véhicule et arme. Le tableau conserve les **te
 | Pack de combat de première ligne | Forge 1.20.1 | BMP-2 |
 | Spectaculaire Machines Addon | Forge 1.20.1 | Type 10 |
 
-Utilisez DWE 0.3.3 avec DW compatible. DW reste obligatoire ; les numéros de version identiques ne sont pas requis. Suivez la [configuration du véhicule](#dochi-warfare-expanded/expanded-overview).
+Utilisez DWE 0.3.5 avec DW compatible. DW reste obligatoire ; les numéros de version identiques ne sont pas requis. Suivez la [configuration du véhicule](#dochi-warfare-expanded/expanded-overview).
 
 ## Combinaisons de problèmes connues
 
@@ -45,7 +45,7 @@ Après avoir installé un pack de véhicule, inspectez ses sièges réels et ses
 
 ![La carte des sièges de l'équipage de base SuperbWarfare M1A2.](assets/media/guides/warfare-expanded-031-neo1211/dwe-crew.png "DWE 0.3.1 / NeoForge 1.21.1. Sélectionnez un numéro de siège pour inspecter son rôle et son occupant à droite. Il s'agit d'une carte de siège vide, pas d'un résultat d'embarquement terminé. C'est le véhicule de base SuperbWarfare, distinct du MCSP M1A2.")
 
-## Packs de véhicules dans les demandes 0.3.3
+## Packs de véhicules dans les demandes 0.3.5
 
 Les listes de renforts, mitraillage et bombardement utilisent les données installées sur le serveur et les capacités réelles des armes. Un nom de pack ne garantit pas tous ses véhicules ou armes. Revérifiez arme/charge après un changement d’aéronef.
 

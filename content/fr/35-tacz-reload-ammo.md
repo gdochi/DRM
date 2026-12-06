@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Immo
 section: ammo
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Firearm PNJ Créateurs
 tags:
   - reload
@@ -25,6 +25,8 @@ Dans **Ammo**, activez **Reload** et **Supply Ammo**, puis commencez par **Reloa
 
 ![Voir un garde tirer trois coups, recharger puis reprendre le tir.](assets/media/guides/extra-videos-20261106/warfare-fire-reload.mp4 "DW 0.3.2 / TACZ 1.1.8 / DNPC 0.1.3 / NeoForge 1.21.1. Exemple préparé : recharge tous les trois tirs. Montre le tir et la recharge.")
 
+En tir à deux armes, chaque main recharge séparément. Utilisez **Independent Reload Setup** pour définir la règle de la main gauche. Le [guide de tir à deux armes pour les PNJ](#dochi-warfare/warfare-dual-wield) montre en vidéo et en images la sélection des pistolets TaCZ, les préréglages par paire, le tir et les rechargements indépendants.
+
 ## Modèle de munitions
 
 Dochi's Warfare ne permet pas aux PNJ gérés de transporter des munitions de rechange TACZ, PointBlank ou SuperbWarfare à la main. Le PNJ utilise un canon natif pris en charge, tandis que les munitions de réserve sont représentées par des données DW:
@@ -41,6 +43,8 @@ Dochi's Warfare ne permet pas aux PNJ gérés de transporter des munitions de re
 :::warning N'utilisez pas de munitions à main nue
 Les munitions PNJ sont gérées par `Ammo Stock`, l'état de rechargement DW et l'état de pile natif du canon. N'équipez pas de munitions physiques ou d'articles de magazines pour représenter les recharges de PNJ.
 :::
+
+Pour les armes TaCZ gérées par DW, le réglage commun `guns.magazineSizeOverrides` définit la capacité du chargeur selon l’identifiant d’arme du pack. Utilisez des entrées comme `pack:minigun=600`. Une liste vide conserve la capacité d’origine et le rechargement consomme toujours la réserve de DW.
 
 ## Principaux interrupteurs
 

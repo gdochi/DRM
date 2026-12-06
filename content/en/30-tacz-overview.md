@@ -7,13 +7,15 @@ product: dochi-warfare
 category: Overview
 section: overview
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: Firearm NPC creators
 tags:
   - TACZ
   - customnpcs
   - overview
 ---
+
+Follow the [NPC dual-wield guide](#dochi-warfare/warfare-dual-wield) for TaCZ pistol selection, paired presets, firing, and independent reloads, with in-game footage and screenshots.
 
 ## The NPC firearm editor
 
@@ -52,6 +54,6 @@ Set spare ammo with **Ammo Stock**. Do not equip ammo or magazine items in the N
 
 ## Supported platforms
 
-DW 0.3.3 supports **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**. Fabric uses TACZ Refabricated, Fabric API and Forge Config API Port. Player Animator is required on Forge/NeoForge clients and optional on Fabric.
+DW 0.3.4 supports **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**. Fabric uses TACZ Refabricated, Fabric API and Forge Config API Port. Player Animator is required on Forge/NeoForge clients and optional on Fabric.
 
 See [setup](#dochi-warfare/warfare-setup) for version requirements.

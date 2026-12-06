@@ -7,13 +7,15 @@ product: dochi-warfare
 category: 전투 AI
 section: combat-ai
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 총기 NPC 제작자
 tags:
   - weapon
   - stance
   - ai
 ---
+
+[NPC 양손 사격 안내](#dochi-warfare/warfare-dual-wield)에서 TaCZ 권총 장착, 양손 프리셋, 사격과 한 손 재장전을 영상과 스크린샷으로 따라갈 수 있습니다.
 
 ## 총을 고르고 사격 행동으로 이어가기
 

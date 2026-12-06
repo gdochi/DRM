@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Targets
 section: targets
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: Encounter designers
 tags:
   - target
@@ -20,6 +20,8 @@ tags:
 Search for a target such as `minecraft:zombie` at the top of **Targets**, then check its row. **Type / View / Mods** filter the catalog; **All / None** select or clear the entries currently shown.
 
 ![Targets entity list with Selected 0 and Tag Conditions below.](assets/media/guides/warfare-031-neo1211/dw-targets.png "DW 0.3.1 / NeoForge 1.21.1. This example has zero explicit selections. Zero does not mean attack every mob; hostility and tag rules below still matter.")
+
+In Forge 1.20.1 DW 0.3.4, removing players as valid targets in **Targets** also prevents the NPC from retaliating against those players. Players still damage the NPC, and the NPC can still retaliate against mobs.
 
 ## Why targets need extra care
 

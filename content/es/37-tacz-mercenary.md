@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Mercenarios
 section: mercenary
 status: Proyecto
-version: 0.3.3
+version: 0.3.4
 audience: Creadores y jugadores
 tags:
   - mercenary
@@ -51,6 +51,8 @@ El flujo de trabajo mercenario separa deliberadamente las herramientas del cread
 | `Hit reset window (seconds)` | Ventana golpeada consecutivamente por el propietario de 1 a 10 segundos. El conteo se restablece después de tanto tiempo sin otro golpe dañino. |
 
 La hostilidad de facción y la ruptura automática del contrato son independientes. La habilitación de uno no habilita silenciosamente al otro.
+
+Activa **Permanent** junto a la duración para crear un contrato sin vencimiento. La confirmación y el HUD muestran **Permanent**, y el propietario se conserva al volver a abrir el mundo.
 
 ## Contratar como jugador
 

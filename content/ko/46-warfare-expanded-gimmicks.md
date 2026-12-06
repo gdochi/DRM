@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: 차량
 section: vehicles
 status: Draft
-version: 0.3.3
+version: 0.3.5
 audience: 전투 제작자
 ---
 

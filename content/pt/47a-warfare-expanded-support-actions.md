@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Apoio de combate
 section: support
 status: Guia
-version: 0.3.3
+version: 0.3.5
 audience: Criadores de mapas e operadores
 translationSource: en
 translationMethod: assisted
@@ -45,6 +45,8 @@ Teste um único evento antes de combinar vários. Depois, siga para [salvar, sim
 | Lifetime | Conta desde a geração, incluindo a viagem |
 
 Após chegar, a unidade defende os arredores. Veículos terrestres precisam de rotas transitáveis. Helicópteros surgem no chão e decolam com a IA nativa; o Y de destino solicita altura de voo. Aeronaves de asa fixa usam bombardeio/apoio de armas.
+
+Use **Weapons** para desativar armas individuais do veículo de apoio. Passos novos e existentes começam com todas as armas ligadas. Se trocar o veículo no mesmo passo, configure novamente as armas do novo veículo. As escolhas salvas são aplicadas à IA do veículo ao surgir. No JSON, `disabled_weapons` guarda as chaves originais das armas.
 
 ## 2. Configure apoio de armas
 

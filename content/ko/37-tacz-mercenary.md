@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 용병
 section: mercenary
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 제작자와 플레이어
 tags:
   - mercenary
@@ -49,6 +49,8 @@ tags:
 | `Hit reset window (seconds)` | 1-10초 범위의 연속 소유자 공격 판정 시간입니다. 이 시간 동안 추가 피해가 없으면 횟수가 초기화됩니다. |
 
 팩션 적대와 자동 계약 해제는 서로 독립적입니다. 하나를 켠다고 다른 하나가 자동으로 켜지지 않습니다.
+
+고용 기간 옆 **Permanent**를 켜면 만료 시간이 없는 계약을 만듭니다. 고용 확인과 HUD에서 **Permanent**로 표시되며, 월드를 다시 열어도 소유권을 유지합니다.
 
 ## 플레이어 고용
 

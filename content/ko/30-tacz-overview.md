@@ -7,13 +7,15 @@ product: dochi-warfare
 category: 개요
 section: overview
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 총기 NPC 제작자
 tags:
   - TACZ
   - customnpcs
   - overview
 ---
+
+[NPC 양손 사격 안내](#dochi-warfare/warfare-dual-wield)에서 TaCZ 권총 장착, 양손 프리셋, 사격과 한 손 재장전을 영상과 스크린샷으로 따라갈 수 있습니다.
 
 ## NPC의 총기 설정 화면
 
@@ -52,6 +54,6 @@ NPC용 여분 탄약은 **Ammo Stock**으로 정합니다. 보조손에 탄약�
 
 ## 지원 환경
 
-DW 0.3.3는 **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**을 지원합니다. Fabric에서는 TACZ Refabricated, Fabric API와 Forge Config API Port를 사용합니다. Player Animator는 Forge·NeoForge 클라이언트에서 필수이며 Fabric에서는 선택입니다.
+DW 0.3.4는 **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**을 지원합니다. Fabric에서는 TACZ Refabricated, Fabric API와 Forge Config API Port를 사용합니다. Player Animator는 Forge·NeoForge 클라이언트에서 필수이며 Fabric에서는 선택입니다.
 
 자세한 버전은 [설치 표](#dochi-warfare/warfare-setup)에 있습니다.

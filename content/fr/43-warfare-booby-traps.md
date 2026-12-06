@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Outils du monde
 section: tools
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Créateurs de cartes et de scénarios
 tags:
   - booby-trap

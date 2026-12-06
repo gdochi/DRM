@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 타겟
 section: targets
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 전투 설계자
 tags:
   - target
@@ -20,6 +20,8 @@ tags:
 **Targets**의 위쪽 검색칸에 `minecraft:zombie`처럼 공격할 몹을 찾아 그 행을 체크합니다. **Type / View / Mods**는 목록을 좁히는 필터이고, **All / None**은 현재 보이는 항목을 한꺼번에 선택·해제합니다.
 
 ![Targets의 엔티티 목록과 Selected 0, 아래 Tag Conditions.](assets/media/guides/warfare-031-neo1211/dw-targets.png "DW 0.3.1 / NeoForge 1.21.1. 이 예제는 아직 선택이 0개입니다. 선택 0개를 모든 몹 공격으로 해석하지 말고, 아래의 실제 적대·태그 규칙을 함께 확인합니다.")
+
+Forge 1.20.1의 DW 0.3.4에서는 **Targets**에서 플레이어를 공격 대상에서 빼면 플레이어에게 피해를 받아도 그 플레이어를 반격 대상으로 삼지 않습니다. 플레이어가 NPC에게 주는 피해와 몹에 대한 반격은 그대로 적용됩니다.
 
 ## 엔티티 ID 타겟 목록
 

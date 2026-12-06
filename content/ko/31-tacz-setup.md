@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 설치
 section: setup
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 서버 운영자
 tags:
   - setup
@@ -21,13 +21,13 @@ tags:
 | --- | --- |
 | Minecraft / 로더 | Forge 1.20.1, NeoForge 1.21.1 또는 Fabric 1.21.1 |
 | Java | Forge 17 / NeoForge·Fabric 21 |
-| DW | 목표 로더용 0.3.3 |
+| DW | 목표 로더용 0.3.4 |
 | TACZ | 필수. Forge·NeoForge는 TACZ, Fabric은 TACZ Refabricated. 구버전 안내의 1.2 미만 제한은 현재 적용하지 않음 |
 | Player Animator | Forge·NeoForge 클라이언트 필수: Forge 1.0.0+ / NeoForge 2.0+. Fabric은 선택 |
 | Fabric | Fabric API + Forge Config API Port (Fabric 빌드) |
 | NPC 모드 | DNPC 또는 CustomNPCs |
 
-서버와 클라이언트에 같은 로더의 DW와 필수 모드를 설치합니다. DRM은 선택입니다. 차량에는 **DWE 0.3.3**과 SuperbWarfare를 추가합니다. 지원 SuperbWarfare 버전은 Forge **0.8.9 / 0.8.9.1 / 0.8.9.2**, NeoForge **0.8.9.1 / 0.8.9.2**입니다. SuperbWarfare 자체가 요구하는 Kotlin for Forge 등도 함께 준비합니다.
+서버와 클라이언트에 같은 로더의 DW와 필수 모드를 설치합니다. DRM은 선택입니다. 차량에는 **DWE 0.3.5**와 SuperbWarfare를 추가합니다. 지원 SuperbWarfare 버전은 Forge **0.8.9 / 0.8.9.1 / 0.8.9.2**, NeoForge **0.8.9.1 / 0.8.9.2**입니다. SuperbWarfare 자체가 요구하는 Kotlin for Forge 등도 함께 준비합니다.
 
 ## 플레이어 인벤토리에서 총을 골라 NPC에게 주기
 
@@ -38,12 +38,14 @@ tags:
 1. NPC를 배치합니다. [DNPC 시작](#dochi-npc-core/npc-core-setup)에서 NPC 한 명을 만들 수 있습니다.
 2. 사용할 지원 총기를 **플레이어 인벤토리**에 넣고, **DW Npc Core**로 NPC를 우클릭합니다.
 3. 오른쪽 위 **TACZ Fire NPC Mode**를 켭니다. **Overview**에서 모드와 Enabled가 켜져 있는지 확인합니다.
-4. 왼쪽 **Gun**에서 총기 아이콘을 선택합니다. 목록이 비어 있다면 플레이어 인벤토리에 지원 총기가 있는지 확인합니다.
+4. **Gun → R-Hand → Current**에서 돋보기를 눌러 **Search Gun**을 엽니다. **TaCZ Catalog** 또는 **Player Inv**에서 총기 아이콘을 고르고 **Select**를 누릅니다.
 5. **Senses → Quick View → Combat Mode**에서 **Stance**를 **Ranged** 또는 **Auto**로 둡니다. Ranged는 총, Auto는 거리별 총·근접 전환입니다.
 6. 같은 **Quick View → Fire Rate**에서 **RPM Mode: TACZ Native**로 시작합니다. 발사 속도와 명중률을 이곳에서 정합니다.
 7. **Ammo**에서 **Reload / Supply Ammo**를 켜고 **Ammo Stock**을 정합니다. `-1`이면 예비 탄약이 무한입니다.
 8. **Targets**에서 공격할 몹을 선택하고 상단 **Save**로 NPC에 저장합니다.
 9. 사거리 안에 실제 공격 대상을 놓고, 시야와 감지 방향이 맞는 상태에서 사격·재장전을 확인합니다.
+
+[NPC 양손 사격 안내](#dochi-warfare/warfare-dual-wield)에서 TaCZ 권총 장착, 양손 프리셋, 사격과 한 손 재장전을 영상과 스크린샷으로 따라갈 수 있습니다.
 
 ## 다음 설정을 찾는 위치
 
@@ -68,7 +70,7 @@ tags:
 
 질문에 답하며 행동을 만들려면 [Easy Build와 Presets](#dochi-warfare/warfare-easy-build-presets), 사격하지 않으면 [문제 해결](#dochi-warfare/warfare-troubleshooting)로 이어갑니다. 포즈·고용·함정은 각각 **DW Pose Core / DW Mercenary Core / DW Booby Trap Core**, 차량은 [DWE](#dochi-warfare-expanded/expanded-overview)를 사용합니다.
 
-## 0.3.3에서 설치·저장할 때
+## 0.3.4에서 설치·저장할 때
 
 Forge·NeoForge는 기존 TaCZ 연동을 유지하면서 1.2.0도 지원합니다. Fabric은 TACZ Refabricated 0.7.1과 1.2.0을 지원합니다. 이 목록은 모든 과거·미래 버전의 호환 보증이 아닙니다. Fabric에서는 Mod Menu에서 DW 설정을 열 수 있습니다.
 

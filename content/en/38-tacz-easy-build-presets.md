@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Setup Tools
 section: setup
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: Firearm NPC creators
 tags:
   - easy-build

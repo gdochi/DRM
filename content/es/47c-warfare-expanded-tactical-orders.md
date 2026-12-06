@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Apoyo de combate
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Creators and players
 translationSource: en
 translationMethod: assisted
@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## ¿Qué hace el objeto?
 
-Son **objetos consumibles para jugadores** de DWE 0.3.3. Los administradores vinculan una línea de tiempo guardada en Tactical Orders; los jugadores apuntan una radio o tableta al suelo para solicitarla. Cambian la apariencia y los sonidos, pero ambos dispositivos pueden usar la misma táctica.
+Son **objetos consumibles para jugadores** de DWE 0.3.5. Los administradores vinculan una línea de tiempo guardada en Tactical Orders; los jugadores apuntan una radio o tableta al suelo para solicitarla. Cambian la apariencia y los sonidos, pero ambos dispositivos pueden usar la misma táctica.
 
 Servidor y clientes requieren la misma build DWE, DW compatible y los mods originales de vehículos/armas. Las llamadas son **combate real**, sin protección del terreno de Simulation. Las armas nativas pueden dañar aliados, al solicitante y el terreno.
 
@@ -41,6 +41,8 @@ Servidor y clientes requieren la misma build DWE, DW compatible y los mods origi
 5. Suelta antes de reintentar. Aceptación no garantiza impacto; el apoyo aceptado continúa al cambiar de objeto o desconectarse.
 
 Las tácticas del mismo grupo comparten una **espera por jugador**, conservada al reconectar/reiniciar el servidor. Cambiar apariencia u objeto no la reinicia.
+
+En 0.3.5, el icono de radios y tablets del mismo grupo se sombrea durante la espera. Pasa el cursor para ver el tiempo restante. Si la solicitud falla, consulta el motivo en el chat. Al recargar las definiciones aparece el número de órdenes listas.
 
 ## Preajustes de una instalación nueva
 
@@ -69,6 +71,13 @@ Radio y tableta tienen sonidos distintos al equipar/usar/aceptar/fallar. Persona
 | Límite de espera/solicitudes | Otras tácticas del grupo y apoyo activo |
 | Cambios del archivo no aparecen | ID guardado y comando reload de abajo |
 | Barra llena sin apoyo | Efectos de aceptación/fallo del servidor; aeronave/armas y gimmick |
+
+Un administrador puede borrar el tiempo de espera de un grupo para un jugador con el comando siguiente. Omite el grupo para borrar todos. Ajusta `tacticalRouteChunkLimit` en `config/dochi_warfare/vehicle_ai/server-ai.json` para limitar los chunks de ruta por orden táctica. El valor predeterminado es 256 y el intervalo válido es 1–1024. El chat indica el motivo cuando se rechaza una solicitud por superar el límite.
+
+```text
+/dw tactical cooldown reset @s air_support
+/dw tactical cooldown reset @s
+```
 
 ## Referencia de archivos y scripts
 

@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Appui au combat
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Créateurs de cartes et opérateurs débutants
 translationSource: en
 translationMethod: assisted
@@ -61,6 +61,8 @@ Objectif : **une cible au sol, premier largage deux secondes après l’appel**.
 
 Nombre et intervalle peuvent être désactivés pour un point. Utilisez ligne/zone pour plusieurs largages. Les marqueurs montrent le placement prévu ; les impacts réels dépendent de la physique native.
 
+**Altitude** se mesure au-dessus de la cible, avec un minimum de 10 blocs. Depuis DWE 0.3.4, les avions regagnent l’altitude réglée après l’obstacle et survolent la cible lors d’une passe réussie. Dans la version 0.3.5, ils restent visibles plus longtemps en s’éloignant ou en traversant des zones hors de portée du rendu. Le modèle des bombardiers tactiques est plus grand lorsqu’on les observe depuis le sol.
+
 ## 3. Dessinez lignes et zones
 
 1. Avec **Line bombing**, tracez un corridor au sol.
@@ -73,6 +75,8 @@ Nombre et intervalle peuvent être désactivés pour un point. Utilisez ligne/zo
 Avec un début à deux secondes : **2,0 → 2,5 → 3,0 → 3,5 secondes**. Le nombre explicite s’applique par appareil ; une zone peut employer plusieurs couloirs. Nombre, vitesse native et intervalle déterminent la longueur, ce qui peut verrouiller son champ. Un nombre vide conserve le chargement natif.
 
 Heading : **0 sud, 90 ouest, −90 est**. Consultez le marqueur d’approche.
+
+Pour le bombardement et l’appui-feu, **Heading** ramène les valeurs à l’angle équivalent sur un tour.
 
 ## 4. Organisez plusieurs événements
 

@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Aperçu général
 section: overview
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Firearm PNJ Créateurs
 tags:
   - TACZ
@@ -16,6 +16,8 @@ tags:
 translationSource: en
 translationMethod: assisted
 ---
+
+Le [guide de tir à deux armes pour les PNJ](#dochi-warfare/warfare-dual-wield) montre en vidéo et en images la sélection des pistolets TaCZ, les préréglages par paire, le tir et les rechargements indépendants.
 
 ## L'éditeur d'armes à feu PNJ
 
@@ -54,6 +56,6 @@ Mettre des munitions de rechange avec **Ammo Stock**. N'équipez pas de munition
 
 ## Plateformes supportées
 
-DW 0.3.3 prend en charge **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**. Fabric utilise TACZ Refabricated, Fabric API et Forge Config API Port. Player Animator est requis sur les clients Forge/NeoForge et facultatif sur Fabric.
+DW 0.3.4 prend en charge **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**. Fabric utilise TACZ Refabricated, Fabric API et Forge Config API Port. Player Animator est requis sur les clients Forge/NeoForge et facultatif sur Fabric.
 
 Voir [setup](#dochi-warfare/warfare-setup) pour les exigences de version.

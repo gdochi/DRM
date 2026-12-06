@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Gun Integrations
 section: integrations
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: Firearm NPC creators
 tags:
   - TACZ
@@ -15,7 +15,9 @@ tags:
   - SuperbWarfare
 ---
 
-DW 0.3.3 supports Forge 1.20.1, NeoForge 1.21.1 and Fabric 1.21.1. Vehicle features require separate DWE and SuperbWarfare. Follow [loader-specific installation](#dochi-warfare/warfare-setup) for external dependencies.
+Follow the [NPC dual-wield guide](#dochi-warfare/warfare-dual-wield) for TaCZ pistol selection, paired presets, firing, and independent reloads, with in-game footage and screenshots.
+
+DW 0.3.4 supports Forge 1.20.1, NeoForge 1.21.1 and Fabric 1.21.1. Vehicle features require separate DWE and SuperbWarfare. Follow [loader-specific installation](#dochi-warfare/warfare-setup) for external dependencies.
 
 ## Give an NPC a gun from another mod
 

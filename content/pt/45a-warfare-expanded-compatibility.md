@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Configuração
 section: overview
 status: Guia
-version: 0.3.3
+version: 0.3.5
 audience: Operadores/criadores de servidores
 translationSource: en
 translationMethod: assisted
@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## Escolha um pacote de veículos
 
-No DWE 0.3.3, confira cada veículo e arma. A tabela preserva **testes de movimento/tiros/recarga do DW/DWE 0.3.1**; não comprova suporte geral no Fabric. O editor/simulação 0.3.2 foi executado separadamente em Forge 1.20.1 e Fabric 1.21.1; este tutorial foi gravado no NeoForge 1.21.1.
+No DWE 0.3.5, confira cada veículo e arma. A tabela preserva **testes de movimento/tiros/recarga do DW/DWE 0.3.1**; não comprova suporte geral no Fabric. O editor/simulação 0.3.2 foi executado separadamente em Forge 1.20.1 e Fabric 1.21.1; este tutorial foi gravado no NeoForge 1.21.1.
 
 | Embalar | Minecraft / carregador | Veículos |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ No DWE 0.3.3, confira cada veículo e arma. A tabela preserva **testes de movime
 | Pacote de Combate da Linha de Frente | Forge 1.20.1 | BMP-2 |
 | Espectacular Machines Addon | Forge 1.20.1 | Digite 10 |
 
-Use DWE 0.3.3 com DW compatível. DW é obrigatório; os números de versão não precisam coincidir. Siga a [configuração do veículo](#dochi-warfare-expanded/expanded-overview) para tripulação e munição.
+Use DWE 0.3.5 com DW compatível. DW é obrigatório; os números de versão não precisam coincidir. Siga a [configuração do veículo](#dochi-warfare-expanded/expanded-overview) para tripulação e munição.
 
 ## Combinações de problemas conhecidas
 
@@ -45,7 +45,7 @@ Depois de instalar um pacote de veículos, inspecione seus assentos e funções 
 
 ![O mapa do assento da tripulação da base SuperbWarfare M1A2.](assets/media/guides/warfare-expanded-031-neo1211/dwe-crew.png "DWE 0.3.1 / NeoForge 1.21.1. Selecione um número de assento para inspecionar seu papel e ocupante à direita. Este é um mapa de assento vazio, não um resultado de embarque completo. É a base. SuperbWarfare veículo, distinto do MCSP M1A2.")
 
-## Pacotes de veículos nos pedidos da 0.3.3
+## Pacotes de veículos nos pedidos da 0.3.5
 
 As listas de reforços, metralhamento e bombardeio usam dados de veículos instalados no servidor e recursos reais das armas. O nome do pacote não garante todos os veículos ou armas. Confira novamente arma/carga após trocar a aeronave.
 

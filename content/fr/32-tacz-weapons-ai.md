@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Combat AI
 section: combat-ai
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Firearm PNJ Créateurs
 tags:
   - weapon
@@ -16,6 +16,8 @@ tags:
 translationSource: en
 translationMethod: assisted
 ---
+
+Le [guide de tir à deux armes pour les PNJ](#dochi-warfare/warfare-dual-wield) montre en vidéo et en images la sélection des pistolets TaCZ, les préréglages par paire, le tir et les rechargements indépendants.
 
 ## Choisissez une arme, puis son comportement de combat
 

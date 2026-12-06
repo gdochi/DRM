@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 차량 AI
 section: vehicles
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 시나리오 제작자와 운영자
 tags:
   - SuperbWarfare
@@ -15,7 +15,7 @@ tags:
   - ai
 ---
 
-Forge 1.20.1·NeoForge 1.21.1·Fabric 1.21.1의 차량 기능은 **DWE 0.3.3**가 제공합니다. [설치와 저장 경로](#dochi-warfare-expanded/expanded-overview), [차량 반응](#dochi-warfare-expanded/expanded-vehicle-gimmicks), [개편된 타임라인](#dochi-warfare-expanded/expanded-support-timeline)을 함께 보세요.
+Forge 1.20.1·NeoForge 1.21.1·Fabric 1.21.1의 차량 기능은 **DWE 0.3.5**가 제공합니다. [설치와 저장 경로](#dochi-warfare-expanded/expanded-overview), [차량 반응](#dochi-warfare-expanded/expanded-vehicle-gimmicks), [개편된 타임라인](#dochi-warfare-expanded/expanded-support-timeline)을 함께 보세요.
 
 DW는 필수 코어입니다. DWE와 DW의 버전 번호를 같게 맞추는 조건 대신 실제 사용하는 DW API 호환성을 확인합니다. 총기·차량 외부 의존성은 [로더별 설치](#dochi-warfare/warfare-setup)를 확인하세요.
 
@@ -122,7 +122,7 @@ config/dochi_warfare/vehicle_ai/profiles/
 
 ## 지상차량 부품 손상 시 동작
 
-0.3.3는 DWE AI가 제어하는 바퀴·궤도 지상차량의 원본 부품 손상 상태에 반응합니다. 선박·항공기에는 이 지상차량 정책을 적용하지 않습니다.
+DWE 0.3.3부터 AI가 제어하는 바퀴·궤도 지상차량의 원본 부품 손상 상태에 반응합니다. 선박·항공기에는 이 지상차량 정책을 적용하지 않습니다.
 
 - 바퀴·궤도가 손상되면 이동·후퇴·끼임 복구 대신 정지하고, 사용 가능한 무장으로 방어합니다. 수리되면 원래 이동 판단으로 돌아갑니다.
 - 포탑이 고장 나면 그 포탑에 연결된 주포·동축 무장을 제외합니다. 독립 부무장이 있어도 기존 사용 허용·승무원·탄약·사거리 조건을 만족해야 사격합니다.

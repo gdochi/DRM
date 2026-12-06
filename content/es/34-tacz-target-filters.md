@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Objetivos
 section: targets
 status: Proyecto
-version: 0.3.3
+version: 0.3.4
 audience: Diseñadores de encuentros
 tags:
   - target
@@ -22,6 +22,8 @@ translationMethod: assisted
 Busque un destino como `minecraft:zombie` en la parte superior de **Targets**, luego verifique su fila. **Type / View / Mods** filtrar el catálogo; **All / None** seleccionar o borrar las entradas que se muestran actualmente.
 
 ![Lista de entidades objetivo con las condiciones seleccionadas 0 y etiqueta a continuación.](assets/media/guides/warfare-031-neo1211/dw-targets.png "DW 0.3.1 / NeoForge 1.21.1. Este ejemplo tiene cero selecciones explícitas. Cero no significa atacar a todas las criaturas; la hostilidad y las reglas de etiqueta debajo todavía importan.")
+
+En DW 0.3.4 para Forge 1.20.1, si excluyes a los jugadores de **Targets**, el PNJ tampoco contraataca a esos jugadores. Los jugadores aún pueden dañarlo y el PNJ aún puede devolver ataques a las criaturas.
 
 ## Por qué los objetivos necesitan cuidados adicionales
 

@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: 전투 지원
 section: support
 status: 사용 안내
-version: 0.3.3
+version: 0.3.5
 audience: 맵 제작자와 운영자
 ---
 

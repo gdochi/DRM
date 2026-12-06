@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 전투 AI
 section: combat-ai
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 전투 설계자
 tags:
   - cover

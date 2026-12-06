@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Alvos
 section: targets
 status: Rascunho
-version: 0.3.3
+version: 0.3.4
 audience: Designers de encontros
 tags:
   - target
@@ -22,6 +22,8 @@ translationMethod: assisted
 Procure por um alvo como `minecraft:zombie` no topo de **Targets**, então verifique sua linha. **Type / View / Mods** filtre o catálogo; **All / None** selecione ou desmarque as entradas atualmente exibidas.
 
 ![Segmenta a lista de entidades com as Condições Selecionadas 0 e Marca abaixo.](assets/media/guides/warfare-031-neo1211/dw-targets.png "DW 0.3.1 / NeoForge 1.21.1. Este exemplo tem zero seleções explícitas. Zero não significa atacar todas as criaturas; a hostilidade e as regras de etiqueta abaixo ainda importam.")
+
+No DW 0.3.4 para Forge 1.20.1, retirar os jogadores dos alvos válidos em **Targets** também impede o NPC de revidar contra esses jogadores. Eles ainda podem causar dano ao NPC, e o NPC pode revidar contra criaturas.
 
 ## Por que os alvos precisam de cuidados extras
 

@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Véhicules
 section: vehicles
 status: Projet
-version: 0.3.3
+version: 0.3.5
 audience: Créateurs de combat
 translationSource: en
 translationMethod: assisted

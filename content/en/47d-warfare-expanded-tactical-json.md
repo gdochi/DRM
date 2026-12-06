@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Combat Support
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Server administrators and integration authors
 ---
 

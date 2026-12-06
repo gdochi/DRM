@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Appui au combat
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Creators and players
 translationSource: en
 translationMethod: assisted
@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## À quoi sert cet objet ?
 
-Ce sont des **objets consommables pour joueurs** de DWE 0.3.3. Les administrateurs lient une chronologie sauvegardée dans Tactical Orders ; les joueurs visent le sol avec une radio ou tablette pour la demander. L’apparence et les sons changent, mais les deux appareils peuvent utiliser la même tactique.
+Ce sont des **objets consommables pour joueurs** de DWE 0.3.5. Les administrateurs lient une chronologie sauvegardée dans Tactical Orders ; les joueurs visent le sol avec une radio ou tablette pour la demander. L’apparence et les sons changent, mais les deux appareils peuvent utiliser la même tactique.
 
 Serveur et clients nécessitent la même build DWE, un DW compatible et les mods originaux de véhicules/armes. Les appels sont des **combats réels**, sans protection du terrain de Simulation. Les armes natives peuvent blesser alliés, demandeur et terrain.
 
@@ -41,6 +41,8 @@ Serveur et clients nécessitent la même build DWE, un DW compatible et les mods
 5. Relâchez avant de réessayer. L’acceptation ne garantit pas d’impact ; l’appui accepté continue après changement d’objet ou déconnexion.
 
 Les tactiques du même groupe partagent un **délai par joueur**, conservé après reconnexion/redémarrage du serveur. Changer d’apparence ou d’objet ne le réinitialise pas.
+
+Dans la version 0.3.5, l’icône des radios et tablettes d’un même groupe est assombrie pendant le délai d’attente. Survolez l’objet pour voir le temps restant. En cas d’échec, le chat donne la raison. Au rechargement des définitions, le chat indique le nombre d’ordres disponibles.
 
 ## Préréglages d’une nouvelle installation
 
@@ -69,6 +71,13 @@ Radio et tablette ont des sons distincts d’équipement/utilisation/acceptation
 | Délai/limite de demandes | Autres tactiques du groupe et appui en cours |
 | Fichier modifié sans effet | ID sauvegardé et commande reload ci-dessous |
 | Barre pleine sans appui | Effets serveur d’acceptation/échec ; aéronef/armes et gimmick |
+
+Un administrateur peut réinitialiser le délai d’un groupe pour un joueur avec la commande ci-dessous. Omettez le groupe pour tous les réinitialiser. Réglez `tacticalRouteChunkLimit` dans `config/dochi_warfare/vehicle_ai/server-ai.json` pour limiter le nombre de chunks de trajet par ordre. La valeur par défaut est 256 et va de 1 à 1024. Le chat explique le rejet lorsqu’une demande dépasse la limite.
+
+```text
+/dw tactical cooldown reset @s air_support
+/dw tactical cooldown reset @s
+```
 
 ## Référence des fichiers et scripts
 

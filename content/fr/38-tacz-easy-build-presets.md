@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Outils de configuration
 section: setup
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Firearm PNJ Créateurs
 tags:
   - easy-build

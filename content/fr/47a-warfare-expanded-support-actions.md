@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Appui au combat
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Créateurs de cartes et opérateurs
 translationSource: en
 translationMethod: assisted
@@ -45,6 +45,8 @@ Testez un seul événement avant de les combiner. Terminez par [enregistrement, 
 | Lifetime | Depuis l’apparition, trajet compris |
 
 Les unités défendent les environs après arrivée. Les véhicules terrestres ont besoin d’un trajet praticable. Les hélicoptères apparaissent au sol et décollent avec l’IA native ; Y destination demande une hauteur de vol. Les avions utilisent bombardement/appui de tir.
+
+Utilisez **Weapons** pour désactiver des armes précises sur le véhicule de soutien. Les étapes existantes et nouvelles ont toutes les armes actives au départ. Si vous remplacez le véhicule dans la même étape, réglez les armes du nouveau véhicule. Les choix enregistrés s’appliquent à son IA à l’apparition. En JSON, `disabled_weapons` contient les identifiants d’origine des armes.
 
 ## 2. Configurez l’appui de tir
 

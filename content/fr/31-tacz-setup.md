@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Configuration
 section: setup
 status: Projet
-version: 0.3.3
+version: 0.3.4
 audience: Opérateurs de serveur
 tags:
   - setup
@@ -23,13 +23,13 @@ translationMethod: assisted
 | --- | --- |
 | Minecraft / chargeur | Forge 1.20.1, NeoForge 1.21.1 ou Fabric 1.21.1 |
 | Java | Forge 17 / NeoForge et Fabric 21 |
-| DW | 0.3.3 du bon chargeur |
+| DW | 0.3.4 du bon chargeur |
 | TACZ | Requis : TACZ sur Forge/NeoForge ; TACZ Refabricated sur Fabric. L’ancienne restriction sous 1.2 ne s’applique plus |
 | Player Animator | Requis sur clients Forge/NeoForge : Forge 1.0.0+ / NeoForge 2.0+. Facultatif sur Fabric |
 | Fabric | Fabric API + Forge Config API Port (versions Fabric) |
 | NPC mod | DNPC ou CustomNPCs |
 
-Installez matching-loader DW et ses exigences sur le serveur et le client. DRM est facultatif. Pour les véhicules, ajouter **DWE 0.3.3** et SuperbWarfare. Les versions supportées SuperbWarfare sont ** 0.8.9 / 0.8.9.1 / 0.8.9.2 ** sur Forge et ** 0.8.9.1 / 0.8.9.2 ** sur NeoForge. Inclure SuperbWarfareses propres dépendances, comme Kotlin pour Forge.
+Installez matching-loader DW et ses exigences sur le serveur et le client. DRM est facultatif. Pour les véhicules, ajouter **DWE 0.3.5** et SuperbWarfare. Les versions supportées SuperbWarfare sont ** 0.8.9 / 0.8.9.1 / 0.8.9.2 ** sur Forge et ** 0.8.9.1 / 0.8.9.2 ** sur NeoForge. Inclure SuperbWarfareses propres dépendances, comme Kotlin pour Forge.
 
 ## Choisissez une arme dans l'inventaire du joueur
 
@@ -40,12 +40,14 @@ Ces écrans anglais utilisent **DW 0.3.1, DNPC 0.1.3 and NeoForge 1.21.1**.
 1. Placez un PNJ. Voir [DNPC setup](#dochi-npc-core/npc-core-setup) pour un premier acteur.
 2. Mettre une arme à feu dans le **Inventaire des joueurs**Cliquez avec le bouton droit sur le PNJ avec **DW Npc Core**.
 3. Activez **TACZ Fire NPC Mode** en haut à droite. Vérifiez le mode et l'état Activé en **Overview**.
-4. Sous **Gun**, sélectionnez l'icône de l'arme à feu. Si la liste est vide, vérifiez l'inventaire du joueur pour un pistolet pris en charge.
+4. Dans **Gun → R-Hand → Current**, cliquez sur la loupe pour ouvrir **Search Gun**. Choisissez une arme dans **TaCZ Catalog** ou **Player Inv**, puis cliquez sur **Select**.
 5. Dans **Senses → Quick View → Combat Mode**, choisissez **Stance: Ranged** ou **Auto**. Ranged utilise le pistolet; Auto swaps entre rangé et mêlée par distance.
 6. En dessous de **Quick View → Fire Rate**, commencez par **RPM Mode: TACZ Native**. Le taux et la précision sont configurés ici.
 7. Activez **Reload / Supply Ammo** dans **Ammo** et définissez **Ammo Stock**. `-1` Réserves illimitées.
 8. Sélectionnez une cible sous **Targets**, puis utilisez le contrôle top **Save** pour enregistrer dans le PNJ.
 9. Tester contre une cible valide à portée, avec une vue dégagée et la bonne direction de détection. Vérifiez le tir et le rechargement.
+
+Le [guide de tir à deux armes pour les PNJ](#dochi-warfare/warfare-dual-wield) montre en vidéo et en images la sélection des pistolets TaCZ, les préréglages par paire, le tir et les rechargements indépendants.
 
 ## Trouver le prochain réglage
 
@@ -70,7 +72,7 @@ Ces écrans anglais utilisent **DW 0.3.1, DNPC 0.1.3 and NeoForge 1.21.1**.
 
 Continuer à [Construction facile et préréglages](#dochi-warfare/warfare-easy-build-presets) pour une configuration de comportement guidé, ou [dépannage](#dochi-warfare/warfare-troubleshooting) S'il ne tire pas. Utilisez **DW Pose Core / DW Mercenary Core / DW Booby Trap Core** pour les poses, la location ou les pièges, et [DWE](#dochi-warfare-expanded/expanded-overview) pour les véhicules.
 
-## Installation et sauvegarde dans la version 0.3.3
+## Installation et sauvegarde dans la version 0.3.4
 
 Forge/NeoForge conservent les intégrations TaCZ existantes et ajoutent 1.2.0. Fabric prend en charge TACZ Refabricated 0.7.1 et 1.2.0. Cela ne garantit pas toutes les versions anciennes ou futures. Mod Menu ouvre les paramètres DW sur Fabric.
 

@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Apoyo de combate
 section: support
 status: Guía
-version: 0.3.3
+version: 0.3.5
 audience: Creadores de mapas y operadores principiantes
 translationSource: en
 translationMethod: assisted
@@ -61,6 +61,8 @@ Objetivo: **un blanco en el suelo, con primera suelta dos segundos después de i
 
 Los campos de cantidad/intervalo pueden estar desactivados para puntos. Usa línea/área para varias sueltas. Los marcadores muestran el plan; los impactos reales dependen de la física nativa.
 
+**Altitude** se mide por encima del objetivo y tiene un mínimo de 10 bloques. Desde DWE 0.3.4, los aviones de bombardeo vuelven a la altura configurada tras salvar el terreno y cruzan el objetivo en una pasada correcta. En 0.3.5, los aviones de apoyo permanecen visibles durante más tiempo al alejarse o pasar por zonas fuera del alcance de renderizado, y los bombarderos tácticos se ven más grandes desde tierra.
+
 ## 3. Dibuja líneas y áreas
 
 1. Con **Line bombing**, arrastra un corredor por el suelo.
@@ -73,6 +75,8 @@ Los campos de cantidad/intervalo pueden estar desactivados para puntos. Usa lín
 Si empiezas a dos segundos, las sueltas son **2,0 → 2,5 → 3,0 → 3,5 segundos**. La cantidad explícita es por aeronave; las áreas pueden usar varias pasadas paralelas. Cantidad, velocidad nativa e intervalo calculan la longitud y pueden bloquear su entrada. Una cantidad vacía conserva la carga nativa.
 
 Heading: **0 sur, 90 oeste, −90 este**. Comprueba el marcador de aproximación.
+
+El **Heading** de bombardeo y apoyo de fuego se ajusta automáticamente al ángulo equivalente de una vuelta.
 
 ## 4. Organiza varios eventos
 

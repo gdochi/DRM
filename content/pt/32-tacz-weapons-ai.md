@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Combat AI
 section: combat-ai
 status: Rascunho
-version: 0.3.3
+version: 0.3.4
 audience: Criadores de NPC de armas de fogo
 tags:
   - weapon
@@ -16,6 +16,8 @@ tags:
 translationSource: en
 translationMethod: assisted
 ---
+
+O [guia de disparo com duas armas para NPCs](#dochi-warfare/warfare-dual-wield) mostra em vídeos e capturas como equipar pistolas TaCZ, usar conjuntos e conferir o disparo e as recargas independentes.
 
 ## Escolha uma arma, então seu comportamento de combate
 

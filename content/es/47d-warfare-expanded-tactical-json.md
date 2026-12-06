@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Apoyo de combate
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Administradores y autores de integraciones
 translationSource: en
 translationMethod: assisted

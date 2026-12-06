@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 탄약
 section: ammo
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: 총기 NPC 제작자
 tags:
   - reload
@@ -22,6 +22,8 @@ tags:
 ![Ammo의 재장전·예비 탄약·재생·소진 전환 설정.](assets/media/guides/warfare-031-neo1211/dw-ammo.png "DW 0.3.1 / NeoForge 1.21.1. 예제 Stock -1은 무한 예비 탄약, Reload Duration 0은 총기의 원래 재장전 시간을 사용합니다. NPC 보조 손에 탄창 소품을 넣는 설정이 아닙니다.")
 
 ![경비 NPC가 세 발을 쏘고 재장전한 뒤 다시 사격하는 과정.](assets/media/guides/extra-videos-20261106/warfare-fire-reload.mp4 "DW 0.3.2 / TACZ 1.1.8 / DNPC 0.1.3 / NeoForge 1.21.1. 세 발마다 재장전하도록 설정한 연습 예시입니다. 사격과 재장전을 보여 줍니다.")
+
+양손 사격에서는 각 손이 별도로 재장전하며, 왼손의 **Independent Reload Setup**으로 정책을 따로 정할 수 있습니다. [NPC 양손 사격 안내](#dochi-warfare/warfare-dual-wield)에서 TaCZ 권총 장착, 양손 프리셋, 사격과 한 손 재장전을 영상과 스크린샷으로 따라갈 수 있습니다.
 
 ## 탄약 모델
 
@@ -39,6 +41,8 @@ tags:
 :::warning 오프핸드 탄약을 쓰지 마세요
 NPC 탄약은 `Ammo Stock`, DW 재장전 상태, 운용 총기의 원본 스택 상태로 관리됩니다. NPC 재장전을 표현하려고 실제 탄약이나 탄창 아이템을 장착하지 마세요.
 :::
+
+DW가 관리하는 TaCZ 총기의 탄창 용량은 공통 설정의 `guns.magazineSizeOverrides`에서 총기 팩 ID별로 지정할 수 있습니다. `pack:minigun=600`처럼 입력합니다. 빈 목록은 원본 용량을 사용하며 재장전은 계속 DW 예비 탄약을 소모합니다.
 
 ## 메인 토글
 

@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Integrações de armas
 section: integrations
 status: Rascunho
-version: 0.3.3
+version: 0.3.4
 audience: Criadores de NPC de armas de fogo
 tags:
   - TACZ
@@ -17,7 +17,9 @@ translationSource: en
 translationMethod: assisted
 ---
 
-DW 0.3.3 suporta Forge 1.20.1, NeoForge 1.21.1 e Fabric 1.21.1. Os veículos precisam de DWE e SuperbWarfare. Siga a [instalação por loader](#dochi-warfare/warfare-setup) para as dependências externas.
+O [guia de disparo com duas armas para NPCs](#dochi-warfare/warfare-dual-wield) mostra em vídeos e capturas como equipar pistolas TaCZ, usar conjuntos e conferir o disparo e as recargas independentes.
+
+DW 0.3.4 suporta Forge 1.20.1, NeoForge 1.21.1 e Fabric 1.21.1. Os veículos precisam de DWE e SuperbWarfare. Siga a [instalação por loader](#dochi-warfare/warfare-setup) para as dependências externas.
 
 ## Dê a um NPC uma arma de outro mod
 

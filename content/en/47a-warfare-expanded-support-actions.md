@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Combat support
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Map creators and operators
 ---
 
@@ -43,6 +43,8 @@ Test one event of one type before combining several. Finish with [saving, simula
 | Lifetime | Counts from spawn, including travel time |
 
 Units defend the surroundings after arrival. Ground vehicles need a traversable route. Helicopters spawn on terrain and take off with native flight AI; destination Y requests flight height. Fixed-wing aircraft use bombing/gun support.
+
+Use **Weapons** to disable individual weapons on the support vehicle. Existing and new steps start with all weapons enabled. If you swap vehicles in the same step, set the new vehicle’s weapon choices again. Saved choices apply to the spawned vehicle’s AI. In JSON, `disabled_weapons` stores the original weapon keys.
 
 ## 2. Configure gun support
 

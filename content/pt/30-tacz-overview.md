@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Visão geral
 section: overview
 status: Rascunho
-version: 0.3.3
+version: 0.3.4
 audience: Criadores de NPC de armas de fogo
 tags:
   - TACZ
@@ -16,6 +16,8 @@ tags:
 translationSource: en
 translationMethod: assisted
 ---
+
+O [guia de disparo com duas armas para NPCs](#dochi-warfare/warfare-dual-wield) mostra em vídeos e capturas como equipar pistolas TaCZ, usar conjuntos e conferir o disparo e as recargas independentes.
 
 ## O editor de armas de fogo NPC
 
@@ -54,6 +56,6 @@ Coloque munição sobressalente com **Ammo Stock**. Não equipar munição ou it
 
 ## Plataformas suportadas
 
-DW 0.3.3 oferece suporte a **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**. No Fabric, use TACZ Refabricated, Fabric API e Forge Config API Port. Player Animator é obrigatório nos clientes Forge/NeoForge e opcional no Fabric.
+DW 0.3.4 oferece suporte a **Forge 1.20.1 / NeoForge 1.21.1 / Fabric 1.21.1**. No Fabric, use TACZ Refabricated, Fabric API e Forge Config API Port. Player Animator é obrigatório nos clientes Forge/NeoForge e opcional no Fabric.
 
 Veja [setup](#dochi-warfare/warfare-setup) para requisitos de versão.

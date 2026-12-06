@@ -7,7 +7,7 @@ product: dochi-warfare-expanded
 category: Apoio ao combate
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Creators and players
 translationSource: en
 translationMethod: assisted
@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## O que o item faz?
 
-São **itens consumíveis para jogadores** no DWE 0.3.3. Administradores vinculam uma linha do tempo salva no editor Tactical Orders; jogadores apontam um rádio ou tablet para o chão para solicitá-la. A aparência e os sons mudam, mas ambos podem usar a mesma tática.
+São **itens consumíveis para jogadores** no DWE 0.3.5. Administradores vinculam uma linha do tempo salva no editor Tactical Orders; jogadores apontam um rádio ou tablet para o chão para solicitá-la. A aparência e os sons mudam, mas ambos podem usar a mesma tática.
 
 Servidor e clientes precisam da mesma build DWE, DW compatível e dos mods originais de veículos/armas. As chamadas são **combate real**, sem proteção de terreno da Simulation. Armas nativas podem atingir aliados, o solicitante e o terreno.
 
@@ -41,6 +41,8 @@ Servidor e clientes precisam da mesma build DWE, DW compatível e dos mods origi
 5. Solte antes de tentar novamente. Aceitação não garante acerto; apoio aceito continua após trocar o item ou desconectar.
 
 Táticas do mesmo grupo compartilham uma **recarga por jogador**, mantida após reconexões/reinícios do servidor. Trocar a aparência ou item não a reinicia.
+
+No 0.3.5, os ícones dos rádios e tablets do mesmo grupo ficam sombreados enquanto aguardam. Passe o cursor para ver o tempo restante. Se um pedido falhar, veja o motivo no chat. Recarregar as definições informa a quantidade de ordens prontas.
 
 ## Predefinições de uma instalação nova
 
@@ -69,6 +71,13 @@ Rádio e tablet têm sons distintos de equipar/usar/aceitar/falhar. Sons persona
 | Limite de recarga/pedidos ativos | Outras táticas do grupo e apoio em andamento |
 | Arquivo editado não aparece | ID salvo e comando reload abaixo |
 | Barra cheia sem apoio | Efeitos de aceitação/falha do servidor; aeronave/armas e gimmick |
+
+Um administrador pode limpar o intervalo de um grupo para um jogador com o comando abaixo. Omita o grupo para limpar todos. Ajuste `tacticalRouteChunkLimit` em `config/dochi_warfare/vehicle_ai/server-ai.json` para limitar os chunks de rota por ordem. O padrão é 256 e o intervalo permitido vai de 1 a 1024. Se o pedido exceder o limite, a recusa aparece no chat com o motivo.
+
+```text
+/dw tactical cooldown reset @s air_support
+/dw tactical cooldown reset @s
+```
 
 ## Referência de arquivos e scripts
 

@@ -7,13 +7,13 @@ product: dochi-warfare-expanded
 category: Combat Support
 section: support
 status: Guide
-version: 0.3.3
+version: 0.3.5
 audience: Creators and players
 ---
 
 ## What does the item do?
 
-These are **consumable player items** in DWE 0.3.3. Administrators link a saved gimmick timeline in the authoring Tactical Orders editor; players aim a radio or tablet at the ground to request it. The devices differ in appearance and sound, but both can use the same tactic.
+These are **consumable player items** in DWE 0.3.5. Administrators link a saved gimmick timeline in the authoring Tactical Orders editor; players aim a radio or tablet at the ground to request it. The devices differ in appearance and sound, but both can use the same tactic.
 
 Server and clients need the same DWE build, compatible DW and the original vehicle/weapon mods. Tactical calls are **actual combat**, without Simulation terrain protection. Native weapons can damage allies, the caller and terrain.
 
@@ -39,6 +39,8 @@ Server and clients need the same DWE build, compatible DW and the original vehic
 5. Release before retrying. Acceptance does not guarantee a hit; accepted support continues after switching items or logging out.
 
 Tactics in the same group share a **per-player cooldown**, retained across reconnects/server restarts. Changing appearance or item does not reset it.
+
+In 0.3.5, radio and tablet icons in the same group show cooldown shading. Hover over the item for the remaining time. Check chat for the reason when a request fails. Reloading definitions reports how many orders are ready to use.
 
 ## New-install presets
 
@@ -67,6 +69,13 @@ Radios and tablets have separate equip/use/acceptance/failure sounds. Custom sou
 | Cooldown/active-request limit | Other tactics in the same group and ongoing support |
 | File edits not reflected | Saved ID and reload command below |
 | Full gauge but no support | Server acceptance/failure effects; native aircraft/weapons and linked gimmick |
+
+Admins can clear one player’s cooldown group with the command below. Omit the group to clear all groups. Set `tacticalRouteChunkLimit` in `config/dochi_warfare/vehicle_ai/server-ai.json` to limit the route chunks per tactical order. The default is 256 and accepted values are 1–1024. Over-limit requests are rejected with a reason in chat.
+
+```text
+/dw tactical cooldown reset @s air_support
+/dw tactical cooldown reset @s
+```
 
 ## File and scripting reference
 

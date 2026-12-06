@@ -7,13 +7,15 @@ product: dochi-warfare
 category: Combat AI
 section: combat-ai
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: Firearm NPC creators
 tags:
   - weapon
   - stance
   - ai
 ---
+
+Follow the [NPC dual-wield guide](#dochi-warfare/warfare-dual-wield) for TaCZ pistol selection, paired presets, firing, and independent reloads, with in-game footage and screenshots.
 
 ## Choose a gun, then its combat behavior
 

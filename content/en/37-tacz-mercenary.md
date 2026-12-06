@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Mercenaries
 section: mercenary
 status: Draft
-version: 0.3.3
+version: 0.3.4
 audience: Creators and players
 tags:
   - mercenary
@@ -49,6 +49,8 @@ The mercenary workflow deliberately separates creator tools from player in-game 
 | `Hit reset window (seconds)` | Consecutive owner-hit window from 1 to 10 seconds. The count resets after this much time without another damaging hit. |
 
 Faction hostility and automatic contract break are independent. Enabling one does not silently enable the other.
+
+Enable **Permanent** next to the hire duration for a contract with no expiration time. The confirmation and HUD show **Permanent**, and ownership persists when the world is reopened.
 
 ## Hiring as a player
 
