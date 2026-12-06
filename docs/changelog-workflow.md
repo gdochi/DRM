@@ -17,6 +17,8 @@
 
 ## 공개 기준
 
+- 2026-12-06에 코블몬 에디터 0.3.3의 작성자 기록을 `[LOG] Change Log/Dochi's Cobblemon Editor/0.3.3.md` 최신 원문 22개 항목으로 갱신한다. 공통 변경 19개는 Fabric·NeoForge 1.21.1에 표시한다. 몬스터볼 프리셋 개선은 Fabric 1.21.1에, 몬스터볼 에디터 추가와 포켓몬 제출·배틀 스케줄러 번역 개선은 NeoForge 1.21.1에 표시한다.
+
 - 2026-12-04에 BattleWorks 0.2.0 작성자 원문 9개 항목을 반영한다. 공통 변경은 Forge 1.20.1과 Fabric·NeoForge 1.21.1/26.3에 표시한다.
 
 - 2026-12-04에 DRM 0.3.5의 작성자 원문 8개 항목을 반영한다. 공통 변경은 다섯 환경에 표시한다. NPC Shop 구매 행 수정은 Forge 1.20.1, NPC Spawner 변경은 Fabric·NeoForge 1.21.1/26.3, 퀘스트 수동 완료 수정은 NeoForge 1.21.1/26.3에 표시한다.
