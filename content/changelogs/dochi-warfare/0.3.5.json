@@ -1,0 +1,23 @@
+{
+  "product": "dochi-warfare",
+  "version": "0.3.5",
+  "projectId": 1553237,
+  "source": "author",
+  "publishedAt": "2026-12-09T10:52:15.041Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## DW\n### 0.3.5 Change Log\n> Use DW 0.3.5 on both the client and server.\n#### Global\n##### Added\n* Added a server setting for the maximum number of mercenaries each player can hire.\n##### Fixed\n* Fixed DW clones losing their equipped firearms when Dochi NPCs are restored.\n* Fixed NPC gun grips when switching between single-gun and dual-wield poses.\n* Fixed TaCZ Dual Wield overriding gun poses on NPCs managed by DW.\n#### Forge 1.20.1\n##### Fixed\n* Fixed a mixin conflict between DW NPC firearm handling and TaCZ Dual Wield.\n#### NeoForge 1.21.1\n##### Fixed\n* Fixed a conflict with TaCZ Dual Wield that stopped offhand scripts for players and NPCs.\n",
+  "html": "<h3>0.3.5 Change Log</h3>\n<blockquote><p>Use DW 0.3.5 on both the client and server.</p></blockquote>\n<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added a server setting for the maximum number of mercenaries each player can hire.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed DW clones losing their equipped firearms when Dochi NPCs are restored.</li>\n<li>Fixed NPC gun grips when switching between single-gun and dual-wield poses.</li>\n<li>Fixed TaCZ Dual Wield overriding gun poses on NPCs managed by DW.</li>\n</ul>\n<h4>Forge 1.20.1</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed a mixin conflict between DW NPC firearm handling and TaCZ Dual Wield.</li>\n</ul>\n<h4>NeoForge 1.21.1</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed a conflict with TaCZ Dual Wield that stopped offhand scripts for players and NPCs.</li>\n</ul>\n"
+}
