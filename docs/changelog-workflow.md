@@ -79,7 +79,26 @@
 2. CurseForge 공개 파일 정보 `https://www.curseforge.com/api/v1/mods/<projectId>/files/<fileId>`와 게시된 변경 기록 `.../change-log`를 읽는다. 파일명, 버전, 로더, 게임 버전, 업로드 시각, 공개 상태를 대조한다.
 3. 검증 결과를 `content/changelogs/published.json`에 추가한다. 기존 공개 버전과 파일 ID는 보존한다. 조회할 수 없는 버전은 확인될 때까지 추가하지 않는다.
 4. `npm.cmd run sync:changelogs`로 확인 목록의 공식 파일 정보와 릴리스 노트를 읽어 버전별 JSON을 갱신한다. 공개 상태·파일명이 일치해야 저장한다. 일부 파일 조회에 실패하면 불완전한 버전으로 덮어쓰지 않는다. 각 JSON의 원문과 출처 URL·조회 시각을 보존하며, 릴리스 항목을 임의로 고치지 않는다.
-5. `scripts/changelog-data.mjs`가 빌드 시 환경별 항목을 나누고 `dist/assets/changelogs.js`를 생성한다. 화면 안내는 8개 언어로 제공하고 본문은 게시된 영문 원문을 사용한다. 다운로드는 선택한 환경·모드 버전의 파일에 연결하며 날짜는 UTC다. 모드 버전은 최신순으로 정렬한다.
+5. `scripts/changelog-data.mjs`가 빌드 시 환경별 항목을 나누고 `dist/assets/changelogs.js`를 생성한다. 본문은 영어 원문과 `content/changelog-translations/<언어>.json`의 번역 7종을 제공한다. 원문 버튼으로 같은 환경과 버전의 영문을 확인한다. 다운로드는 선택한 환경·모드 버전의 파일에 연결하며 날짜는 UTC다. 모드 버전은 최신순으로 정렬한다.
+
+### 번역 검토
+
+먼저 해당 버전의 기능과 화면을 확인한다. 버튼을 지칭할 때는 모드의 `assets/<모드 ID>/lang`에서 같은 번역 키를 대조하고, 문장에서는 플레이어가 하는 일과 결과를 설명한다. 실제로 영어로 표시되는 모드명이나 기능 이름은 검색할 수 있게 남긴다.
+
+| 영문 | 문맥에 따른 표현 |
+| --- | --- |
+| editor / inspector | 편집 도구는 에디터, 선택한 항목의 속성을 보여 주는 패널은 속성 패널로 구분한다. |
+| stock / inventory / Stock Ticker | 판매할 수 있는 수량은 재고, 아이템 보관 공간은 인벤토리, Create의 주문 창구는 Stock Ticker로 쓴다. |
+| balance / change | 계좌에 남은 금액은 잔액, 결제하고 돌려받는 돈은 거스름돈으로 쓴다. |
+| cooldown | 트레이너는 재도전 대기시간, 스포너는 재소환 대기시간, 피해 판정에서는 피격 후 무적 시간으로 구분한다. |
+| Save As / overwrite | 다른 이름으로 저장과 덮어쓰기를 구분한다. 저장 실패 시 원본에 미치는 영향도 명시한다. |
+| fixed | 분류 제목이면 수정, fixed level은 고정 레벨, fixed a crash는 어떤 조건에서 게임이 종료됐는지 설명한다. |
+
+문장마다 행동 주체, 발생 조건, 결과, 부정 표현과 예외를 대조한다. 같은 글머리표에 두 문장이 있으면 두 번째 문장까지 확인한다. 수치와 단위, 접근 권한, 모드 의존성, 로더 제한은 생략하지 않는다. `{1}` 등의 자리표시자는 실제 화면에서 어떤 버튼이나 코드로 바뀌는지 확인한다.
+
+용례를 확인할 때는 [Microsoft의 파일 저장 안내](https://support.microsoft.com/ko-kr/office/collab-files/where-is-save-as), [Shopify의 재고 관리 문서](https://help.shopify.com/ko/manual/inventory-and-locations), [월드 오브 워크래프트 긴급 수정 사항](https://news.blizzard.com/ko-kr/article/24315749/2026-12-9), [파이널 판타지 XIV 일본어 패치노트](https://jp.finalfantasyxiv.com/lodestone/topics/detail/93e0209ee311f3a2ea55d605c2c8b447e9637bad), [원신 중국어 업데이트 안내](https://ys.mihoyo.com/main/news/detail/166392)를 참고할 수 있다. 각 모드의 기능과 수치에 관한 근거는 해당 모드의 원문과 구현에서 확인한다.
+
+`node scripts/build.mjs --strict-changelogs`로 누락된 번역, 숫자, 코드, 일부 단축키와 고유명사, 여러 줄로 작성한 목록의 항목 수를 검사한다. 이 검사는 문장의 의미나 자연스러움을 판정하지 않는다. 빌드 후 `npm run verify:changelogs`로 화면과 원문 전환을 점검한다.
 6. `npm.cmd run build`, `npm.cmd run verify`, `npm.cmd run verify:translations`, `npm.cmd run verify:changelogs`를 실행한다. 빌드는 확인 목록과 다른 프로젝트·버전·환경·파일 ID 또는 누락된 공개 파일이 있는 체인지로그를 거부한다. 브라우저 검사는 각 환경·모드 버전의 본문과 다운로드, 예전 주소의 연결, 모바일 배치와 잘못된 주소를 확인한다.
 
 ## 이번 정리

@@ -2,7 +2,7 @@ import { mkdir, readdir, readFile, rm, writeFile, copyFile } from "node:fs/promi
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadChangelogs } from "./changelog-data.mjs";
-import { localize } from "./changelog-i18n.mjs";
+import { checkTerms, localize } from "./changelog-i18n.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const srcDir = path.join(root, "src");
@@ -33,6 +33,7 @@ for (const locale of Object.keys(config.locales || {})) {
   notesByLocale[locale] = changelogs.map(({ html }) => localize(html, key => {
     if (Object.hasOwn(dictionary, key) && dictionary[key]?.trim()) {
       const value = dictionary[key];
+      if (process.argv.includes("--strict-changelogs")) checkTerms(locale, key, value);
       for (const version of key.match(/\d+(?:\.\d+){2,}/g) || []) {
         if (!value.includes(version)) throw Error(`${locale}: missing ${version} in ${key}`);
       }
