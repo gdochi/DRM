@@ -2,7 +2,7 @@ import { mkdir, readdir, readFile, rm, writeFile, copyFile } from "node:fs/promi
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadChangelogs } from "./changelog-data.mjs";
-import { checkTerms, localize } from "./changelog-i18n.mjs";
+import { checkKoreanScripts, checkTerms, localize } from "./changelog-i18n.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const srcDir = path.join(root, "src");
@@ -29,6 +29,7 @@ for (const locale of Object.keys(config.locales || {})) {
   docsByLocale[locale] = await loadLocale(locale);
   if (locale === "en") continue;
   const dictionary = JSON.parse(await readFile(path.join(contentDir, "changelog-translations", locale + ".json"), "utf8"));
+  if (locale === "ko") checkKoreanScripts(dictionary);
   const missing = new Set();
   notesByLocale[locale] = changelogs.map(({ html }) => localize(html, key => {
     if (Object.hasOwn(dictionary, key) && dictionary[key]?.trim()) {

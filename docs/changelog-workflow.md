@@ -81,6 +81,8 @@
 4. `npm.cmd run sync:changelogs`로 확인 목록의 공식 파일 정보와 릴리스 노트를 읽어 버전별 JSON을 갱신한다. 공개 상태·파일명이 일치해야 저장한다. 일부 파일 조회에 실패하면 불완전한 버전으로 덮어쓰지 않는다. 각 JSON의 원문과 출처 URL·조회 시각을 보존하며, 릴리스 항목을 임의로 고치지 않는다.
 5. `scripts/changelog-data.mjs`가 빌드 시 환경별 항목을 나누고 `dist/assets/changelogs.js`를 생성한다. 본문은 영어 원문과 `content/changelog-translations/<언어>.json`의 번역 7종을 제공한다. 원문 버튼으로 같은 환경과 버전의 영문을 확인한다. 다운로드는 선택한 환경·모드 버전의 파일에 연결하며 날짜는 UTC다. 모드 버전은 최신순으로 정렬한다.
 
+6. `npm.cmd run build -- --strict-changelogs`, `node scripts/verify-changelog-localization.mjs`, `npm.cmd run verify`, `npm.cmd run verify:translations`, `npm.cmd run verify:changelogs`를 실행한다. 빌드는 확인 목록과 다른 프로젝트·버전·환경·파일 ID 또는 누락된 공개 파일이 있는 체인지로그를 거부한다. 브라우저 검사는 각 환경·모드 버전의 본문과 다운로드, 예전 주소의 연결, 모바일 배치와 잘못된 주소를 확인한다.
+
 ### 번역 검토
 
 먼저 해당 버전의 기능과 화면을 확인한다. 버튼을 지칭할 때는 모드의 `assets/<모드 ID>/lang`에서 같은 번역 키를 대조하고, 문장에서는 플레이어가 하는 일과 결과를 설명한다. 실제로 영어로 표시되는 모드명이나 기능 이름은 검색할 수 있게 남긴다.
@@ -98,8 +100,9 @@
 
 용례를 확인할 때는 [Microsoft의 파일 저장 안내](https://support.microsoft.com/ko-kr/office/collab-files/where-is-save-as), [Shopify의 재고 관리 문서](https://help.shopify.com/ko/manual/inventory-and-locations), [월드 오브 워크래프트 긴급 수정 사항](https://news.blizzard.com/ko-kr/article/24315749/2026-12-9), [파이널 판타지 XIV 일본어 패치노트](https://jp.finalfantasyxiv.com/lodestone/topics/detail/93e0209ee311f3a2ea55d605c2c8b447e9637bad), [원신 중국어 업데이트 안내](https://ys.mihoyo.com/main/news/detail/166392)를 참고할 수 있다. 각 모드의 기능과 수치에 관한 근거는 해당 모드의 원문과 구현에서 확인한다.
 
-`node scripts/build.mjs --strict-changelogs`로 누락된 번역, 숫자, 코드, 일부 단축키와 고유명사, 여러 줄로 작성한 목록의 항목 수를 검사한다. 이 검사는 문장의 의미나 자연스러움을 판정하지 않는다. 빌드 후 `npm run verify:changelogs`로 화면과 원문 전환을 점검한다.
-6. `npm.cmd run build`, `npm.cmd run verify`, `npm.cmd run verify:translations`, `npm.cmd run verify:changelogs`를 실행한다. 빌드는 확인 목록과 다른 프로젝트·버전·환경·파일 ID 또는 누락된 공개 파일이 있는 체인지로그를 거부한다. 브라우저 검사는 각 환경·모드 버전의 본문과 다운로드, 예전 주소의 연결, 모바일 배치와 잘못된 주소를 확인한다.
+번역에 앞서 언어별 공식 패치 노트와 해당 분야의 문서에서 표현을 확인한다. [2026년 12월 검토에 사용한 자료와 적용 사례](changelog-translation-review.md)를 참고한다. 번역을 갱신할 때는 이전에 교정한 문장을 보존하고, 각 후보를 영어 원문과 직접 연결한다. 목록에서 한 줄이 빠졌을 때 다음 번역이 앞 문장에 들어가지 않도록 한다.
+
+`node scripts/build.mjs --strict-changelogs`로 누락된 번역, 다른 언어의 문자 혼입, URL, 숫자, 코드, 일부 단축키와 고유명사, 여러 줄 목록의 항목 수를 검사한다. 빌드 후 `node scripts/verify-changelog-localization.mjs`로 모든 언어의 배포용 본문과 버전별 원문을 대조한다. 이 검사는 문장의 의미나 자연스러움을 판정하지 않는다. `npm run verify:changelogs`로 화면과 원문 전환을 점검한다.
 
 ## 이번 정리
 
