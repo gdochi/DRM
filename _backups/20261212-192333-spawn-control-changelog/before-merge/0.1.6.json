@@ -1,0 +1,31 @@
+{
+  "product": "dochi-spawn-control",
+  "version": "0.1.6",
+  "projectId": 1665161,
+  "source": "author",
+  "publishedAt": "2026-12-12T10:23:44.649Z",
+  "environments": [
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## 스폰컨트롤\n### 0.1.6 Change Log\n#### Global\n##### Added\n* Added 12 DRM texture themes to both Spawn Control editors, including standalone mode.\n",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added 12 DRM texture themes to both Spawn Control editors, including standalone mode.</li>\n</ul>\n"
+}

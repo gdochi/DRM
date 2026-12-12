@@ -1,0 +1,31 @@
+{
+  "product": "dochi-spawn-control",
+  "version": "0.1.6",
+  "projectId": 1665161,
+  "source": "author",
+  "publishedAt": "2026-12-12T10:23:44.649Z",
+  "environments": [
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## 스폰컨트롤\n### 0.1.6 Change Log\n#### Global\n##### Added\n* Added 12 DRM texture themes to both Spawn Control editors, including standalone mode.\n##### Fixed\n* Fixed failed group spawn attempts counting toward the per-tick limit for successful spawns.\n* Fixed squads of 49 to 64 members being blocked by the default position check limit.\n##### Improved\n* Improved natural spawn scheduling so only active rules due to run use the per-tick rule limit.\n* Improved spawn cap checks and skipped location searches when a limit already blocks spawning.\n* Improved despawn processing by spreading checks across 20 ticks.\n",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added 12 DRM texture themes to both Spawn Control editors, including standalone mode.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed failed group spawn attempts counting toward the per-tick limit for successful spawns.</li>\n<li>Fixed squads of 49 to 64 members being blocked by the default position check limit.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved natural spawn scheduling so only active rules due to run use the per-tick rule limit.</li>\n<li>Improved spawn cap checks and skipped location searches when a limit already blocks spawning.</li>\n<li>Improved despawn processing by spreading checks across 20 ticks.</li>\n</ul>\n"
+}
