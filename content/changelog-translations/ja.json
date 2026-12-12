@@ -2035,5 +2035,9 @@
   "Important:": "重要",
   "CNPC Real Armor": "CNPC Real Armor",
   "Dochi Real Armor": "Dochi Real Armor",
-  "Dochi's Minigames now runs completely standalone.": "Dochi's Minigames を単体で実行できるようになりました。"
+  "Dochi's Minigames now runs completely standalone.": "Dochi's Minigames を単体で実行できるようになりました。",
+  "Small Ships is optional. Install a compatible version only if you want NPCs to board its ships.": "Small Ships の導入は任意です。NPC を Small Ships の船に乗せたい場合のみ、互換性のあるバージョンを導入してください。",
+  "Added Day Cycle schedules for NPCs to board a selected Small Ships vessel as passengers and disembark.": "日課に、NPC が指定した Small Ships の船に乗客として乗船したり、下船したりする予定を追加できるようになりました。",
+  "Added controls to tint humanoid NPC skins, apply overlay textures, and toggle outer skin layers.": "人型 NPC のスキンの色合いを調整し、オーバーレイテクスチャを適用したり、スキンの外側のレイヤーの表示を切り替えたりできるようになりました。",
+  "Added optional DRM controls to set when NPC attacks hit and how long they last.": "DRM との連携で、NPC の攻撃が当たるタイミングと攻撃の持続時間を設定できるようになりました。"
 }

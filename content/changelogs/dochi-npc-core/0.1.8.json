@@ -1,0 +1,31 @@
+{
+  "product": "dochi-npc-core",
+  "version": "0.1.8",
+  "projectId": 1764663,
+  "source": "author",
+  "publishedAt": "2026-12-12T15:35:02.598Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## DNPC\n### 0.1.8 Change Log\n> Small Ships is optional. Install a compatible version only if you want NPCs to board its ships.\n#### Forge 1.20.1, Fabric & NeoForge 1.21.1\n##### Added\n* Added Day Cycle schedules for NPCs to board a selected Small Ships vessel as passengers and disembark.\n#### Fabric & NeoForge 26.3\n##### Added\n* Added controls to tint humanoid NPC skins, apply overlay textures, and toggle outer skin layers.\n* Added optional DRM controls to set when NPC attacks hit and how long they last.\n",
+  "html": "<h4>Forge 1.20.1, Fabric &amp; NeoForge 1.21.1</h4>\n<blockquote><p>Small Ships is optional. Install a compatible version only if you want NPCs to board its ships.</p></blockquote>\n<h5>Added</h5>\n<ul>\n<li>Added Day Cycle schedules for NPCs to board a selected Small Ships vessel as passengers and disembark.</li>\n</ul>\n<h4>Fabric &amp; NeoForge 26.3</h4>\n<h5>Added</h5>\n<ul>\n<li>Added controls to tint humanoid NPC skins, apply overlay textures, and toggle outer skin layers.</li>\n<li>Added optional DRM controls to set when NPC attacks hit and how long they last.</li>\n</ul>\n"
+}

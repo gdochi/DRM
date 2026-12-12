@@ -2035,5 +2035,9 @@
   "Important:": "重要提示",
   "CNPC Real Armor": "CNPC Real Armor",
   "Dochi Real Armor": "Dochi Real Armor",
-  "Dochi's Minigames now runs completely standalone.": "Dochi's Minigames 现已可完全独立运行。"
+  "Dochi's Minigames now runs completely standalone.": "Dochi's Minigames 现已可完全独立运行。",
+  "Small Ships is optional. Install a compatible version only if you want NPCs to board its ships.": "Small Ships 为可选模组。仅当需要让 NPC 登上该模组的船只时，才需安装兼容版本。",
+  "Added Day Cycle schedules for NPCs to board a selected Small Ships vessel as passengers and disembark.": "现在可以在日程中安排 NPC 以乘客身份登上指定的 Small Ships 船只或下船。",
+  "Added controls to tint humanoid NPC skins, apply overlay textures, and toggle outer skin layers.": "新增人形 NPC 皮肤设置，可调整肤色、应用叠加纹理，以及显示或隐藏皮肤外层。",
+  "Added optional DRM controls to set when NPC attacks hit and how long they last.": "与 DRM 联用时，可设置 NPC 攻击的命中时机和持续时间。"
 }
