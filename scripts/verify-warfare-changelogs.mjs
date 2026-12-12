@@ -7,10 +7,10 @@ import os from 'node:os';
 import vm from 'node:vm';
 import {serve} from './preview-server.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const output=path.join(root,'docs/evidence/dw-dwe-032-20261107');await mkdir(output,{recursive:true});
+const output=path.join(root,process.env.DOCHI_CHANGELOG_EVIDENCE || 'docs/evidence/dw-dwe-032-20261107');await mkdir(output,{recursive:true});
 const context={window:{}};vm.runInNewContext(await readFile(path.join(root,'dist/assets/changelogs.js'),'utf8'),context);
 const releases=JSON.parse(JSON.stringify(context.window.DOCHI_CHANGELOGS));
-const authored=releases.filter(r=>r.source==='author'&&['dochi-warfare','dochi-warfare-expanded'].includes(r.product));assert.equal(authored.length,6);
+const scoped=releases.filter(r=>r.version==='0.3.2'&&['dochi-warfare','dochi-warfare-expanded'].includes(r.product));assert.equal(scoped.length,6);
 const published=JSON.parse(await readFile(path.join(root,'content/changelogs/published.json'),'utf8'));
 assert.equal(releases.filter(r=>r.source!=='author').length,published.projects.reduce((n,p)=>n+p.files.length,0));
 const require=createRequire(import.meta.url);
@@ -22,11 +22,11 @@ const routes=[],errors=[];
 try{
  const session=await browser.newContext({viewport:{width:1440,height:1000}});const page=await session.newPage();page.on('pageerror',e=>errors.push(e.message));
  await session.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
- for(const release of authored){
+ for(const release of scoped){
   const route=`#changelog/${release.product}/${release.loader}/${release.minecraft}/0.3.2`;
-  await page.goto(`${origin}/?lang=ko${route}`);await page.waitForSelector('[data-changelog][data-version="0.3.2"]');
+  await page.goto(`${origin}/?lang=en${route}`);await page.waitForSelector('[data-changelog][data-version="0.3.2"]');
   const text=await page.locator('.changelog-notes').textContent();
-  assert.equal(await page.locator('.changelog-release').count(),1);assert.equal(await page.locator('.release-title a').count(),0);
+  assert.equal(await page.locator('.changelog-release').count(),1);assert.equal(await page.locator('.release-title a').count(),release.url ? 1 : 0);
   assert.equal(await page.locator('.release-title h2').textContent(),'0.3.2');
   const count=await page.locator('.changelog-notes li').count();
   if(release.product==='dochi-warfare'){
@@ -53,7 +53,9 @@ try{
  }
  for(const locale of ['en','ko','pt','es','fr','ru','zh','ja']){
   await page.goto(`${origin}/?lang=${locale}#changelog/dochi-warfare/Fabric/1.21.1/0.3.2`);await page.waitForSelector('[data-version="0.3.2"]');
-  assert((await page.locator('.changelog-notes').textContent()).includes('Refabricated'));assert.equal(await page.locator('.release-title a').count(),0);
+  assert((await page.locator('.changelog-notes').textContent()).includes('Refabricated'));
+  assert.equal(await page.locator('.changelog-notes').getAttribute('lang'),locale);
+  assert.equal(await page.locator('.release-title a').getAttribute('href'),scoped.find(r=>r.product==='dochi-warfare'&&r.loader==='Fabric').url);
  }
  assert.deepEqual(errors,[]);await writeFile(path.join(output,'scopes.json'),JSON.stringify({pass:true,routes,interfaceLocales:8,errors},null,2)+'\n');console.log(`Passed six DW/DWE 0.3.2 loader scopes, eight locales, downloads and mobile layouts. ${output}`);
 }finally{await browser.close();await new Promise(r=>server.close(r));}

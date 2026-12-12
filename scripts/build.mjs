@@ -2,6 +2,7 @@ import { mkdir, readdir, readFile, rm, writeFile, copyFile } from "node:fs/promi
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadChangelogs } from "./changelog-data.mjs";
+import { localize } from "./changelog-i18n.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const srcDir = path.join(root, "src");
@@ -22,9 +23,28 @@ for (const locale of ["pt", "es", "fr"]) {
 }
 const captureManifest = JSON.parse(await readFile(path.join(srcDir, "guide-environments.json"), "utf8")).captures;
 const docsByLocale = {};
+const notesByLocale = {};
 
 for (const locale of Object.keys(config.locales || {})) {
   docsByLocale[locale] = await loadLocale(locale);
+  if (locale === "en") continue;
+  const dictionary = JSON.parse(await readFile(path.join(contentDir, "changelog-translations", locale + ".json"), "utf8"));
+  const missing = new Set();
+  notesByLocale[locale] = changelogs.map(({ html }) => localize(html, key => {
+    if (Object.hasOwn(dictionary, key) && dictionary[key]?.trim()) {
+      const value = dictionary[key];
+      for (const version of key.match(/\d+(?:\.\d+){2,}/g) || []) {
+        if (!value.includes(version)) throw Error(`${locale}: missing ${version} in ${key}`);
+      }
+      return value;
+    }
+    missing.add(key);
+    return null;
+  }));
+  if (missing.size) {
+    console.warn(locale, "Missing changelog translations, using English:", [...missing]);
+    if (process.argv.includes("--strict-changelogs")) throw Error("Incomplete changelog translations");
+  }
 }
 
 await rm(distDir, { recursive: true, force: true });
@@ -34,10 +54,14 @@ const assetVersion = Date.now().toString(36);
 const bootstrapLocale = config.fallbackLocale || "en";
 config.localeFiles = {};
 for (const [locale, documents] of Object.entries(docsByLocale)) {
-  if (locale === bootstrapLocale || !documents.length) continue;
+  if (locale === bootstrapLocale) continue;
   const filename = `docs-${locale}.js`;
   config.localeFiles[locale] = `assets/${filename}?v=${assetVersion}`;
-  await writeFile(path.join(assetsDir, filename), `window.DRM_DOCS_DATA[${JSON.stringify(locale)}] = ${JSON.stringify(documents)};\n`, "utf8");
+  await writeFile(path.join(assetsDir, filename), [
+    `window.DRM_DOCS_DATA[${JSON.stringify(locale)}] = ${JSON.stringify(documents)};`,
+    `(window.DOCHI_NOTES ||= {})[${JSON.stringify(locale)}] = ${JSON.stringify(notesByLocale[locale])};`,
+    ""
+  ].join("\n"), "utf8");
 }
 let template = await readFile(path.join(srcDir, "template.html"), "utf8");
 template = template

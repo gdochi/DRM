@@ -67,13 +67,13 @@
   function changelogText(key) {
     const copy = {
       en: { title: "Changelog", lead: "Choose a loader, Minecraft version and mod version.", loader: "Mod loader", minecraft: "Minecraft version", versions: "Mod versions", download: "Download", notes: "Published English release notes.", empty: "No published release notes for this version.", select: "Choose a mod" },
-      ko: { title: "체인지로그", lead: "로더, 마인크래프트 버전, 모드 버전을 선택하세요.", loader: "모드 로더", minecraft: "마인크래프트 버전", versions: "모드 버전", download: "다운로드", notes: "공개된 영문 릴리스 노트입니다.", empty: "이 버전에 공개된 릴리스 노트가 없습니다.", select: "모드 선택" },
-      pt: { title: "Histórico de alterações", lead: "Escolha o carregador, a versão do Minecraft e a versão do mod.", loader: "Carregador", minecraft: "Versão do Minecraft", versions: "Versões do mod", download: "Baixar", notes: "Notas de lançamento publicadas em inglês.", empty: "Não há notas publicadas para esta versão.", select: "Escolher mod" },
-      es: { title: "Registro de cambios", lead: "Elige el cargador, la versión de Minecraft y la versión del mod.", loader: "Cargador", minecraft: "Versión de Minecraft", versions: "Versiones del mod", download: "Descargar", notes: "Notas de lanzamiento publicadas en inglés.", empty: "No hay notas publicadas para esta versión.", select: "Elegir mod" },
-      fr: { title: "Journal des modifications", lead: "Choisissez le chargeur, la version de Minecraft et la version du mod.", loader: "Chargeur", minecraft: "Version de Minecraft", versions: "Versions du mod", download: "Télécharger", notes: "Notes de version publiées en anglais.", empty: "Aucune note publiée pour cette version.", select: "Choisir un mod" },
-      ru: { title: "История изменений", lead: "Выберите загрузчик, версию Minecraft и версию мода.", loader: "Загрузчик", minecraft: "Версия Minecraft", versions: "Версии мода", download: "Скачать", notes: "Опубликованные примечания на английском языке.", empty: "Для этой версии нет опубликованных примечаний.", select: "Выбрать мод" },
-      zh: { title: "更新日志", lead: "选择加载器、Minecraft 版本和模组版本。", loader: "模组加载器", minecraft: "Minecraft 版本", versions: "模组版本", download: "下载", notes: "已发布的英文更新说明。", empty: "此版本暂无已发布的更新说明。", select: "选择模组" },
-      ja: { title: "更新履歴", lead: "ローダー、Minecraft のバージョン、MOD のバージョンを選択してください。", loader: "MOD ローダー", minecraft: "Minecraft バージョン", versions: "MOD バージョン", download: "ダウンロード", notes: "公開された英語のリリースノートです。", empty: "このバージョンの公開リリースノートはありません。", select: "MOD を選択" }
+      ko: { title: "체인지로그", lead: "로더, 마인크래프트 버전, 모드 버전을 선택하세요.", loader: "모드 로더", minecraft: "마인크래프트 버전", versions: "모드 버전", download: "다운로드", notes: "자동 번역", original: "영어 원문", empty: "이 버전에 공개된 릴리스 노트가 없습니다.", select: "모드 선택" },
+      pt: { title: "Histórico de alterações", lead: "Escolha o carregador, a versão do Minecraft e a versão do mod.", loader: "Carregador", minecraft: "Versão do Minecraft", versions: "Versões do mod", download: "Baixar", notes: "Tradução automática", original: "Original em inglês", empty: "Não há notas publicadas para esta versão.", select: "Escolher mod" },
+      es: { title: "Registro de cambios", lead: "Elige el cargador, la versión de Minecraft y la versión del mod.", loader: "Cargador", minecraft: "Versión de Minecraft", versions: "Versiones del mod", download: "Descargar", notes: "Traducción automática", original: "Original en inglés", empty: "No hay notas publicadas para esta versión.", select: "Elegir mod" },
+      fr: { title: "Journal des modifications", lead: "Choisissez le chargeur, la version de Minecraft et la version du mod.", loader: "Chargeur", minecraft: "Version de Minecraft", versions: "Versions du mod", download: "Télécharger", notes: "Traduction automatique", original: "Original en anglais", empty: "Aucune note publiée pour cette version.", select: "Choisir un mod" },
+      ru: { title: "История изменений", lead: "Выберите загрузчик, версию Minecraft и версию мода.", loader: "Загрузчик", minecraft: "Версия Minecraft", versions: "Версии мода", download: "Скачать", notes: "Машинный перевод", original: "Английский оригинал", empty: "Для этой версии нет опубликованных примечаний.", select: "Выбрать мод" },
+      zh: { title: "更新日志", lead: "选择加载器、Minecraft 版本和模组版本。", loader: "模组加载器", minecraft: "Minecraft 版本", versions: "模组版本", download: "下载", notes: "机器翻译", original: "英文原文", empty: "此版本暂无已发布的更新说明。", select: "选择模组" },
+      ja: { title: "更新履歴", lead: "ローダー、Minecraft のバージョン、MOD のバージョンを選択してください。", loader: "MOD ローダー", minecraft: "Minecraft バージョン", versions: "MOD バージョン", download: "ダウンロード", notes: "自動翻訳", original: "英語の原文", empty: "このバージョンの公開リリースノートはありません。", select: "MOD を選択" }
     };
     return (copy[state.locale] || copy.en)[key];
   }
@@ -674,6 +674,8 @@
     const files = releases.filter(release => release.loader === loader && release.minecraft === minecraft && release.version === version).sort((a,b) => (b.publishedAt || b.uploadedAt).localeCompare(a.publishedAt || a.uploadedAt));
     if (!files.length) return renderNotFound(product);
     const release = files[0];
+    const translated = window.DOCHI_NOTES?.[state.locale]?.[changelogs.indexOf(release)];
+    const notes = translated && translated !== release.html ? translated : null;
     const date = release.publishedAt || release.uploadedAt;
     const tab = (label, href, active) => `<a href="${href}"${active ? ' aria-current="page"' : ""}>${escapeHtml(label)}</a>`;
     return `<section class="changelog-shell" data-changelog data-product="${escapeAttr(product)}" data-loader="${escapeAttr(loader)}" data-minecraft="${escapeAttr(minecraft)}" data-version="${escapeAttr(version)}">
@@ -684,8 +686,8 @@
       <div class="changelog-filters"><div><h2>${escapeHtml(changelogText("loader"))}</h2><nav class="changelog-options" aria-label="${escapeAttr(changelogText("loader"))}">${loaders.map(item => tab(item, changelogLink(product, item), loader === item)).join("")}</nav></div>
       <div><h2>${escapeHtml(changelogText("minecraft"))}</h2><nav class="changelog-options" aria-label="${escapeAttr(changelogText("minecraft"))}">${minecraftVersions.map(item => tab(item, changelogLink(product, loader, item), minecraft === item)).join("")}</nav></div></div>
       <div class="changelog-layout"><aside class="changelog-versions"><h2>${escapeHtml(changelogText("versions"))}</h2><nav aria-label="${escapeAttr(changelogText("versions"))}">${versions.map(item => tab(item, changelogLink(product, loader, minecraft, item), version === item)).join("")}</nav></aside>
-      <article class="changelog-release"><header><div class="release-context"><span>${escapeHtml(loader)} ${escapeHtml(minecraft)}</span><time datetime="${escapeAttr(date)}">${escapeHtml(date.slice(0,10))} UTC</time></div><div class="release-title"><h2>${escapeHtml(version)}</h2>${files.filter(file => file.url).map(file => `<a class="track-open" href="${escapeAttr(file.url)}" target="_blank" rel="noreferrer">${escapeHtml(changelogText("download"))}${icon("external")}</a>`).join("")}</div><p>${escapeHtml(changelogText("notes"))}</p></header>
-      <div class="doc-page-body changelog-notes" lang="en">${release.html || `<p>${escapeHtml(changelogText("empty"))}</p>`}</div></article></div>
+      <article class="changelog-release"><header><div class="release-context"><span>${escapeHtml(loader)} ${escapeHtml(minecraft)}</span><time datetime="${escapeAttr(date)}">${escapeHtml(date.slice(0,10))} UTC</time></div><div class="release-title"><h2>${escapeHtml(version)}</h2>${files.filter(file => file.url).map(file => `<a class="track-open" href="${escapeAttr(file.url)}" target="_blank" rel="noreferrer">${escapeHtml(changelogText("download"))}${icon("external")}</a>`).join("")}</div>${notes ? `<div class="translation-context"><span>${escapeHtml(changelogText("notes"))}</span><button type="button" data-note-toggle="${changelogs.indexOf(release)}" aria-controls="release-body">${escapeHtml(changelogText("original"))}</button></div>` : ""}</header>
+      <div id="release-body" class="doc-page-body changelog-notes" lang="${notes || !release.html ? state.locale : "en"}">${notes || release.html || `<p>${escapeHtml(changelogText("empty"))}</p>`}</div></article></div>
     </section>`;
   }
 
@@ -747,6 +749,19 @@
   }
 
   function bindEvents(view, product, activeDoc, section) {
+    const toggle = app.querySelector("[data-note-toggle]");
+    if (toggle) {
+      const body = app.querySelector("#release-body");
+      const translated = body.innerHTML;
+      const english = changelogs[toggle.dataset.noteToggle].html;
+      toggle.addEventListener("click", () => {
+        const original = body.lang !== "en";
+        body.lang = original ? "en" : state.locale;
+        body.innerHTML = original ? english : translated;
+        toggle.previousElementSibling.textContent = changelogText(original ? "original" : "notes");
+        toggle.textContent = changelogText(original ? "notes" : "original");
+      });
+    }
     app.querySelector("[data-changelog-mod]")?.addEventListener("change", event => { location.hash = changelogLink(event.target.value); });
     app.querySelector("[data-locale-toggle]")?.addEventListener("click", (event) => {
       event.stopPropagation();
@@ -822,7 +837,7 @@
   }
 
   async function ensureLocale(locale) {
-    if (getLocaleDocs(locale).length || !config.localeFiles?.[locale]) return;
+    if (window.DOCHI_NOTES?.[locale] || !config.localeFiles?.[locale]) return;
     if (localeLoads.has(locale)) return localeLoads.get(locale);
     const pending = new Promise((resolve, reject) => {
       const script = document.createElement("script");
@@ -830,7 +845,7 @@
       script.async = true;
       script.onload = () => {
         script.remove();
-        if (getLocaleDocs(locale).length) resolve();
+        if (window.DOCHI_NOTES?.[locale]) resolve();
         else reject(new Error("Missing language content"));
       };
       script.onerror = () => { script.remove(); reject(new Error("Language unavailable")); };

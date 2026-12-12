@@ -244,3 +244,4 @@ export function publicNoteBody(file, authored) {
   }
   return scopedNotes(file.html, file.loader, file.minecraft);
 }
+export { decode, escape };

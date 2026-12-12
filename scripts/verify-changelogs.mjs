@@ -41,7 +41,7 @@ try {
   await session.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
   const page = await session.newPage();
   page.on('pageerror', error => errors.push(error.message));
-  const go = async hash => { await page.goto(`${origin}/?lang=ko${hash}`); await page.waitForSelector('[data-changelog], .not-found, .home-shell, [data-doc-page]'); };
+  const go = async hash => { await page.goto(`${origin}/?lang=en${hash}`); await page.waitForSelector('[data-changelog], .not-found, .home-shell, [data-doc-page]'); };
   for (const release of releases) {
     await go(link(release));
     await page.waitForSelector('[data-changelog]');
@@ -125,6 +125,18 @@ try {
   for (const locale of Object.keys(config.locales)) {
     await page.goto(`${origin}/?lang=${locale}#changelog/core`);
     await page.waitForSelector('[data-changelog][data-product="core"]');
+    const body = page.locator('.changelog-notes');
+    assert.equal(await body.getAttribute('lang'), locale);
+    const toggle = page.locator('[data-note-toggle]');
+    assert.equal(await toggle.count(), locale === 'en' ? 0 : 1);
+    if (locale !== 'en') {
+      const localized = await body.innerHTML();
+      await toggle.click();
+      assert.equal(await body.getAttribute('lang'), 'en');
+      assert.notEqual(await body.innerHTML(), localized);
+      await toggle.click();
+      assert.equal(await body.innerHTML(), localized);
+    }
     assert.equal(await page.locator('.environment-switch').count(), 0);
     assert.equal(await page.locator('.changelog-heading p').textContent(), "Dochi's RPG Maker");
     assert(!(await page.title()).includes('Forge'));
