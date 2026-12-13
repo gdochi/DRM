@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Premiers pas
 section: trainer
 status: Stable
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.4
 audience: Créateurs / Opérateurs
 translationSource: en
 translationMethod: assisted
@@ -32,6 +32,16 @@ Sélectionnez un tour en **Battle Config → Rounds**, puis cliquez sur la valeu
 DRM La stratégie fonctionne sans RCT. RCT L'absence ou les erreurs d'appel sont gérées à la limite de l'addon ; elles ne font pas RCT une dépendance requise. DRM Le sac rond et le plan de gimmick s'appliquent à DRM Stratégie.
 
 Commencez par un préréglage, puis modifiez une valeur ou une stratégie d’IA à la fois et comparez-la en utilisant la même équipe et les mêmes règles de combat. La sélection des déplacements, la commutation et le timing des objets dépendent également de l'état de combat actuel.
+
+## Connaissances de l’IA par manche
+
+Sélectionnez une manche, puis ouvrez **Battle Strategy → AI → AI Knowledge**. Les Dresseurs existants conservent le réglage **Default**.
+
+- **Realistic** anticipe les capacités en fonction des types de l’adversaire et des capacités déjà utilisées. Les talents et les objets tenus ne sont pris en compte qu’une fois révélés.
+- **Default** anticipe les capacités selon les types et tient compte des capacités récentes si **Damage precision** atteint au moins 25. L’IA connaît les talents et les objets tenus dès le départ.
+- **Omniscient** connaît dès le départ toutes les capacités, tous les talents et tous les objets tenus de l’adversaire.
+
+L’ancien paramètre **Battle Knowledge** s’appelle désormais **Damage precision**. Il détermine la précision avec laquelle l’IA estime les dégâts.
 
 ## Équipe aléatoire
 

@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Sinopsis
 section: overview
 status: Proyecto
-version: Fabric / NeoForge 0.3.3
+version: Fabric / NeoForge 0.3.4
 audience: Edificio de creadores Cobblemon PNJs y tiendas
 tags:
   - cobblemon
@@ -21,7 +21,7 @@ translationMethod: assisted
 
 En Creativo o como operador, ejecuta `/dce` o usa **DCE Core** (`dochi_cobblemon_editor:dce_core`) en su pestaña de Creativo. DCE incluye su propio núcleo. Los generadores y objetos de DRM y la vinculación de DNPC mediante DRM usan los mods correspondientes.
 
-La versión 0.3.3 añade 15 Cobblebikes, plantillas de DNPC y generación normal de Pokémon en DCE Spawner, recompensas de misiones DRM y diálogos de entrenador solo con subtítulos.
+En la versión 0.3.4 puedes decidir qué sabe la IA sobre el rival en cada ronda del entrenador. Los ajustes del editor y GUI Maker ofrecen ocho temas de texturas nuevos, incluido Cobblemon Style.
 
 - [Instalación actual](#drm-cobblemon-editor/cobblemon-editor-setup)
 - [Genera PNJ y Pokémon con DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner)

@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Configuração
 section: setup
 status: Rascunho
-version: Fabric / NeoForge 0.3.3
+version: Fabric / NeoForge 0.3.4
 audience: Operadores de servidor e criadores iniciantes
 tags:
   - setup
@@ -17,7 +17,7 @@ translationSource: en
 translationMethod: assisted
 ---
 
-## Instale e abra o DCE 0.3.3 independente
+## Instale e abra o DCE 0.3.4 independente
 
 Instale **DCE** e **Cobblemon** para o mesmo carregador em **Minecraft 1.21.1 / Java 21**. No Fabric, instale a Fabric API exigida e use Mod Menu para abrir as configurações. No NeoForge, use a lista de mods integrada. Em multiplayer, mantenha o carregador e os mods iguais no servidor e nos clientes.
 
@@ -25,7 +25,7 @@ Em Criativo ou como operador, execute `/dce` ou use **DCE Core** (`dochi_cobblem
 
 Para editar um treinador integrado do Cobblemon, clique com **DCE Core** ou use `/dce editor <target>`. O núcleo DRM também funciona quando instalado. Use **Apply** na barra para atualizar o treinador e teste a equipe e as regras. O exercício abaixo usa DRM com DNPC.
 
-**Após atualizar para 0.3.3**, abra os geradores existentes e confira o alvo e o método. Kits e o instalador de Cobblebike ficam na aba do Criativo. Abra o editor por `/dce` para ajustar o desempenho.
+**Após atualizar para 0.3.4**, os treinadores existentes mantêm o modo padrão de conhecimento da IA. Para mudar o tema do editor e do GUI Maker, escolha uma das 12 opções na lista de Mods Config.
 
 [Gere NPCs e Pokémon com o DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Pilote, instale e ajuste Cobblebikes](#drm-cobblemon-editor/cobblemon-cobblebike)
 
