@@ -1,0 +1,129 @@
+
+// Original Dochi 16x16 sprites. One letter in each accessory is one pixel.
+const tiles=[]
+function sprite(id,name,x=0,y=0,rows='',colors={}){
+ const pixels=refs[name].slice()
+ const palette={...ink,...colors}
+ if(rows)rows.trim().split('\n').forEach((r,j)=>[...r.trim()].forEach((c,i)=>{
+ if(c==='.')return
+ if(!palette[c]||i+x>=16||j+y>=16)throw Error([id,i,j,c])
+ pixels[(j+y)*16+x+i]=palette[c]
+ }))
+ tiles[id]=pixels
+ png('_modIcon/'+ids[id]+'.png',16,16,(x,y)=>pixels[y*16+x])
+}
+const base='도치 디폴트'
+refs.battle=refs['배틀워크스완드'].map((px,i)=>refs['dochi1'][i]===px?refs[base][i]:px)
+sprite(0,'battle')
+sprite(1,base,7,1,`
+....b..b
+..bbwbwfb
+.bwfrwfrb
+bwfHhrrtb
+bfHhrftrb
+bfuvufHtb
+bfhHffbb
+bffbbt
+.bb
+`,{H:'9caa63',h:'6f8a4d',u:'55879a',v:'87adb2',w:'efdfaf',f:'ddc68a',r:'a03a2d'})
+sprite(2,'ctf 메인 코어',9,1,`
+.ppppp
+pjjjjqp
+pjPjPqp
+pjjjjqp
+pjPjPqp
+pqqqqqp
+.ppppp`,{p:'483652',j:'c5a7d9',q:'8968a2',P:'4e365c'})
+sprite(3,base,6,0,`
+........gG
+.......gvg
+......gVug
+.....gVug
+....gvugg
+...guugg
+..Ggugg
+.bfgGG
+.bwg
+.bf
+.b
+`,{v:'81bfb6',V:'cae3cb',u:'539494',g:'315f62',G:'233d40',w:'eee0bf',f:'d4b889'})
+sprite(4,base,5,3,`
+..SS..SS
+.SilsSliS
+.Sliisliis
+SIsSsiSSilS
+SislllllisS
+.SisiiissS
+.SliSSSilS
+.SisllissS
+..SsssssS
+`,{S:'343437',s:'5c5e63',l:'b5b6af',i:'828383',I:'e1dfce'})
+sprite(5,'dw 미션 코어')
+sprite(6,base,7,1,`
+..ksssk
+.ksSSSsK
+ksSiisSSK
+ksilIlsSK
+kSilksisK
+kSsiiisSK
+.kSSssSK
+..kkkkk
+`,{k:'201f21',K:'282427',s:'47464b',S:'303035',i:'86837a',l:'ada99b',I:'d3cfc2'})
+sprite(7,base,7,1,`
+...BBgg
+.BBguugg
+BguBggBgB
+BggugBggB
+BgBgBgBgB
+BgBqjpBgB
+BggpJpggB
+.BBgpgBB
+...BBB
+`,{B:'19212c',g:'315562',u:'568080',p:'66389f',q:'a379da',j:'ca99ef',J:'eccdfa'})
+sprite(8,base,8,0,`
+.kkkkkk
+kllllllk
+klmwwwmk
+klmuusmk
+klmsssmk
+kvmmmmvk
+kjkkkkjk
+klxvvyrk
+kjvvvvjk
+.kkkkkk
+`,{k:'16243f',l:'2d4b8a',m:'46628a',s:'aaa9b3',u:'58688c',v:'2a4379',j:'1f3155',x:'f7cb58',y:'1ab8b8',r:'d43220',w:'b2adb5'})
+const book=`
+....mbb
+..mbfwwb
+mbfwuudB
+bfuuuddB
+buuuyddB
+budyrydB
+bdudyduB
+bduudBtf
+bBdBtftm
+.mbftm
+..mm`
+const binding={m:'41271e',b:'825136',w:'f4deb1',f:'d3b67e',t:'b48e5e',r:'ae3427',y:'eaba52'}
+sprite(9,base,8,0,book,{...binding,B:'153d48',d:'236773',u:'48ada8'})
+sprite(10,base,8,0,book,{...binding,B:'392248',d:'684285',u:'9961c6'})
+sprite(11,base,7,0,`
+..ssSSS
+.sliiiSkk
+slsfffffb
+isfbSSSbc
+isfbSrSbc
+.sfbryrbc
+.sfbSrSbc
+..fbSSSbc
+..ftttttc
+..bbbbbbb`,{s:'60616a',S:'30292f',i:'aaa696',l:'d6cbb3',b:'715038',f:'d8bd80',t:'b48c56',c:'85603e',r:'b53b27',y:'ef9032'})
+for(const scale of [2,10]){
+ png('build/dochi-'+scale+'.png',80*scale,60*scale,(x,y)=>{
+ x=Math.floor(x/scale);y=Math.floor(y/scale)
+ const tile=tiles[Math.floor(y/20)*4+Math.floor(x/20)]
+ const i=x%20-2,j=y%20-2
+ return (i>=0&&i<16&&j>=0&&j<16&&tile[j*16+i])||'313139'
+ })
+}
+

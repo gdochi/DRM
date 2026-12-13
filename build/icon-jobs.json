@@ -1,0 +1,624 @@
+[
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_DNPC\\jar-26.3\\dochi_npc_core-0.1.8-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_DNPC\\[FABRIC 26.3] Dochi NPC\\build\\libs\\dochi_npc_core-0.1.8-fabric-26.3.jar"
+    ],
+    "name": "dochi_npc_core-0.1.8-fabric-26.3.jar",
+    "id": "dochi_npc",
+    "icon": "assets/dochi_npc/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_DNPC\\[FABRIC 26.3] Dochi NPC\\src\\main\\resources\\assets\\dochi_npc\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_DNPC\\jar-26.3\\dochi_npc_core-0.1.8-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_DNPC\\[NEOFORGE 26.3] Dochi NPC\\build\\libs\\dochi_npc_core-0.1.8-neoforge-26.3.jar"
+    ],
+    "name": "dochi_npc_core-0.1.8-neoforge-26.3.jar",
+    "id": "dochi_npc",
+    "icon": "assets/dochi_npc/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_DNPC\\[NEOFORGE 26.3] Dochi NPC\\src\\main\\resources\\assets\\dochi_npc\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_DRM\\jar-26.3\\dochi_rpg_maker-0.3.6-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_DRM\\[FABRIC 26.3] DRM\\build\\libs\\dochi_rpg_maker-0.3.6-fabric-26.3.jar"
+    ],
+    "name": "dochi_rpg_maker-0.3.6-fabric-26.3.jar",
+    "id": "dochi_rpg_maker",
+    "icon": "assets/dochi_rpg_maker/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_DRM\\[FABRIC 26.3] DRM\\src\\main\\resources\\assets\\dochi_rpg_maker\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_DRM\\jar-26.3\\dochi_rpg_maker-0.3.6-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_DRM\\[NEOFORGE 26.3] DRM\\build\\libs\\dochi_rpg_maker-0.3.6-neoforge-26.3.jar"
+    ],
+    "name": "dochi_rpg_maker-0.3.6-neoforge-26.3.jar",
+    "id": "dochi_rpg_maker",
+    "icon": "assets/dochi_rpg_maker/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_DRM\\[NEOFORGE 26.3] DRM\\src\\main\\resources\\assets\\dochi_rpg_maker\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_BattleWorkes\\jar-26.3\\dochi_battleworks-0.2.1-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_BattleWorkes\\fabric-26.3\\build\\libs\\dochi_battleworks-0.2.1-fabric-26.3.jar"
+    ],
+    "name": "dochi_battleworks-0.2.1-fabric-26.3.jar",
+    "id": "dochi_battleworks",
+    "icon": "assets/dochi_battleworks/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_BattleWorkes\\fabric-26.3\\src\\main\\resources\\assets\\dochi_battleworks\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_BattleWorkes\\jar-26.3\\dochi_battleworks-0.2.1-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_BattleWorkes\\neoforge-26.3\\build\\libs\\dochi_battleworks-0.2.1-neoforge-26.3.jar"
+    ],
+    "name": "dochi_battleworks-0.2.1-neoforge-26.3.jar",
+    "id": "dochi_battleworks",
+    "icon": "assets/dochi_battleworks/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_BattleWorkes\\neoforge-26.3\\src\\main\\resources\\assets\\dochi_battleworks\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_WorldAtlas\\jar-26.3\\dochi_world_atlas-0.1.3-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_WorldAtlas\\fabric\\build\\libs\\dochi_world_atlas-0.1.3-fabric-26.3.jar"
+    ],
+    "name": "dochi_world_atlas-0.1.3-fabric-26.3.jar",
+    "id": "dochi_world_atlas",
+    "icon": "assets/dochi_world_atlas/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_WorldAtlas\\fabric\\src\\main\\resources\\assets\\dochi_world_atlas\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_WorldAtlas\\jar-26.3\\dochi_world_atlas-0.1.3-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_WorldAtlas\\neoforge\\build\\libs\\dochi_world_atlas-0.1.3-neoforge-26.3.jar"
+    ],
+    "name": "dochi_world_atlas-0.1.3-neoforge-26.3.jar",
+    "id": "dochi_world_atlas",
+    "icon": "assets/dochi_world_atlas/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_WorldAtlas\\neoforge\\src\\main\\resources\\assets\\dochi_world_atlas\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_MiniGames\\jar-26.3\\dochi_minigames-0.1.8-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_MiniGames\\fabric\\build\\libs\\dochi_minigames-0.1.8-fabric-26.3.jar"
+    ],
+    "name": "dochi_minigames-0.1.8-fabric-26.3.jar",
+    "id": "dochi_minigames",
+    "icon": "assets/dochi_minigames/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_MiniGames\\fabric\\src\\main\\resources\\assets\\dochi_minigames\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_MiniGames\\jar-26.3\\dochi_minigames-0.1.8-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_MiniGames\\neoforge\\build\\libs\\dochi_minigames-0.1.8-neoforge-26.3.jar"
+    ],
+    "name": "dochi_minigames-0.1.8-neoforge-26.3.jar",
+    "id": "dochi_minigames",
+    "icon": "assets/dochi_minigames/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_MiniGames\\neoforge\\src\\main\\resources\\assets\\dochi_minigames\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_SpawnControl\\jar-26.3\\dochi_spawn_control-0.1.6-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_SpawnControl\\fabric\\build\\libs\\dochi_spawn_control-0.1.6-fabric-26.3.jar"
+    ],
+    "name": "dochi_spawn_control-0.1.6-fabric-26.3.jar",
+    "id": "drm_spawn_control",
+    "icon": "assets/drm_spawn_control/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_SpawnControl\\fabric\\src\\main\\resources\\assets\\drm_spawn_control\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\26.3_D_SpawnControl\\jar-26.3\\dochi_spawn_control-0.1.6-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\26.3_D_SpawnControl\\neoforge\\build\\libs\\dochi_spawn_control-0.1.6-neoforge-26.3.jar"
+    ],
+    "name": "dochi_spawn_control-0.1.6-neoforge-26.3.jar",
+    "id": "drm_spawn_control",
+    "icon": "assets/drm_spawn_control/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\26.3_D_SpawnControl\\neoforge\\src\\main\\resources\\assets\\drm_spawn_control\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\jar\\dochi_npc_core-0.1.8-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\[FABRIC] Dochi`s Npc Core\\fabric\\build\\libs\\dochi_npc_core-0.1.8-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_npc_core-0.1.8-fabric-1.21.1.jar",
+    "id": "dochi_npc",
+    "icon": "assets/dochi_npc/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\[FABRIC] Dochi`s Npc Core\\fabric\\src\\main\\resources\\assets\\dochi_npc\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\jar\\dochi_npc_core-0.1.8-forge-1.20.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\[FORGE] Dochi NPC\\build\\libs\\dochi_npc_core-0.1.8-forge-1.20.1.jar"
+    ],
+    "name": "dochi_npc_core-0.1.8-forge-1.20.1.jar",
+    "id": "dochi_npc",
+    "icon": "assets/dochi_npc/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\[FORGE] Dochi NPC\\src\\main\\resources\\assets\\dochi_npc\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\jar\\dochi_npc_core-0.1.8-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\[NEOFORGE] Dochi NPC\\build\\libs\\dochi_npc_core-0.1.8-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_npc_core-0.1.8-neoforge-1.21.1.jar",
+    "id": "dochi_npc",
+    "icon": "assets/dochi_npc/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DNPC\\[NEOFORGE] Dochi NPC\\src\\main\\resources\\assets\\dochi_npc\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DRM\\jar\\dochi_rpg_maker-0.3.6-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DRM\\[FABRIC] DRM\\build\\libs\\dochi_rpg_maker-0.3.6-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_rpg_maker-0.3.6-fabric-1.21.1.jar",
+    "id": "dochi_rpg_maker",
+    "icon": "assets/dochi_rpg_maker/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DRM\\[FABRIC] DRM\\src\\main\\resources\\assets\\dochi_rpg_maker\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DRM\\jar\\dochi_rpg_maker-0.3.6-1.20.1-forge.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DRM\\[FORGE] DRM\\build\\libs\\dochi_rpg_maker-0.3.6-1.20.1-forge.jar"
+    ],
+    "name": "dochi_rpg_maker-0.3.6-1.20.1-forge.jar",
+    "id": "dochi_rpg_maker",
+    "icon": "assets/dochi_rpg_maker/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DRM\\[FORGE] DRM\\src\\main\\resources\\assets\\dochi_rpg_maker\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DRM\\jar\\dochi_rpg_maker-0.3.6-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DRM\\[NEOFORGE] DRM\\build\\libs\\dochi_rpg_maker-0.3.6-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_rpg_maker-0.3.6-neoforge-1.21.1.jar",
+    "id": "dochi_rpg_maker",
+    "icon": "assets/dochi_rpg_maker/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DRM\\[NEOFORGE] DRM\\src\\main\\resources\\assets\\dochi_rpg_maker\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DWE\\jar\\dochi_warfare_expanded-0.3.5-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[FABRIC] Dochi`s Warfare Expanded\\build\\libs\\dochi_warfare_expanded-0.3.5-fabric-1.21.1.jar",
+      "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[FABRIC] Dochi`s Warfare Expanded\\jar\\dochi_warfare_expanded-0.3.5-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_warfare_expanded-0.3.5-fabric-1.21.1.jar",
+    "id": "dochi_warfare_vehicle",
+    "icon": "assets/dochi_warfare_vehicle/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[FABRIC] Dochi`s Warfare Expanded\\src\\main\\resources\\assets\\dochi_warfare_vehicle\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DWE\\jar\\dochi_warfare_expanded-0.3.5-forge-1.20.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[FORGE]\\dochi_warfare_vehicle\\jar\\dochi_warfare_expanded-0.3.5-forge-1.20.1.jar"
+    ],
+    "name": "dochi_warfare_expanded-0.3.5-forge-1.20.1.jar",
+    "id": "dochi_warfare_vehicle",
+    "icon": "assets/dochi_warfare_vehicle/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[FORGE]\\dochi_warfare_vehicle\\src\\main\\resources\\assets\\dochi_warfare_vehicle\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_DWE\\jar\\dochi_warfare_expanded-0.3.5-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[NEOFORGE]\\dochi_warfare_vehicle\\build\\libs\\dochi_warfare_expanded-0.3.5-neoforge-1.21.1.jar",
+      "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[NEOFORGE]\\dochi_warfare_vehicle\\jar\\dochi_warfare_expanded-0.3.5-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_warfare_expanded-0.3.5-neoforge-1.21.1.jar",
+    "id": "dochi_warfare_vehicle",
+    "icon": "assets/dochi_warfare_vehicle/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_DWE\\[NEOFORGE]\\dochi_warfare_vehicle\\src\\main\\resources\\assets\\dochi_warfare_vehicle\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\jar\\dochi_battleworks-0.2.1-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\fabric\\build\\libs\\dochi_battleworks-0.2.1-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_battleworks-0.2.1-fabric-1.21.1.jar",
+    "id": "dochi_battleworks",
+    "icon": "assets/dochi_battleworks/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\fabric\\src\\main\\resources\\assets\\dochi_battleworks\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\jar\\dochi_battleworks-0.2.1-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\neoforge\\build\\libs\\dochi_battleworks-0.2.1-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_battleworks-0.2.1-neoforge-1.21.1.jar",
+    "id": "dochi_battleworks",
+    "icon": "assets/dochi_battleworks/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\neoforge\\src\\main\\resources\\assets\\dochi_battleworks\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\jar\\dochi_battleworks-0.2.1-forge-1.20.1.jar",
+    "local": [],
+    "name": "dochi_battleworks-0.2.1-forge-1.20.1.jar",
+    "id": "dochi_battleworks",
+    "icon": "assets/dochi_battleworks/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_BattleWorkes\\[FORGE] dochi_battleworks\\src\\main\\resources\\assets\\dochi_battleworks\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_Cobblemon_editor\\jar\\dochi_cobblemon_editor-0.3.4-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_Cobblemon_editor\\fabric\\build\\libs\\dochi_cobblemon_editor-0.3.4-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_cobblemon_editor-0.3.4-fabric-1.21.1.jar",
+    "id": "dochi_cobblemon_editor",
+    "icon": "assets/dochi_cobblemon_editor/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_Cobblemon_editor\\fabric\\src\\main\\resources\\assets\\dochi_cobblemon_editor\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_Cobblemon_editor\\jar\\dochi_cobblemon_editor-0.3.4-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_Cobblemon_editor\\neoforge\\build\\libs\\dochi_cobblemon_editor-0.3.4-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_cobblemon_editor-0.3.4-neoforge-1.21.1.jar",
+    "id": "dochi_cobblemon_editor",
+    "icon": "assets/dochi_cobblemon_editor/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_Cobblemon_editor\\neoforge\\src\\main\\resources\\assets\\dochi_cobblemon_editor\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\jar\\dochi_world_atlas-0.1.3-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\fabric\\build\\libs\\dochi_world_atlas-0.1.3-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_world_atlas-0.1.3-fabric-1.21.1.jar",
+    "id": "dochi_world_atlas",
+    "icon": "assets/dochi_world_atlas/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\fabric\\src\\main\\resources\\assets\\dochi_world_atlas\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\jar\\dochi_world_atlas-0.1.3-forge-1.20.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\forge\\build\\libs\\dochi_world_atlas-0.1.3-forge-1.20.1.jar"
+    ],
+    "name": "dochi_world_atlas-0.1.3-forge-1.20.1.jar",
+    "id": "dochi_world_atlas",
+    "icon": "assets/dochi_world_atlas/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\forge\\src\\main\\resources\\assets\\dochi_world_atlas\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\jar\\dochi_world_atlas-0.1.3-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\neoforge\\build\\libs\\dochi_world_atlas-0.1.3-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_world_atlas-0.1.3-neoforge-1.21.1.jar",
+    "id": "dochi_world_atlas",
+    "icon": "assets/dochi_world_atlas/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_WorldAtlas\\neoforge\\src\\main\\resources\\assets\\dochi_world_atlas\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\jar\\dochi_minigames-0.1.8-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\fabric\\build\\libs\\dochi_minigames-0.1.8-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_minigames-0.1.8-fabric-1.21.1.jar",
+    "id": "dochi_minigames",
+    "icon": "assets/dochi_minigames/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\fabric\\src\\main\\resources\\assets\\dochi_minigames\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\jar\\dochi_minigames-0.1.8-forge-1.20.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\forge\\build\\libs\\dochi_minigames-0.1.8-forge-1.20.1.jar"
+    ],
+    "name": "dochi_minigames-0.1.8-forge-1.20.1.jar",
+    "id": "dochi_minigames",
+    "icon": "assets/dochi_minigames/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\forge\\src\\main\\resources\\assets\\dochi_minigames\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\jar\\dochi_minigames-0.1.8-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\neoforge\\build\\libs\\dochi_minigames-0.1.8-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_minigames-0.1.8-neoforge-1.21.1.jar",
+    "id": "dochi_minigames",
+    "icon": "assets/dochi_minigames/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_MiniGames\\neoforge\\src\\main\\resources\\assets\\dochi_minigames\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\jar\\dochi_spawn_control-0.1.6-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\fabric\\build\\libs\\dochi_spawn_control-0.1.6-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_spawn_control-0.1.6-fabric-1.21.1.jar",
+    "id": "drm_spawn_control",
+    "icon": "assets/drm_spawn_control/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\fabric\\src\\main\\resources\\assets\\drm_spawn_control\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\jar\\dochi_spawn_control-0.1.6-forge-1.20.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\forge\\build\\libs\\dochi_spawn_control-0.1.6-forge-1.20.1.jar"
+    ],
+    "name": "dochi_spawn_control-0.1.6-forge-1.20.1.jar",
+    "id": "drm_spawn_control",
+    "icon": "assets/drm_spawn_control/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\forge\\src\\main\\resources\\assets\\drm_spawn_control\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\jar\\dochi_spawn_control-0.1.6-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\neoforge\\build\\libs\\dochi_spawn_control-0.1.6-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_spawn_control-0.1.6-neoforge-1.21.1.jar",
+    "id": "drm_spawn_control",
+    "icon": "assets/drm_spawn_control/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\CO_D_SpawnControl\\neoforge\\src\\main\\resources\\assets\\drm_spawn_control\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\jar-26.3\\mwent-0.1.1-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\26.3\\fabric\\build\\libs\\mwent-0.1.1-fabric-26.3.jar"
+    ],
+    "name": "mwent-0.1.1-fabric-26.3.jar",
+    "id": "mwent",
+    "icon": "assets/mwent/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\26.3\\fabric\\src\\main\\resources\\assets\\mwent\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\jar-26.3\\mwent-0.1.1-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\26.3\\neoforge\\build\\libs\\mwent-0.1.1-neoforge-26.3.jar"
+    ],
+    "name": "mwent-0.1.1-neoforge-26.3.jar",
+    "id": "mwent",
+    "icon": "assets/mwent/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\26.3\\neoforge\\src\\main\\resources\\assets\\mwent\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\jar\\mwent-0.1.1-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\legacy\\fabric\\build\\libs\\mwent-0.1.1-fabric-1.21.1.jar"
+    ],
+    "name": "mwent-0.1.1-fabric-1.21.1.jar",
+    "id": "mwent",
+    "icon": "assets/mwent/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\legacy\\fabric\\src\\main\\resources\\assets\\mwent\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\jar\\mwent-0.1.1-forge-1.20.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\legacy\\forge\\build\\libs\\mwent-0.1.1-forge-1.20.1.jar"
+    ],
+    "name": "mwent-0.1.1-forge-1.20.1.jar",
+    "id": "mwent",
+    "icon": "assets/mwent/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\legacy\\forge\\src\\main\\resources\\assets\\mwent\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\jar\\mwent-0.1.1-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\legacy\\neoforge\\build\\libs\\mwent-0.1.1-neoforge-1.21.1.jar"
+    ],
+    "name": "mwent-0.1.1-neoforge-1.21.1.jar",
+    "id": "mwent",
+    "icon": "assets/mwent/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\GLOBAL_MWENT\\legacy\\neoforge\\src\\main\\resources\\assets\\mwent\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[26.3] Dochi Real Armor\\jar-26.3\\dochi_real_armor-0.1.8-fabric-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\[26.3] Dochi Real Armor\\fabric\\build\\libs\\dochi_real_armor-0.1.8-fabric-26.3.jar"
+    ],
+    "name": "dochi_real_armor-0.1.8-fabric-26.3.jar",
+    "id": "dochi_real_armor",
+    "icon": "assets/dochi_real_armor/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[26.3] Dochi Real Armor\\fabric\\src\\main\\resources\\assets\\dochi_real_armor\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[26.3] Dochi Real Armor\\jar-26.3\\dochi_real_armor-0.1.8-neoforge-26.3.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\[26.3] Dochi Real Armor\\neoforge\\build\\libs\\dochi_real_armor-0.1.8-neoforge-26.3.jar"
+    ],
+    "name": "dochi_real_armor-0.1.8-neoforge-26.3.jar",
+    "id": "dochi_real_armor",
+    "icon": "assets/dochi_real_armor/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[26.3] Dochi Real Armor\\neoforge\\src\\main\\resources\\assets\\dochi_real_armor\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "26.3"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\jar\\dochi_real_armor-0.1.8-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\fabric\\build\\libs\\dochi_real_armor-0.1.8-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_real_armor-0.1.8-fabric-1.21.1.jar",
+    "id": "dochi_real_armor",
+    "icon": "assets/dochi_real_armor/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\fabric\\src\\main\\resources\\assets\\dochi_real_armor\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\jar\\dochi_real_armor-0.1.8-forge-1.20.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\forge\\build\\libs\\dochi_real_armor-0.1.8-forge-1.20.1.jar"
+    ],
+    "name": "dochi_real_armor-0.1.8-forge-1.20.1.jar",
+    "id": "dochi_real_armor",
+    "icon": "assets/dochi_real_armor/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\forge\\src\\main\\resources\\assets\\dochi_real_armor\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\jar\\dochi_real_armor-0.1.8-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\neoforge\\build\\libs\\dochi_real_armor-0.1.8-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_real_armor-0.1.8-neoforge-1.21.1.jar",
+    "id": "dochi_real_armor",
+    "icon": "assets/dochi_real_armor/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi Real Armor\\neoforge\\src\\main\\resources\\assets\\dochi_real_armor\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\jar\\dochi_warfare-0.3.5-forge-1.20.1.jar",
+    "local": [],
+    "name": "dochi_warfare-0.3.5-forge-1.20.1.jar",
+    "id": "dochi_warfare",
+    "icon": "assets/dochi_warfare/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\[FORGE] Dochi`s Warfare\\src\\main\\resources\\assets\\dochi_warfare\\mod_icon.png",
+    "meta": "META-INF/mods.toml",
+    "loader": "forge",
+    "mc": "1.20.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\jar\\dochi_warfare-0.3.6-neoforge-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\[NEOFORGE] Dochi`s Warfare\\build\\libs\\dochi_warfare-0.3.6-neoforge-1.21.1.jar"
+    ],
+    "name": "dochi_warfare-0.3.6-neoforge-1.21.1.jar",
+    "id": "dochi_warfare",
+    "icon": "assets/dochi_warfare/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\[NEOFORGE] Dochi`s Warfare\\src\\main\\resources\\assets\\dochi_warfare\\mod_icon.png",
+    "meta": "META-INF/neoforge.mods.toml",
+    "loader": "neoforge",
+    "mc": "1.21.1"
+  },
+  {
+    "target": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\jar\\dochi_warfare-0.3.6-fabric-1.21.1.jar",
+    "local": [
+      "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\[FABRIC] Dochi`s Warfare\\build\\libs\\dochi_warfare-0.3.6-fabric-1.21.1.jar"
+    ],
+    "name": "dochi_warfare-0.3.6-fabric-1.21.1.jar",
+    "id": "dochi_warfare",
+    "icon": "assets/dochi_warfare/mod_icon.png",
+    "png": "C:\\Users\\hodu3\\Desktop\\[COMMON] Dochi`s Warfare\\[FABRIC] Dochi`s Warfare\\src\\main\\resources\\assets\\dochi_warfare\\mod_icon.png",
+    "meta": "fabric.mod.json",
+    "loader": "fabric",
+    "mc": "1.21.1"
+  }
+]

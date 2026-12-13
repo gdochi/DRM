@@ -1,0 +1,435 @@
+// One character = one pixel. Coordinates in a 32 x 32 canvas.
+const fs=require('fs'), z=require('zlib')
+const ids=["dochi_battleworks","dochi_mapicon_integration","dochi_minigames","dochi_npc","dochi_real_armor","dochi_warfare","dochi_warfare_vehicle","drm_spawn_control","dochi_cobblemon_editor","dochi_rpg_maker","dochi_rpg_maker_fabric","mwent"]
+const ink={
+ '#':'191421', k:'312333', m:'563443', b:'874937', c:'bb7046', t:'eaa567', f:'ffda97', w:'fff4d4', W:'ffffff',
+ S:'36374c', s:'565971', i:'8890a3', l:'bfcbd0', I:'e4f1ea',
+ R:'721d39',r:'bf2836',o:'f45026',a:'ff9328',y:'ffda46',Y:'fff795',
+ G:'194549',g:'23735c',e:'4ea24b',h:'9dd642',H:'dcfa77',
+ B:'213670',d:'2468ac',u:'21b4cb',v:'67f3ef',V:'cefff4',
+ P:'452069',p:'7234b6',q:'aa5cf1',j:'ed9bff',J:'ffdbff',
+ M:'89215e',n:'e5327f',N:'ff82ba',A:'4a4930',D:'828043',E:'bfc369'
+}
+let grid
+function clear(){grid=Array.from({length:32},()=>Array(32).fill('.'))}
+function dot(x,y,c){if(!grid[y]||x<0||x>=32||!ink[c])throw Error([x,y,c]);grid[y][x]=c}
+function rect(x,y,w,h,c){for(let j=y;j<y+h;j++)for(let i=x;i<x+w;i++)dot(i,j,c)}
+function art(x,y,str,map={},mirror=false){
+ str.trim().split('\n').forEach((line,j)=>[...line.trim()].forEach((c,i)=>{
+ if(c==='.')return
+ dot(x+i,y+j,map[c]||c)
+ if(mirror)dot(31-x-i,y+j,map[c]||c)
+ }))
+}
+function edge(){
+ const a=grid.map(r=>r.slice())
+ a.forEach((r,y)=>r.forEach((c,x)=>{if(c!=='.')for(const [i,j] of [[1,0],[-1,0],[0,1],[0,-1]])if(a[y+j]?.[x+i]==='.')dot(x+i,y+j,'#')}))
+}
+function int(n){let b=Buffer.alloc(4);b.writeUInt32BE(n);return b}
+function chunk(tag,data){const b=Buffer.concat([Buffer.from(tag),data]);return Buffer.concat([int(data.length),b,int(z.crc32(b))])}
+function png(path,w,h,at){
+ let b=Buffer.alloc(h*(w*4+1))
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+ let c=at(x,y)
+ if(c)b.writeUInt32BE(parseInt(c+'ff',16),y*(4*w+1)+1+x*4)
+ }
+ fs.writeFileSync(path,Buffer.concat([Buffer.from('89504e470d0a1a0a','hex'),chunk('IHDR',Buffer.concat([int(w),int(h),Buffer.from([8,6,0,0,0])])),chunk('IDAT',z.deflateSync(b)),chunk('IEND',Buffer.alloc(0))]))
+}
+let tiles=[]
+function save(i){tiles[i]=grid;png('_modIcon/'+ids[i]+'.png',32,32,(x,y)=>ink[grid[y][x]]);clear()}
+clear()
+// Hand-placed inventory sprites. Each letter is one native pixel.
+Object.assign(ink,{
+ '#':'211f23',k:'373036',m:'4c3430',b:'72503a',c:'9e7048',t:'bd9259',f:'e0c080',w:'f4e3b0',W:'fff7dc',
+ S:'343740',s:'535862',i:'81868a',l:'adb4b5',I:'dbe0dc',
+ A:'3a3c2c',D:'636640',E:'97995b',H:'bfbc75',
+ B:'243748',d:'355d77',u:'4b92a4',v:'79c6c4',V:'c3f5e7',
+ P:'362842',p:'604575',q:'9567a3',j:'c696c8',J:'f3d4de',
+ R:'50202a',r:'882e2c',o:'bd4930',a:'e48640',y:'f2bc55',Y:'ffea8e',
+ G:'233a31',g:'3e6347',e:'6d914f',h:'92ad67'
+})
+// Tempered boss helm
+art(3,3,`
+...........kk
+..........kIis
+...b.....kliis
+..bw.....sliis
+..bf....sIliis
+..bt...kliissS
+..bc..sIisiiss
+..bftklisssSsk
+..bfwtsisSSSSk
+...bwftssiiisk
+...mbccilIIIII
+....kkliisssis
+....kssS#k#Sss
+....kS#rooR#Ss
+....sS#RYyaR#s
+....sik##RrR#S
+...kliSk####Ss
+...klsSssSSSks
+...kis#kiisk#s
+...ksS#ksis#kS
+...kS#.kssS#.k
+...k#..kSsS#.k
+.......kSS#..#
+........##`,{},true)
+save(0)
+// Cloth map, trails and inked cross
+art(3,5,`
+......bb..........bb
+....bbwfbb......bbwfb
+..bbwwfHftbb..bbwwfHtb
+bbwwffffHfttbbwwfHhHftbb
+bwwfhEEHhHftcfwHhheHHfftb
+bwfHHhEhEHftcfHHhghhHEftb
+bwfHhEgEEhfccfHheeheEHftb
+bfHHhEeHHfftctHHhhHHfhftb
+bfHhEEHHffutctHhHHfffHftb
+bfHHEHHfvvdtctfffvvuffftb
+bfHHffvvuudtcvvvvuuffHftb
+bfffvvuufHftcduuffHHHHftb
+bfvuuffHhHftctffHHhHEHttb
+bfuffHhEEfttctfHheEEHhttb
+bfHHhEHHftttctHhheHhffttb
+bHHHffwwttctctHHhhfftttcb
+bfffwwttbbctctHhffttccbb
+bfwwttbb..bbctffttccbb
+bfttbb......bbttccbb
+bbbb..........bbbb`)
+art(15,8,`
+rr....ro
+ror..ror
+.roroor
+..rooR
+.ooroor
+oor..ror
+rr....rr`)
+art(9,13,`
+.........m
+......mm
+...m
+...m
+.....m
+......m
+.....m
+..mm`)
+save(1)
+// Amethyst die
+art(5,4,`
+..........PP
+........PPjjPP
+......PPjJJjjqPP
+....PPJJjqqqjjjqPP
+..PPJJjqPPppqjjjjqPP
+PPJJjjjpPPppqjjjjjjqPP
+PjjjJJjjqqqJJjjjjqpppP
+PqjjjjJJJJJjjjjqppqqpP
+PqqqjjjjJJjjjqppqqjqpP
+PqqqqqjjjjjqppqqqPPppP
+PqJPpqqqjjPpqqqqqPPppP
+PqPPqqqqqqPpqqqqqppppP
+PqqqqqqqqqPpqqJJpppppP
+PqqqqqqJPqPpqqPPpppppP
+PqJPpqqPPqPpqqpppppppP
+PqPPqqqqqqPpqJJppppppP
+PpqqqqqqqqPpqPPpppppPP
+.PPpqqqJPqPpqpppppPP
+...PPqqPPqPpppppPP
+.....PPqqqPpppPP
+.......PPqPpPP
+.........PPP`)
+save(2)
+// NPC dialogue, parchment and quill
+art(3,6,`
+...mmmmmmmmmmmmmmmmmm
+..btffffffftffffftfftb
+.bfwttttttttttttttttcb
+.bftbwwwwwwwwwwwwffcb
+..bbwwwwwwwwwwwwfftb
+...bfwwbccccccccfftb
+...bfwwwwwwwwwwffftb
+...bfwwbbbbbbwwffftb
+...bfwwwwwwwwwwffftb
+...bfwwbbbbbbbcffftb
+...bfwwwwwwwwwwffttb
+...bfwwbcbbbffffffcb
+...bfwwwwwwwffffftcb
+...bfwwbbbfffffftctb
+...bffffffffffffttcb
+..bbbbbbbbbbbbbbbttb
+.bfwfffffffffffftbcb
+.bftcttttttttttttbcb
+..bcccccccccccccbbb
+...mmmmmmmmmmmmm`)
+art(14,3,`
+.............GGG
+...........GgvvG
+..........GvVvuG
+.........GvVvuuG
+........GvVvuuG
+.......GvvvuuG
+.......GvvuGGuG
+......GvvuugugG
+.....GvvuugugG
+.....GvuuGugG
+....GvuuGugG
+....GuuGggG
+....GuGggG
+....gGggG
+...bwGGG
+...bt
+..bf
+..bc
+.bf
+.b
+m`)
+save(3)
+// Riveted plate
+art(3,5,`
+...kkk
+..kIlskk
+.kliliisk
+kIllssSli
+kllsSklIli
+kisSkliisli
+ksS#sIliissii
+kS#kliiisssli
+kk.kisSSSksli
+...ksssiskssi
+...kSliliskss
+....klilissSI
+....kisSSSksi
+....kSssiliss
+....ksiliisis
+....kssSSSSks
+...kbbtcccbbt
+...kmbbbmmmbf
+...ksSSSSSSks
+..kliiliiiSks
+..kisSSSSSksi
+..kSSsissskSs
+...kkSSSSSkkk
+.....kkkkk`,{},true)
+save(4)
+// Canvas helmet, side profile
+art(3,7,`
+..........AAAAAAA
+.......AAAEEEEDDDDAA
+.....AAHHEEEEDDDDDAAA
+....AEHEEEDDDDADDDDAAA
+...AEEEEDDDDADDDDDAAAAk
+...AEEDDDDDDDDDDAAAAAAk
+..AEEDDDDDADDDDAAADAAAk
+..AEDDDADDDDDDAAAAAAAAk
+..ADDDDDAADDDAAAkkkAAAk
+..ADADDDDAAAkkkkiikAAAk
+.AAAADAAkkkkbbbcbbkkkkkk
+.AkkkkkkbcccbbbmmAAAAAkkk
+.kcccccbbbbmmmAAAAAkkkkkkk
+.kbbbmmmAAADDAAAkkk
+.kmAAADDDDAAAkkkmb
+.kkDDDAAAAkksk..mb
+..kkkkkkkk..mb..mb
+............mb..mb
+............km..mb
+.............kiism
+..............kkk`)
+save(5)
+// Cast hub and deep tread
+art(4,4,`
+.........kkkkkkkk
+......kkkssSssSsskk
+.....ksissSssSssSSSk
+....kssSSSSSSSSSSSkkk
+...ksSSkkkkkkkkSSSkSkk
+..kssSkssiliisskkSkSSkk
+..ksSkilIIlliiiskkSkSSk
+.ksSkilissssssiiskSkSSk
+.ksSkilsSkkkksiliskkkkk
+.ksSkilSklllskisiskSSSk
+.ksSkisSlIiiskSsiskSSSk
+.kSSkisSlissskSsiskSSSk
+.kkSkisSisssskSsiskkkkk
+.kSSkissSkkkksSsiskSSSk
+.kSSkssisssssiisskSSSk
+.kSSSkssilliiisskSkkSk
+..kkSSkssiiiisskSSkSk
+..kSSSSkkkkkkkkSSkSSk
+...kkSSSSSSSSSSSkkSk
+.....kSSkSSkSSkkSkk
+......kkSSkSSkSSk
+........kkkkkkkk`,{k:"#",S:"s",s:"i",i:"l",l:"I"})
+art(13,13,`sisss
+iskis
+sk#ks
+iskis
+sssss`)
+save(6)
+// Spawner, dark prismarine lattice
+art(4,4,`
+..........BBgg
+........BBgguugg
+......BBguudddgugg
+....BBguudBBggddgugg
+..BBguudBBggduggddgugg
+BBguudBBggddBBduggddgugg
+BvudBBggddBBggddBduggdBB
+BduuggddBBggdduuggddBBdB
+BdBduuggddBBuuggddBBdBdB
+BdBBdBduugguugddBBdB#BdB
+BdB#dBBdBduuddBBdBdB#BdB
+BdB#dB#dBBddBBdB#BdBBBdB
+BdB#dB#dB#dd#BdB#BdddgBB
+BduggB#dB#dd#BdB#dgBBBdB
+BdBBduugB#dd#BduuggB#BdB
+BdB#dBBduudduuggBBdB#BdB
+BdB#dB#dBBddBBdB#BdB#BdB
+BdB#dB#dB#dd#BdB#BdBBggB
+BBguuB#dB#dd#BdBBggddBB
+..BBguuudBddBggddBB
+....BBguuuddugdBB
+......BBguuddBB
+........BBggBB
+..........BB`)
+art(10,14,`
+.....p..j
+...pq...qP
+...qjp.pqP
+..pqJqqjqP
+..qjJJJjqp
+.PqjJJjjqp
+..pqjjjqp
+...ppqqp`)
+save(7)
+// Editor field terminal
+art(6,3,`
+..kkkkkkkkkkkkkkkkk
+.koaoooooooooooooork
+koaaaorrrroorrrrorrk
+kouuorrYrggrrrrorrRk
+kouvorrrrrrrrrrrrRRk
+korrkkkkkkkkkkkkrrRk
+kokkIIIIIIIIIIlskrrk
+kokIliiiiiiiillskrRk
+kokIiBBBBBBBBBiskrRk
+kokIiBgggggggBiskrRk
+kokIiBghhhghgBiskrRk
+kokIiBgggggggBiskrRk
+kokIiBghghgggBiskrRk
+kokIiBgggggggBiskrRk
+kokIiBBBBBBBBBiskrRk
+kokIlllllllllliskrRk
+korkssssssssssskrrRk
+korRkkkkkkkkkkkrrrRk
+koorrrrrrrrrsSrrrrRk
+korruikrrrrrssrrrrRk
+korruukrrrssssSSrrRk
+korrrkrRrrSSssSSrrRk
+korrrrrrrrrrSSrrrrRk
+krrrrrrrrrrrrrrrrRRk
+.kRRRRRRRRRRRRRRRRk
+..kkkkkkkkkkkkkkkk`)
+save(8)
+// Leather-bound quest journal
+function book(map){
+art(3,3,`
+...............mmm
+.............mmfftb
+...........mmffttccb
+.........mmffccuuuddb
+.......mmfftcuuuuuddB
+.....mmfftcuvvvvuddBB
+...mmfftcuvvuudduddBBb
+..mfftcuvvuuuddduddBBb
+.mftcuuvvudddtdduudBBb
+.mtcuuvududdtftduddBBb
+.mcuuvuddddtywftdddBBb
+.mbduuddddtfwYyftddBBb
+.mbduudddtyYyrayftdBBb
+.mbdudddtyyarRryytdBBb
+.mbduddddyyrroyftddBBb
+.mbdudddddyoayftdudBBb
+.mbduddddddyYftduuBbtb
+.mbdudddddddttduBbtffb
+.mbdduuddddddduBbfwwfb
+.mbdduuuudddBBbtfwftcm
+.mbBdddduuBBbtffttcmmb
+.mbBddddBBbtffttcmbBBm
+.mbBBdBBbtffttcmbBmm
+.mccBBbtffttcmbBmm
+..mbbtffttcmbBmm
+...mbtttcmbBmm
+....mmcmbBmm
+......mmm`,map)
+}
+book({});save(9)
+book({u:'q',v:'j',d:'p',B:'P'});save(10)
+// Mwent, faction deck
+art(3,4,`
+....kkkkkkkkk
+..kklliiisSSSk
+kklliiSSSkkkSsk...kkk
+kiiiSSkkkffftkkkkkttck
+ksSSkkfffwwwffffftttck
+kkkffwwttttttttttcccbk
+.kbfwtcccccccccccccbbk
+.kbfwcbSSSSSSSSSSSbbbk
+.kbfwcSkkkkkkkkkSSbbbk
+..kfwcSkkyykkkkkSSbbbk
+..kfwcSkkyaakkkkSSbbbk
+..kfwcSkkkrrkkkkSSbbbk
+..kfwcSkkroorkkkSSbbbk
+...fwcSkroaarRkkSSbbbk
+...fwcSroayyorRkSSbbbk
+...fwcSkroaorRkkSSbbbk
+...fwcSkkrooRkkkSSbbbk
+...fwcSkkkrRkkkkSSbbbk
+...fwcSkkkkkkaykSSbbbk
+...fwcSkkkkkkyykSSbbbk
+...fwcSSSSSSSSSSSSbbbk
+...fwtccccccccccccccbk
+...fttttttttttttttttck
+...bbbbbbbbbbbbbbbbbbk`)
+art(2,6,`..iiii
+ilisss
+isSkkk
+isSkss
+.isSkk
+.isSkk
+.isSkk
+..isSk
+..isSk
+..isSk
+...isS
+...isS
+...isS
+....is
+....is
+....is
+.....i`)
+art(24,8,`..sll
+.slii
+sliss
+lisss
+isss
+isss
+isss
+iss
+iss
+iss
+is
+is
+is
+i
+i`)
+save(11)
+
+for(const scale of [1,5]){
+png('build/icons-'+scale+'.png',160*scale,120*scale,(x,y)=>{
+ x=Math.floor(x/scale);y=Math.floor(y/scale)
+ let tile=tiles[Math.floor(y/40)*4+Math.floor(x/40)]
+ return ink[tile[y%40-4]?.[x%40-4]]||'292932'
+})
+}
+
