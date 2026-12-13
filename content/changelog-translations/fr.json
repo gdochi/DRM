@@ -1,4 +1,10 @@
 {
+  "Added an icon for the mod list.": "Ajout d’une icône pour la liste des mods.",
+  "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "Pour chaque manche du dresseur, choisissez le niveau de connaissance de l’IA parmi les modes réaliste, par défaut et omniscient.",
+  "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "Huit thèmes de textures, dont le style Cobblemon, ont été ajoutés aux paramètres de l’éditeur et à GUI Maker. La liste déroulante des paramètres des mods propose désormais 12 thèmes.",
+  "Renamed Battle Knowledge to Damage precision to clarify how it affects damage estimates.": "« Connaissance du combat » devient « Précision des dégâts » pour clarifier son effet sur l’estimation des dégâts.",
+  "Improved Battle Strategy controls with centered numbers and underlined dropdowns.": "Dans la stratégie de combat, les nombres sont désormais centrés et les listes déroulantes soulignées.",
+  "Improved translations in 10 languages for battle settings, Pokémon hand-ins, Cobblephone, Cobblebike, and the bundled editors.": "Les traductions des paramètres de combat, de la remise de Pokémon, de Cobblephone, de Cobblebike et des éditeurs intégrés ont été améliorées dans 10 langues.",
   "Added": "Ajouts",
   "Dialogue Editor for dialogue sets, nodes, routes, choices, conditions, and actions.": "Éditeur de dialogue pour les ensembles, nœuds, routes, choix, conditions et actions.",
   "GUI Maker for dialogue, shop, currency HUD, and RPG layout JSON editing.": "Créateur d'interface pour les dialogues, boutiques, HUD de monnaie et édition JSON des layouts RPG.",

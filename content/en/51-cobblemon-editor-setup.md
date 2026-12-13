@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Setup
 section: setup
 status: Draft
-version: Fabric / NeoForge 0.3.3
+version: Fabric / NeoForge 0.3.4
 audience: Server operators and first-time creators
 tags:
   - setup
@@ -15,7 +15,7 @@ tags:
   - npc
 ---
 
-## Install and open standalone DCE 0.3.3
+## Install and open standalone DCE 0.3.4
 
 Install **DCE** and **Cobblemon** for the same loader on **Minecraft 1.21.1 / Java 21**. On Fabric, install the required Fabric API and use Mod Menu to open settings. On NeoForge, use the built-in Mods list. In multiplayer, match loader and mod files on the server and clients.
 
@@ -23,7 +23,7 @@ In Creative or as an operator, run `/dce` or use **DCE Core** (`dochi_cobblemon_
 
 To edit a built-in Cobblemon trainer, right-click it with DCE Core or use `/dce editor <target>`. DRM Core also works when installed. Use **Apply** on the toolbar to update the trainer, then test its party and rules. The exercise below uses DRM with DNPC.
 
-**After updating to 0.3.3**, open existing spawners and check their target and method. Get Cobblebike kits and the installer from the Creative tab, and open the editor from `/dce` to tune riding performance.
+**After updating to 0.3.4**, existing trainers keep the Default AI Knowledge mode. To change the theme for the editor and GUI Maker, choose one of 12 options in the Mods Config dropdown.
 
 [Spawn NPCs and Pokémon with DCE Spawner](#drm-cobblemon-editor/cobblemon-dce-spawner) · [Ride, place and tune Cobblebikes](#drm-cobblemon-editor/cobblemon-cobblebike)
 

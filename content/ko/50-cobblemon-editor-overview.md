@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: 개요
 section: overview
 status: Draft
-version: Fabric / NeoForge 0.3.3
+version: Fabric / NeoForge 0.3.4
 audience: 코블몬 NPC와 관련 런타임을 제작하는 사용자
 tags:
   - cobblemon
@@ -19,7 +19,7 @@ tags:
 
 운영자 또는 크리에이티브에서 `/dce`를 실행하거나 크리에이티브 탭의 **DCE Core**(`dochi_cobblemon_editor:dce_core`)를 사용합니다. DCE에는 전용 코어가 들어 있습니다. 기존 DRM 스포너·아이템과 DRM을 통한 DNPC 연결에는 해당 모드를 함께 설치합니다.
 
-0.3.3은 코블바이크 15종, DCE 스포너의 DNPC 템플릿과 포켓몬 일반 소환, 트레이너의 DRM 퀘스트 완료 보상과 자막형 대화 레이아웃을 추가했습니다.
+0.3.4에서는 트레이너의 라운드마다 AI가 상대 정보를 얼마나 알 수 있는지 정할 수 있습니다. 편집기 설정과 GUI Maker에는 코블몬풍을 비롯한 텍스처 테마 8종이 추가됐습니다.
 
 - [최신 설치 안내](#drm-cobblemon-editor/cobblemon-editor-setup)
 - [DCE 스포너로 NPC·포켓몬 소환과 풀숲 조우 만들기](#drm-cobblemon-editor/cobblemon-dce-spawner)

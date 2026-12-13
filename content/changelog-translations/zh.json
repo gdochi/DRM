@@ -1,4 +1,10 @@
 {
+  "Added an icon for the mod list.": "为模组列表添加了图标。",
+  "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "训练家的每个回合都可单独选择 AI 认知模式（拟真、默认或全知）。",
+  "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "编辑器设置和 GUI Maker 新增了包括 Cobblemon 风格在内的 8 款材质主题。模组设置的下拉菜单中共有 12 款可选。",
+  "Renamed Battle Knowledge to Damage precision to clarify how it affects damage estimates.": "将“对战知识”改名为“伤害预测精度”，明确该数值对伤害估算的影响。",
+  "Improved Battle Strategy controls with centered numbers and underlined dropdowns.": "对战策略中的数字现已居中，下拉菜单也加上了下划线。",
+  "Improved translations in 10 languages for battle settings, Pokémon hand-ins, Cobblephone, Cobblebike, and the bundled editors.": "优化了对战设置、宝可梦提交、Cobblephone、Cobblebike 和内置编辑器的 10 种语言翻译。",
   "Added": "新增",
   "Dialogue Editor for dialogue sets, nodes, routes, choices, conditions, and actions.": "对话编辑器用于编辑对话集、节点、路线、选项、条件和动作。",
   "GUI Maker for dialogue, shop, currency HUD, and RPG layout JSON editing.": "GUI 制作器用于对话树、商店、货币界面和 RPG 布局的 JSON 编辑。",

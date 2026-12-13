@@ -1,0 +1,19 @@
+{
+  "product": "drm-cobblemon-editor",
+  "version": "0.3.4",
+  "projectId": 1614833,
+  "source": "author",
+  "publishedAt": "2026-12-13T07:58:22.000Z",
+  "environments": [
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## Dochi's Cobblemon Editor\r\n### 0.3.4 Change Log\r\n#### Global\r\n##### Added\r\n* Added an icon for the mod list.\r\n* Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.\r\n* Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.\r\n##### Changed\r\n* Renamed Battle Knowledge to Damage precision to clarify how it affects damage estimates.\r\n##### Improved\r\n* Improved Battle Strategy controls with centered numbers and underlined dropdowns.\r\n* Improved translations in 10 languages for battle settings, Pokémon hand-ins, Cobblephone, Cobblebike, and the bundled editors.",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added an icon for the mod list.</li>\n<li>Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.</li>\n<li>Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Renamed Battle Knowledge to Damage precision to clarify how it affects damage estimates.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved Battle Strategy controls with centered numbers and underlined dropdowns.</li>\n<li>Improved translations in 10 languages for battle settings, Pokémon hand-ins, Cobblephone, Cobblebike, and the bundled editors.</li>\n</ul>"
+}

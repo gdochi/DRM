@@ -7,7 +7,7 @@ product: drm-cobblemon-editor
 category: Getting Started
 section: trainer
 status: Stable
-version: Fabric / NeoForge 0.3.2
+version: Fabric / NeoForge 0.3.4
 audience: Creators / Operators
 ---
 
@@ -30,6 +30,16 @@ Select a round in **Battle Config → Rounds**, then click the value beside **AI
 DRM Strategy works without RCT. RCT absence or call errors are handled at the addon boundary; they do not make RCT a required dependency. DRM's round item bag and gimmick plan apply to DRM Strategy.
 
 Start with a preset, then change one AI value or strategy at a time and compare using the same party and battle rules. Move selection, switching, and item timing also depend on the current battle state.
+
+## AI Knowledge by round
+
+Select a round, then open **Battle Strategy → AI → AI Knowledge**. Existing trainers keep **Default**.
+
+- **Realistic** predicts moves from the opponent’s types and previously used moves. It considers abilities and held items only after they are revealed.
+- **Default** predicts moves from types and considers recent moves when **Damage precision** is 25 or higher. It knows abilities and held items from the start.
+- **Omniscient** knows every opposing move, ability and held item from the start.
+
+The former **Battle Knowledge** value is now **Damage precision**. It controls how accurately the AI estimates damage.
 
 ## Random Party
 
