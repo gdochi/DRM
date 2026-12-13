@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: Annexes
 section: editor
 status: Guide
-version: 0.1.6
+version: 0.1.8
 audience: Créateurs PNJ
 translationSource: en
 translationMethod: assisted
@@ -70,6 +70,14 @@ Le PNJ se dirige vers le véhicule. Tentatives par défaut à 600 ticks, réglab
 Les véhicules SuperbWarfare compatibles sur les anciennes cibles acceptent les sièges 0–63. Le sélecteur ordinaire de 26.3 utilise les véhicules vanilla sans sauter un siège précédent ; les véhicules DW/DWE ne sont pas disponibles en 26.3. Dans les environnements Create compatibles, **Create seat** s'affecte séparément comme bloc.
 
 Le démontage attend que le véhicule s'arrête et qu'une sortie sûre soit disponible. Configurez la conduite, les patrouilles et les armes dans DWE ou dans les paramètres du véhicule.
+
+## Faire embarquer un passager
+
+DNPC 0.1.8 prend en charge Small Ships uniquement sur Forge 1.20.1 et Fabric ou NeoForge 1.21.1. Installez une version compatible et amenez le PNJ au quai. Dans Day Cycle, cliquez sur le nom du navire ou la loupe pour chercher dans un rayon de 32 blocs autour du PNJ.
+
+![En cas d’homonymie, comparez les UUID et la distance en bas à gauche. Appliquez le choix puis enregistrez le planning.](assets/media/guides/dec-20261213/ship-0.png "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. En cas d’homonymie, comparez les UUID et la distance en bas à gauche. Appliquez le choix puis enregistrez le planning.")
+
+![Le PNJ rejoint une place passager libre au début du créneau. S’il reste à bord à la fin, arrêtez le navire et dégagez un espace sûr sur le quai.](assets/media/guides/dec-20261213/ship.mp4 "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. Le PNJ rejoint une place passager libre au début du créneau. S’il reste à bord à la fin, arrêtez le navire et dégagez un espace sûr sur le quai.")
 
 ## Plannings de tâches Create
 

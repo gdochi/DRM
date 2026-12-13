@@ -13,7 +13,7 @@ audience: Creators / server operators
 
 ## Legacy MWENT
 
-This guide covers the tables and settings from older versions of Minigames. **MWENT** is a standalone card game mod. The edition bundled with older versions of Minigames is called **Legacy MWENT**. Starting with the next Minigames release, MWENT will be available as a separate mod. [MWENT](#mwent/start)
+Minigames 0.1.8 no longer includes MWENT. Install standalone MWENT for card battles and packs. The older bundled edition is Legacy MWENT. [MWENT](#mwent/start)
 
 ![MWENT selected in the Minigames editor, with practice AI, deck policy and battlefield theme under Rules.](assets/media/guides/minigames-015-neo1211/minigames-mwent.png "Creator screen from Minigames 0.1.5 / NeoForge 1.21.1. Use the gameplay guide below to learn to play, or the dedicated authoring guide to configure opponents and rules.")
 

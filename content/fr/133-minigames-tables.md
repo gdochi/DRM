@@ -7,7 +7,7 @@ product: dochi-minigames
 category: Tables de mini-jeux
 section: setup
 status: Guide
-version: 0.1.6
+version: 0.1.8
 audience: Créateurs / opérateurs de serveur
 translationSource: en
 translationMethod: assisted
@@ -31,9 +31,9 @@ Le Creative **Minigame Table** permet aux créateurs de changer de type de jeu e
 
 Modifiez et enregistrez les règles en `/minigame editor`. Plusieurs tables peuvent partager une partie sauvegardée. Une table spécifique au jeu ne peut pas exécuter un type de jeu différent.
 
-## MWENT Correspondance et observation
+## Jouer et assister à une partie de MWENT
 
-MWENT tables offrent des matchs de joueurs, des matchs d'IA et des spectacles. Les administrateurs sélectionnent les paramètres de correspondance AI dans le menu de la table; chaque table a sa propre sélection.
+Sur la table autonome, affrontez un joueur ou l’IA ou regardez une partie en cours. [MWENT](#mwent/start)
 
 Les matchs des joueurs sont gratuits. Les profils de jeu payants sont pour les matchs d'IA. Laissez les participants partir avant de changer les paramètres d'une table occupée.
 

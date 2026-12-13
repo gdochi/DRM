@@ -7,7 +7,7 @@ product: dochi-warfare
 category: World Tools
 section: tools
 status: Draft
-version: 0.3.4
+version: Forge 0.3.5 / Fabric & NeoForge 0.3.6
 audience: Server operators and map makers
 tags:
   - server
@@ -27,6 +27,14 @@ A server policy can block a feature enabled on an individual NPC. Open **Minecra
 4. Return to the NPC's individual Cover, Senses or other settings and configure its conditions.
 
 **Basic combat preset** restricts the extended AI features together. **Allow all features** removes those global locks. These buttons do not overwrite every NPC's detailed behavior with identical values. Check the current policy before selecting a preset.
+
+## Check hiring limits and NPC settings
+
+In DW server settings, `mercenary.maxPerPlayer` limits hires per player. The default is 5 and the range is 0–32. Zero blocks new hires and retains existing contracts. Checked in 0.3.5 on Forge 1.20.1 and 0.3.6 on Fabric and NeoForge 1.21.1.
+
+![Scroll down Overview in the NPC editor to inspect each section.](assets/media/guides/dec-20261213/policy.mp4 "Screenshot sequence · DW 0.3.4 / Forge 1.20.1 · EN. Scroll down Overview in the NPC editor to inspect each section.")
+
+![Status and Policy describes the selected NPC. Change the hiring limit in server settings.](assets/media/guides/dec-20261213/policy-0.png "DW 0.3.4 / Forge 1.20.1 · EN. Status and Policy describes the selected NPC. Change the hiring limit in server settings.")
 
 ## Features that depend on each other
 

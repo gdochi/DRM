@@ -7,7 +7,7 @@ product: dochi-minigames
 category: Autoria
 section: rules
 status: Guia de uso
-version: 0.1.6
+version: 0.1.8
 audience: Criadores de jogos
 translationSource: en
 translationMethod: assisted
@@ -75,8 +75,8 @@ Depois de salvar, verifique o teste gratuito do editor e o fluxo real de confirm
 | --- | --- |
 | Whack-a-criatura | Atingir alvos emergentes, evitar armadilhas; configurar modelos e tempo. |
 | Tempo | Pare dentro da zona de sucesso; configure rodadas, velocidade e janelas encolhendo. |
-| Alto-baixo | Preveja o próximo cartão ou descontar uma série. Laços tentar novamente; palpites errados / tempo limite perdem a pontuação acumulada. |
+| Alto-baixo | Configure empates e sequências. Com 25%, o segundo acerto soma 25% e o terceiro, 50%. |
 | Galeria de Tiros | Mire em alvos de tamanhos diferentes e evite armadilhas explosivas; configure modelos de armas, munição, recarga, intervalo de fogo e pontuações. |
-| MWENT | Facções, líderes, baralhos e estratégia redonda; veja [MWENT](#mwent/start). |
+| MWENT | O Minigames 0.1.8 não inclui mais o MWENT. Instale o MWENT separadamente para partidas e pacotes de cartas. A edição integrada anterior é o MWENT legado. [MWENT](#mwent/start) |
 
 Sem DRM, use livre ou item entrada e item recompensas. DRM moedas / condições e outras recompensas integradas exigem seus fornecedores.

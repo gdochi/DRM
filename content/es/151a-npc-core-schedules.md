@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: Horarios
 section: editor
 status: Guía
-version: 0.1.6
+version: 0.1.8
 audience: Creadores de NPC
 translationSource: en
 translationMethod: assisted
@@ -70,6 +70,14 @@ El PNJ camina hacia el vehículo. Intentos predeterminados a 600 ticks, ajustabl
 Los vehículos SuperbWarfare compatibles en destinos antiguos admiten asientos 0–63. El selector común de 26.3 usa vehículos vanilla y no omite un asiento anterior; los vehículos DW/DWE no están disponibles en 26.3. En entornos Create compatibles, **Create seat** se asigna aparte como bloque.
 
 El desmontaje espera hasta que el vehículo se detenga y haya una salida segura disponible. Configure la conducción, las patrullas y las armas en DWE o en la configuración del vehículo.
+
+## Asignar un pasajero a un barco
+
+DNPC 0.1.8 admite Small Ships solo en Forge 1.20.1 y Fabric o NeoForge 1.21.1. Instala una versión compatible y lleva al NPC al muelle. En Day Cycle, pulsa el nombre del barco o la lupa para buscar en un radio de 32 bloques del NPC.
+
+![Si coinciden los nombres, compara los UUID y la distancia abajo a la izquierda. Aplica la selección y guarda el horario.](assets/media/guides/dec-20261213/ship-0.png "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. Si coinciden los nombres, compara los UUID y la distancia abajo a la izquierda. Aplica la selección y guarda el horario.")
+
+![Al empezar el turno, el NPC ocupa un asiento libre. Si no baja al terminar, detén el barco y deja espacio seguro en el muelle.](assets/media/guides/dec-20261213/ship.mp4 "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. Al empezar el turno, el NPC ocupa un asiento libre. Si no baja al terminar, detén el barco y deja espacio seguro en el muelle.")
 
 ## Horarios de trabajos Create
 

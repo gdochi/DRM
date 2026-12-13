@@ -1,0 +1,62 @@
+{
+  "locale": "en_us",
+  "gameTests": {
+    "dochi_npc_core-0.1.8-forge-1.20.1.jar": {
+      "originalSha256": "7e552226328b354b58310486e1e55ce362f2e2e3e5e687fb7ef29f94c847afd4",
+      "testedSha256": "c8b4ae9e763b0f63e27899c8c7bce525fdb1845506cdefe5b22f5ae18fac4f5a",
+      "result": "PASS frames=205 serverBoard=6070 serverLand=6199 clientWalk=true clientMount=true clientLand=true saved=true"
+    },
+    "mwent-0.1.1-fabric-26.3.jar": {
+      "originalSha256": "2795ebfc30390c476a7217724455b95368cd9ceb422f19b46f468f4a24054818",
+      "testedSha256": "685faab20cacc057a8fd7ff9741ad970a90b6227ff2243e5d88e3d306dfdbc02",
+      "result": [
+        "sealed to burst",
+        "early unlock blocked",
+        "four revealed, center click accepted",
+        "selection blocked during flip",
+        "three candidates, middle selected",
+        "local result packet, five rewards",
+        "skip to reveal",
+        "reveal all followed by unlock",
+        "resumed pack unlocked",
+        "PASS frames 170 pending 0"
+      ]
+    }
+  },
+  "media": {
+    "arcade-1.png": "1cdbc3c2cb1b67677e2004b7c71119672a0f597ad6c5edd5578fc494fc73d692",
+    "arcade-4.png": "44cb2327f2f8ffa9be2b3dac43ebfb17112d9d0919bc7620bbdb0613e0a5ae42",
+    "arcade.mp4": "b8239592761bc6d6aace1fce3c362c4028dba50b806c23eb37ba0bbb3b7a22c4",
+    "arcade.png": "6c4ff2cd1f5094e4027d78b099aa149535b7f95f11d1d14088c82ec0c3392013",
+    "arcade.webm": "df9de607fc49299ed2a74adb00b81b9d294865d78661801dd37a70dbd8bb0b75",
+    "crew-2.png": "5ebed91a2ca7543d818d1f77fafdc2253e1f48098f1b2aeced1d7cc253c06854",
+    "crew.mp4": "fc5fcaba4edb7be4b0115588596528595c57d578735ba54efb83e7cd711e4276",
+    "crew.png": "66cdfc9732b89e5d1924f7c8e1009455c36404955cfd1369dc3648dd6dfad7cc",
+    "crew.webm": "37d3b34066364bc20ed546a9ef5c566a39465cf830763902cca4cf8e9ec9de71",
+    "diagnose-2.png": "c9c8ebdee33a9fdd5de52fbe8e4a14c28ff57f269e53ec238575a99f022d6d05",
+    "diagnose.mp4": "54fc069657766828bdd6d7ba77c8187a10fb2b467ac98d04cbd03207628dc7e0",
+    "diagnose.png": "a034c0ee25604dc02d36dd92d1c1305ab18e872abe9dc705c30ee4d5b4ba8e31",
+    "diagnose.webm": "054f1709fa2e84082f317608d6a0624d1ff1f0f1cafba3659f8f7d892fdb3308",
+    "pack-0.png": "c2b6cbd947e582b17014639281469b5c1fe6f6ef879e60ee8b4bd3b2f2fa99d5",
+    "pack.mp4": "02ee1d4048e4922246675c8d65bd5ce85400a3e2a1c213ef774cee73f6a33fdc",
+    "pack.png": "8b1a752c24afe5d6610ece8378fed05371588cf71189b07b64d621c0624559af",
+    "pack.webm": "8f55687c3f577b97b2a915757b0280bcd2500f98bf7fbb7bb66c13d4e8336599",
+    "policy-0.png": "88737f5124ca8fd8f31ab40896f137fd8ada3d06e19a14ef53f732e947d575cd",
+    "policy.mp4": "b724e0e3f1b56652595537e9cc9ce328c5840664cac74fa2885f6c2581d87382",
+    "policy.png": "88737f5124ca8fd8f31ab40896f137fd8ada3d06e19a14ef53f732e947d575cd",
+    "policy.webm": "3fe97669fb31ad78dfdd967e54feb9a6b068c8106013843b8704ec4a384825e5",
+    "review-2.png": "a0f55da1bcd64d418e948f5dba5171ddd212bf52e67f923dc6e7129b6bf77302",
+    "review.mp4": "0753e6e6ee510cd1d97b185b5666f754c2764ded147c60fbe880fe45dd9aa07e",
+    "review.png": "16b5a2733400c5957aa6e133c4e95b763349d06210ce509c204440415804c8a6",
+    "review.webm": "73160f72c2d4556ca095a783a72b0287ddf626e57a9251f6e4d8df2225d7c987",
+    "ship-0.png": "a3b3c05fc5cd9f1011c742a56ecdf962e94314da71d6a378a36bafbb6a59a05c",
+    "ship.mp4": "e92e8a2a7591b5c017b9be4c64ea5c30f005c5b37d42ecfd24e9bed30d38f48d",
+    "ship.png": "23d933f726b134d1e1367a016d0453700364c5249a727aa53b96cef982523f0c",
+    "ship.webm": "89fa3311f6127f9646e6aac274f9a139d845d024b46324cf8da822666ee9a27e"
+  },
+  "browser": {
+    "views": 90,
+    "playback": 9,
+    "errors": []
+  }
+}

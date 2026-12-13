@@ -7,13 +7,13 @@ product: dochi-minigames
 category: Démarrage
 section: setup
 status: Guide d'utilisation
-version: 0.1.6
+version: 0.1.8
 audience: Créateurs / opérateurs de serveur
 translationSource: en
 translationMethod: assisted
 ---
 
-> **MWENT** est un mod de jeu de cartes autonome. L’édition incluse dans les anciennes versions de Minigames s’appelle **MWENT historique**. À partir de la prochaine version de Minigames, MWENT sera disponible sous forme de mod séparé. [MWENT historique](#dochi-minigames/minigames-mwent) · [MWENT](#mwent/start)
+> Minigames 0.1.8 ne contient plus MWENT. Installez MWENT séparément pour les parties de cartes et les paquets. L’ancienne édition intégrée est MWENT historique. [MWENT historique](#dochi-minigames/minigames-mwent) · [MWENT](#mwent/start)
 
 ## Jouer un tour en premier
 
@@ -36,9 +36,21 @@ Ces écrans anglais sont de **Minigames 0.1.5 / NeoForge 1.21.1**. Choisissez un
 
 ## Jeux disponibles
 
-Choisissez Monty Hall, slots, memory, whack, timing, high-low, shooting ou le jeu de cartes **MWENT historique**. Utilisation [règles du jeu](#dochi-minigames/minigames-rules-rewards) pour définir le jeu et les récompenses. MWENT a son propre [Guide de démarrage](#dochi-minigames/minigames-mwent).
+Choisissez Monty Hall, les machines à sous, la mémoire, le jeu de la taupe, le défi de rythme, le jeu du plus ou moins, le stand de tir, la roulette à objets, Snake, Toy Russian Roulette, Claw Machine ou Mob Chain.
 
-**0.1.6 ajoute [Item Roulette](#dochi-minigames/minigames-roulette)** aux jeux existants, avec ses propres prix et cotes.
+[Règles](#dochi-minigames/minigames-rules-rewards) · [Roulette à objets](#dochi-minigames/minigames-roulette)
+
+## Configurer la machine à pince et Mob Chain
+
+Dans l’éditeur 0.1.8, choisissez Claw Machine. Chargez jusqu’à 60 lots sur une couche ou 105 sur deux. Si seuls deux lots de poids 3 et 1 restent disponibles, leurs chances de chargement sont de 75 % et 25 %. Réglez les quantités remises dans Rewards.
+
+![L’éditeur montre les règles, lots et matériaux de la machine puis les règles et têtes de Mob Chain.](assets/media/guides/dec-20261213/arcade.mp4 "Suite de captures · Minigames 0.1.8 / Fabric 26.3 · EN. L’éditeur montre les règles, lots et matériaux de la machine puis les règles et têtes de Mob Chain.")
+
+![Une limite de 0 signifie illimité. Le chargement s’arrête si tous les lots atteignent leur limite.](assets/media/guides/dec-20261213/arcade-1.png "Minigames 0.1.8 / Fabric 26.3 · EN. Une limite de 0 signifie illimité. Le chargement s’arrête si tous les lots atteignent leur limite.")
+
+![Mob Chain distingue les têtes par numéro même si leur icône est identique. Effacer quatre têtes à 10 points au deuxième enchaînement rapporte 4 × 10 × 2 = 80 points.](assets/media/guides/dec-20261213/arcade-4.png "Minigames 0.1.8 / Fabric 26.3 · EN. Mob Chain distingue les têtes par numéro même si leur icône est identique. Effacer quatre têtes à 10 points au deuxième enchaînement rapporte 4 × 10 × 2 = 80 points.")
+
+Dans Snake, réglez l’intervalle sur 0 pour désactiver la nourriture spéciale ou sur 3 pour la faire apparaître tous les trois repas. Dans Timing Challenge, une largeur de 0 désactive la zone parfaite.
 
 ## Faites-en votre jeu
 
@@ -64,4 +76,4 @@ Pour l'accès uniquement aux dialogues, utilisez une action de choix **Go Miniga
 | 1.21.1 | Fabric / NeoForge | 21 |
 | 26.3 | Fabric / NeoForge | 25 |
 
-Ce guide suit 0.1.6. Les captures d'écran antérieures 0.1.5 conservent leurs légendes de version. Correspond aux versions / chargeurs sur le serveur et les clients; Fabric a également besoin Fabric API. DRM l'argent ou les récompenses Cobblemon ont besoin de leurs mods respectifs.
+Ce guide suit 0.1.8. Les captures d'écran antérieures 0.1.5 conservent leurs légendes de version. Correspond aux versions / chargeurs sur le serveur et les clients; Fabric a également besoin Fabric API. DRM l'argent ou les récompenses Cobblemon ont besoin de leurs mods respectifs.

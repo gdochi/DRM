@@ -44,7 +44,7 @@ def allowed(lib):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--run", required=True, help="Unique run name; an existing world is never overwritten")
-    parser.add_argument("--locale", choices=["en_us", "ko_kr"], default="en_us")
+    parser.add_argument("--locale", choices=["en_us"], default="en_us")
     parser.add_argument("--width",type=int,default=1920)
     parser.add_argument("--height",type=int,default=1080)
     parser.add_argument("--actor", choices=["dnpc", "customnpcs"], default="dnpc", help="Owned actor for this pre-26.3 capture runtime")

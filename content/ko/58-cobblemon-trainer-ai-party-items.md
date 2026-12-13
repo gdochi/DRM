@@ -48,6 +48,14 @@ RCT API가 없거나 호출할 수 없으면 서버는 안전한 AI로 대체하
 
 기존 **배틀 지식** 수치는 **피해 예측 정밀도**로 이름이 바뀌었습니다. 상대가 기술을 한 번도 쓰지 않은 상태에서 모든 기술을 파악하게 하려면 전지적을 선택하세요.
 
+## AI가 교체한 이유 확인하기
+
+DRM 트레이너전 전에 `/dce debug on`을 입력하고 한 판을 끝낸 뒤 `/dce debug`로 판단 기록을 엽니다. 일반 플레이어는 경기 종료 후에 볼 수 있습니다. 완료한 전투마다 클라이언트의 `dce/debug/`에 JSON이 남습니다. 기록을 멈추려면 `/dce debug off`를 입력하세요.
+
+![3턴의 교체 후보를 선택하고 Scores를 여세요. 받는 피해는 남은 HP, 주는 피해는 최대 HP 기준의 추정치입니다.](assets/media/guides/dec-20261213/review.mp4 "화면 순서 · DCE 0.3.4 / Fabric 1.21.1 · EN. 3턴의 교체 후보를 선택하고 Scores를 여세요. 받는 피해는 남은 HP, 주는 피해는 최대 HP 기준의 추정치입니다.")
+
+![Tatsugiri와 Hydrapple이 10155점으로 공동 1위입니다. Margin 0.0은 동점이고, 파란색은 살펴보는 후보입니다. 실제 선택은 Final action에서 확인하세요.](assets/media/guides/dec-20261213/review-2.png "DCE 0.3.4 / Fabric 1.21.1 · EN. Tatsugiri와 Hydrapple이 10155점으로 공동 1위입니다. Margin 0.0은 동점이고, 파란색은 살펴보는 후보입니다. 실제 선택은 Final action에서 확인하세요.")
+
 ## DRM Strategy 설정
 
 0.1.6의 DRM AI는 몇 단계짜리 성향 선택 대신 다음 여섯 값을 각각 0–100으로 조절합니다.

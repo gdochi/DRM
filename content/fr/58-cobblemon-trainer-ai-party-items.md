@@ -43,6 +43,14 @@ Sélectionnez une manche, puis ouvrez **Battle Strategy → AI → AI Knowledge*
 
 L’ancien paramètre **Battle Knowledge** s’appelle désormais **Damage precision**. Il détermine la précision avec laquelle l’IA estime les dégâts.
 
+## Comprendre un changement de l’IA
+
+Saisissez `/dce debug on` avant un combat de dresseur DRM. Ouvrez `/dce debug` après le combat. Les joueurs sans droits d’opérateur doivent attendre la fin. Chaque combat terminé produit un fichier JSON dans `dce/debug/` sur le client. Arrêtez l’enregistrement avec `/dce debug off`.
+
+![Choisissez un remplaçant au tour 3 et ouvrez Scores. Les dégâts reçus sont estimés selon les PV restants, les dégâts infligés selon les PV maximum.](assets/media/guides/dec-20261213/review.mp4 "Suite de captures · DCE 0.3.4 / Fabric 1.21.1 · EN. Choisissez un remplaçant au tour 3 et ouvrez Scores. Les dégâts reçus sont estimés selon les PV restants, les dégâts infligés selon les PV maximum.")
+
+![Tatsugiri et Hydrapple sont à égalité avec 10155 points, d’où Margin 0.0. Le bleu indique le candidat consulté. Lisez Final action pour connaître le choix réel.](assets/media/guides/dec-20261213/review-2.png "DCE 0.3.4 / Fabric 1.21.1 · EN. Tatsugiri et Hydrapple sont à égalité avec 10155 points, d’où Margin 0.0. Le bleu indique le candidat consulté. Lisez Final action pour connaître le choix réel.")
+
 ## Équipe aléatoire
 
 ![Bases d'équipe aléatoires, générer et appliquer.](assets/media/guides/cobble-029-neo1211/cobble-party-generator.png "Ouvrir l'équipe Pokémon → Générer l'équipe. Définissez la taille, les niveaux et les filtres, générez un aperçu, puis appliquez-le à l'équipe en cours.")

@@ -45,6 +45,14 @@ In DWE 0.3.5, [choose individual weapons on Vehicle Support steps](#dochi-warfar
 
 Turn off vehicle AI before driving it yourself. Available weapons depend on what that vehicle actually has.
 
+## From vehicle overview to seat map
+
+In the 0.3.5 vehicle editor, check the vehicle and AI state in Overview. Gimmicks manages events and Crew manages seats. Use DWE 0.3.5 on both client and server.
+
+![Compare Overview → Gimmicks → Crew for the same vehicle.](assets/media/guides/dec-20261213/crew.mp4 "Screenshot sequence · DWE 0.3.5 / Forge 1.20.1 · EN. Compare Overview → Gimmicks → Crew for the same vehicle.")
+
+![Select a seat in Crew to populate Seat Details on the right. Use Refresh to reload stale data.](assets/media/guides/dec-20261213/crew-2.png "DWE 0.3.5 / Forge 1.20.1 · EN. Select a seat in Crew to populate Seat Details on the right. Use Refresh to reload stale data.")
+
 ## What to add next
 
 - Retreat, smoke and combat dismounting: [vehicle reactions](#dochi-warfare-expanded/expanded-vehicle-gimmicks)

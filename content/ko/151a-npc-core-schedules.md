@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: 시간표
 section: editor
 status: 사용 안내
-version: 0.1.6
+version: 0.1.8
 audience: NPC 제작자
 ---
 
@@ -68,6 +68,14 @@ NPC는 탈것까지 걸어가서 탑니다. 기본 시도 시간은 600틱이며
 기존 버전의 SuperbWarfare 차량은 실제 좌석 번호 0~63을 고를 수 있습니다. 26.3의 일반 탈것 선택은 바닐라 탈것을 대상으로 하며 앞 승객 자리를 건너뛰지 않습니다. DW/DWE의 26.3 차량 기능은 제공하지 않습니다. 지원되는 Create 환경의 **Create seat**는 이 일반 탈것 목록과 별도로 블록을 지정합니다.
 
 하차할 때는 탈것이 멈추고 안전한 자리가 생길 때까지 기다립니다. 운전 경로·순찰·무장은 DWE나 해당 탈것의 설정에서 정합니다.
+
+## 선박을 지정해 승객 태우기
+
+DNPC 0.1.8에서 Small Ships 연동은 Forge 1.20.1과 Fabric·NeoForge 1.21.1에서만 사용합니다. 호환되는 Small Ships를 설치한 뒤 NPC를 부두로 옮기세요. 시간표의 선박 이름 칸이나 돋보기를 누르면 NPC 주변 32블록 안의 배를 검색합니다.
+
+![이름이 같으면 UUID와 왼쪽 아래 거리를 비교하세요. 적용 후 시간표까지 저장해야 합니다.](assets/media/guides/dec-20261213/ship-0.png "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. 이름이 같으면 UUID와 왼쪽 아래 거리를 비교하세요. 적용 후 시간표까지 저장해야 합니다.")
+
+![시간대가 시작되면 NPC가 빈 일반석에 탑니다. 일정이 끝나도 내리지 않으면 배를 세우고 안전한 부두 공간을 확보하세요.](assets/media/guides/dec-20261213/ship.mp4 "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. 시간대가 시작되면 NPC가 빈 일반석에 탑니다. 일정이 끝나도 내리지 않으면 배를 세우고 안전한 부두 공간을 확보하세요.")
 
 ## Create 작업 시간표
 

@@ -7,7 +7,7 @@ product: dochi-spawn-control
 category: Normas
 section: rules
 status: Proyecto
-version: 0.1.5
+version: 0.1.6
 audience: Operadores que equilibran los aparición naturales
 tags:
   - conditions
@@ -84,6 +84,14 @@ Los caps cuentan las entidades marcadas y rastreadas como generadas por Dochi's 
 | `Shared Group ID` / `Shared Group Cap` | Límite combinado compartido por perfiles con el mismo ID de grupo no vacío |
 
 Cuando un objetivo tiene varios perfiles, Target Cap combina esos perfiles. Utilice un grupo compartido cuando diferentes objetivos deben compartir un límite de población más amplio.
+
+## Si no aparece el escuadrón
+
+En 0.1.6, los grupos de 49 a 64 pueden comprobar sus posiciones iniciales incluso con el límite predeterminado de 48. Para 60 miembros, comprueba que queden 60 plazas bajo los límites de población y espacio para todos. El grupo aparece completo o falla el intento.
+
+![Revisa la ubicación y los miembros antes de abrir Advanced Diagnostics. Empieza con Check Here. Confirmar Spawn One crea entidades reales.](assets/media/guides/dec-20261213/diagnose.mp4 "Secuencia de capturas · Spawn Control 0.1.5 / Fabric 26.3 · EN. Revisa la ubicación y los miembros antes de abrir Advanced Diagnostics. Empieza con Check Here. Confirmar Spawn One crea entidades reales.")
+
+![Solo cuentan por tick las reglas naturales activas que toca comprobar. Un intento fallido de grupo no consume el cupo de éxitos.](assets/media/guides/dec-20261213/diagnose-2.png "Spawn Control 0.1.5 / Fabric 26.3 · EN. Solo cuentan por tick las reglas naturales activas que toca comprobar. Un intento fallido de grupo no consume el cupo de éxitos.")
 
 ## Ciclo de vida
 

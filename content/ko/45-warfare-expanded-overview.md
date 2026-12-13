@@ -45,6 +45,14 @@ DWE 0.3.5에서는 [차량 지원 단계에서 무장별로 사용 여부](#doch
 
 직접 운전하려면 차량 AI를 끕니다. 어떤 무장을 쓸 수 있는지는 그 차량이 원래 가지고 있는 무장에 따라 달라집니다.
 
+## 차량 개요에서 좌석 확인까지
+
+0.3.5 차량 편집기에서 Overview로 현재 차량과 AI 상태를 확인하세요. Gimmicks의 이벤트 설정과 Crew의 좌석 배치는 따로 관리합니다. 서버와 클라이언트 모두 DWE 0.3.5를 사용하세요.
+
+![같은 차량의 Overview → Gimmicks → Crew 순서로 탭을 비교합니다.](assets/media/guides/dec-20261213/crew.mp4 "화면 순서 · DWE 0.3.5 / Forge 1.20.1 · EN. 같은 차량의 Overview → Gimmicks → Crew 순서로 탭을 비교합니다.")
+
+![Crew에서 좌석을 선택하면 오른쪽 Seat Details에 세부 정보가 표시됩니다. 목록이 오래됐다면 Refresh로 다시 읽으세요.](assets/media/guides/dec-20261213/crew-2.png "DWE 0.3.5 / Forge 1.20.1 · EN. Crew에서 좌석을 선택하면 오른쪽 Seat Details에 세부 정보가 표시됩니다. 목록이 오래됐다면 Refresh로 다시 읽으세요.")
+
 ## 다음에 만들 것
 
 - 피격 시 후퇴·연막·승무원 하차: [차량 반응](#dochi-warfare-expanded/expanded-vehicle-gimmicks)

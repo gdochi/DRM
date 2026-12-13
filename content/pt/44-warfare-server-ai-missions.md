@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Ferramentas do Mundo
 section: tools
 status: Rascunho
-version: 0.3.4
+version: Forge 0.3.5 / Fabric & NeoForge 0.3.6
 audience: Operadores de servidores e cartógrafos
 tags:
   - server
@@ -29,6 +29,14 @@ Uma política de servidor pode bloquear um recurso habilitado em um NPC individu
 4. Volte para a cobertura individual do NPC, sentidos ou outras configurações e configure suas condições.
 
 **Basic combat preset** restringe os recursos de IA estendidos juntos. **Allow all features** remove essas fechaduras globais. Esses botões não substituem o comportamento detalhado de cada NPC com valores idênticos. Verifique a política atual antes de selecionar uma predefinição.
+
+## Limites de contratação e ajustes do NPC
+
+No servidor do DW, `mercenary.maxPerPlayer` limita os mercenários por jogador. O padrão é 5 e o intervalo vai de 0 a 32. Com 0, os contratos atuais continuam e novas contratações ficam bloqueadas. Verificado em 0.3.5 no Forge 1.20.1 e 0.3.6 no Fabric e NeoForge 1.21.1.
+
+![Role a aba Overview no editor de NPC para conferir cada seção.](assets/media/guides/dec-20261213/policy.mp4 "Sequência de capturas · DW 0.3.4 / Forge 1.20.1 · EN. Role a aba Overview no editor de NPC para conferir cada seção.")
+
+![Status and Policy descreve o NPC selecionado. Altere o limite no servidor.](assets/media/guides/dec-20261213/policy-0.png "DW 0.3.4 / Forge 1.20.1 · EN. Status and Policy descreve o NPC selecionado. Altere o limite no servidor.")
 
 ## Características que dependem umas das outras
 

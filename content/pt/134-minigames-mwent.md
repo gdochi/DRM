@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## MWENT legado
 
-Este guia cobre as mesas e configurações das versões antigas do Minigames. **MWENT** é um mod independente de jogo de cartas. A edição incluída nas versões antigas do Minigames se chama **MWENT legado**. A partir da próxima versão do Minigames, MWENT estará disponível como um mod separado. [MWENT](#mwent/start)
+O Minigames 0.1.8 não inclui mais o MWENT. Instale o MWENT separadamente para partidas e pacotes de cartas. A edição integrada anterior é o MWENT legado. [MWENT](#mwent/start)
 
 ![MWENT selecionado no editor Minigames, com AI prática, política de convés e tema do campo de batalha sob Regras.](assets/media/guides/minigames-015-neo1211/minigames-mwent.png "Tela do criador de Minigames 0.1.5 / NeoForge 1.21.1. Use o guia de jogabilidade abaixo para aprender a jogar, ou o guia de autoria dedicado para configurar oponentes e regras.")
 

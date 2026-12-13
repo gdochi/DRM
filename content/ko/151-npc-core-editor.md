@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: NPC·시간표·고용
 section: editor
 status: 사용 안내
-version: 0.1.6
+version: 0.1.8
 audience: 제작자 / 서버 운영자
 ---
 
@@ -39,6 +39,14 @@ audience: 제작자 / 서버 운영자
 왼쪽 **Weapon & ammunition**을 누르면 오른쪽에 무기 설정이 나옵니다. **Idle hands**는 평소에 들 물건, **Combat hands**는 전투 중 들 물건입니다. 원거리 무기와 탄약은 **Ranged weapon**, **Ammunition**에서 고릅니다.
 
 ![DNPC의 Weapon & ammunition 화면. 오른쪽 Weapons 탭에 평소와 전투 중 손에 들 물건, 원거리 무기, 탄약 슬롯이 보입니다.](assets/media/guides/dnpc-013-neo1211/dnpc-weapons.png "DNPC 0.1.3 / NeoForge 1.21.1 영문 UI. Weapons 탭의 슬롯을 확인하세요. 가운데 NPC storage는 보관함이고, 오른쪽 손·무기 슬롯과 구분됩니다.")
+
+## 모델 위치와 스킨, 관계 점수
+
+**Model position offset**은 월드 축을 기준으로 축마다 −4~4블록까지 조절합니다. 양수 X는 동쪽, Y는 위쪽, Z는 남쪽입니다. 모델이 바닥에 파묻혀 보인다면 Y부터 조금씩 높이세요.
+
+**Fabric·NeoForge 26.3**의 인간형 모델은 **Skin tint**를 `#FFFFFF`로 두면 원래 색을 유지합니다. **Overlay texture**에 추가 텍스처를 지정하세요. **Show skin layers**를 끄면 겉 레이어와 추가 텍스처가 함께 숨겨지고 장비는 계속 보입니다.
+
+**Relationships → NPC kill penalty**에서 그룹의 **Reduce score on NPC kill**을 켜고 **Score loss**를 저장합니다. 해당 NPC만 예외라면 **No penalty**, 다른 감점값을 쓰려면 **Set NPC penalty**, 다시 그룹을 따르려면 **Use group setting**을 선택하세요.
 
 ## 일을 시키는 순서
 

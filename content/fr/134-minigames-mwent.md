@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## MWENT historique
 
-Ce guide présente les tables et les réglages des anciennes versions de Minigames. **MWENT** est un mod de jeu de cartes autonome. L’édition incluse dans les anciennes versions de Minigames s’appelle **MWENT historique**. À partir de la prochaine version de Minigames, MWENT sera disponible sous forme de mod séparé. [MWENT](#mwent/start)
+Minigames 0.1.8 ne contient plus MWENT. Installez MWENT séparément pour les parties de cartes et les paquets. L’ancienne édition intégrée est MWENT historique. [MWENT](#mwent/start)
 
 ![MWENT sélectionné dans l'éditeur de mini-jeux, avec l'IA pratique, la politique de deck et le thème du champ de bataille sous Règles.](assets/media/guides/minigames-015-neo1211/minigames-mwent.png "Ecran créateur de Minigames 0.1.5 / NeoForge 1.21.1. Utilisez le guide de jeu ci-dessous pour apprendre à jouer, ou le guide de création dédié pour configurer les adversaires et les règles.")
 

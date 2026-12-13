@@ -7,7 +7,7 @@ product: dochi-spawn-control
 category: 조건과 제한
 section: rules
 status: Draft
-version: 0.1.5
+version: 0.1.6
 audience: 스폰 밸런스를 설계하는 운영자
 tags:
   - conditions
@@ -84,6 +84,14 @@ tags:
 | `공유 그룹 ID` / `공유 그룹 제한` | 여러 프로필이 같은 그룹 ID로 공유하는 합산 제한 |
 
 같은 몹에 여러 프로필을 만들 때 `대상 제한`은 모든 해당 프로필을 함께 묶습니다. 서로 다른 몹도 하나의 총량으로 제한하려면 같은 `공유 그룹 ID`를 사용하세요.
+
+## 스쿼드가 생성되지 않을 때
+
+0.1.6에서 기본 위치 검사 한도가 48이어도 49~64명 편성의 첫 위치 검사는 가능합니다. 60명을 설정했다면 먼저 개체 상한에 60자리의 여유가 있는지, 전원이 들어설 공간이 있는지 확인하세요. 일부만 생성되지는 않습니다.
+
+![배치 조건과 스쿼드 구성을 확인한 뒤 Advanced Diagnostics를 여세요. Check Here로 먼저 점검하세요. Spawn One은 확인 후 실제 개체를 생성합니다.](assets/media/guides/dec-20261213/diagnose.mp4 "화면 순서 · Spawn Control 0.1.5 / Fabric 26.3 · EN. 배치 조건과 스쿼드 구성을 확인한 뒤 Advanced Diagnostics를 여세요. Check Here로 먼저 점검하세요. Spawn One은 확인 후 실제 개체를 생성합니다.")
+
+![자연 스폰은 검사 시점이 된 활성 규칙만 틱당 규칙 한도에 포함합니다. 무리 생성 실패는 성공 횟수를 차감하지 않습니다.](assets/media/guides/dec-20261213/diagnose-2.png "Spawn Control 0.1.5 / Fabric 26.3 · EN. 자연 스폰은 검사 시점이 된 활성 규칙만 틱당 규칙 한도에 포함합니다. 무리 생성 실패는 성공 횟수를 차감하지 않습니다.")
 
 ## 생명 주기
 

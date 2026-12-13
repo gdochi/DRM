@@ -47,6 +47,14 @@ Dans DWE 0.3.5, [choisissez les armes de chaque véhicule de soutien](#dochi-war
 
 Éteignez le véhicule avant de le conduire vous-même. Les armes disponibles dépendent de ce que ce véhicule a réellement.
 
+## De la vue d’ensemble au plan des sièges
+
+Dans l’éditeur de véhicules 0.3.5, vérifiez le véhicule et l’IA dans Overview. Gimmicks gère les événements et Crew les sièges. Utilisez DWE 0.3.5 côté client et serveur.
+
+![Comparez les onglets Overview → Gimmicks → Crew du même véhicule.](assets/media/guides/dec-20261213/crew.mp4 "Suite de captures · DWE 0.3.5 / Forge 1.20.1 · EN. Comparez les onglets Overview → Gimmicks → Crew du même véhicule.")
+
+![Sélectionnez un siège dans Crew pour afficher Seat Details à droite. Cliquez sur Refresh pour actualiser.](assets/media/guides/dec-20261213/crew-2.png "DWE 0.3.5 / Forge 1.20.1 · EN. Sélectionnez un siège dans Crew pour afficher Seat Details à droite. Cliquez sur Refresh pour actualiser.")
+
 ## Quoi ajouter ensuite
 
 - Retraite, fumée et démontage au combat: [réactions des véhicules ](#dochi-warfare-expanded/expanded-vehicle-gimmicks)

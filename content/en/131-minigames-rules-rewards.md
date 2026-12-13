@@ -7,7 +7,7 @@ product: dochi-minigames
 category: Authoring
 section: rules
 status: Usage guide
-version: 0.1.6
+version: 0.1.8
 audience: Game creators
 ---
 
@@ -73,8 +73,8 @@ After saving, check both free editor test play and the actual entry-confirmation
 | --- | --- |
 | Whack-a-Mob | Hit emerging targets, avoid traps; configure models and timing. |
 | Timing | Stop inside the success zone; configure rounds, speed and shrinking windows. |
-| High-Low | Predict the next card or cash out a streak. Ties retry; wrong guesses / timeouts lose the accumulated score. |
+| High-Low | Configure ties and streak bonuses. At 25%, the second correct guess adds 25% and the third adds 50%. |
 | Shooting Gallery | Aim at differently sized targets and avoid explosive traps; configure weapon models, ammo, reload, fire interval and scores. |
-| MWENT | Factions, leaders, decks and round strategy; see [MWENT](#mwent/start). |
+| MWENT | Minigames 0.1.8 no longer includes MWENT. Install standalone MWENT for card battles and packs. The older bundled edition is Legacy MWENT. [MWENT](#mwent/start) |
 
 Without DRM, use free or item entry and item rewards. DRM currencies / conditions and other integrated rewards require their providers.

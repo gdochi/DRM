@@ -7,7 +7,7 @@ product: dochi-minigames
 category: Minigame tables
 section: setup
 status: Guide
-version: 0.1.6
+version: 0.1.8
 audience: Creators / server operators
 ---
 
@@ -31,7 +31,7 @@ Edit and save the rules in `/minigame editor`. Several tables can share one save
 
 ## MWENT matches and spectating
 
-MWENT tables offer player matches, AI matches and spectating. Administrators select the AI-match settings from the table menu; each table has its own selection.
+Use the standalone table to face a player or AI, or watch a match in progress. [MWENT](#mwent/start)
 
 Player matches are free. Paid game profiles are for AI matches. Let participants leave before changing a busy table's settings.
 

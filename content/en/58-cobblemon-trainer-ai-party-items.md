@@ -41,6 +41,14 @@ Select a round, then open **Battle Strategy → AI → AI Knowledge**. Existing 
 
 The former **Battle Knowledge** value is now **Damage precision**. It controls how accurately the AI estimates damage.
 
+## Review an AI switch
+
+Run `/dce debug on` before a DRM trainer battle. Finish the battle and open `/dce debug`. Regular players must wait until the battle ends. Each completed battle saves a JSON file under `dce/debug/` on the client. Stop recording with `/dce debug off`.
+
+![Select a replacement on turn 3 and open Scores. Incoming damage estimates use remaining HP. Outgoing estimates use maximum HP.](assets/media/guides/dec-20261213/review.mp4 "Screenshot sequence · DCE 0.3.4 / Fabric 1.21.1 · EN. Select a replacement on turn 3 and open Scores. Incoming damage estimates use remaining HP. Outgoing estimates use maximum HP.")
+
+![Tatsugiri and Hydrapple tie at 10155, so Margin is 0.0. Blue marks the inspected candidate. Read Final action for the actual choice.](assets/media/guides/dec-20261213/review-2.png "DCE 0.3.4 / Fabric 1.21.1 · EN. Tatsugiri and Hydrapple tie at 10155, so Margin is 0.0. Blue marks the inspected candidate. Read Final action for the actual choice.")
+
 ## Random Party
 
 ![Random party Basics, Generate and Apply.](assets/media/guides/cobble-029-neo1211/cobble-party-generator.png "Open Pokemon Party → Generate Party. Set size, levels and filters, Generate a preview, then Apply it to the current party.")

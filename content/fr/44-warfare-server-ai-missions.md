@@ -7,7 +7,7 @@ product: dochi-warfare
 category: Outils du monde
 section: tools
 status: Projet
-version: 0.3.4
+version: Forge 0.3.5 / Fabric & NeoForge 0.3.6
 audience: Opérateurs de serveurs et cartographes
 tags:
   - server
@@ -29,6 +29,14 @@ Une stratégie de serveur peut bloquer une fonctionnalité activée sur un PNJ i
 4. Revenez à la couverture individuelle du PNJ, aux sens ou à d'autres paramètres et configurez ses conditions.
 
 **Basic combat preset** restreint les fonctionnalités étendues de l'IA ensemble. **Allow all features** supprime ces verrous globaux. Ces boutons n'écrasent pas le comportement détaillé de chaque PNJ avec des valeurs identiques. Vérifiez la stratégie actuelle avant de sélectionner un préréglage.
+
+## Limites de recrutement et réglages du PNJ
+
+Le réglage serveur DW `mercenary.maxPerPlayer` limite le nombre de mercenaires par joueur. La valeur par défaut est 5, entre 0 et 32. À 0, les contrats en cours restent valides et les nouveaux recrutements sont bloqués. Vérifié en 0.3.5 sur Forge 1.20.1 et 0.3.6 sur Fabric et NeoForge 1.21.1.
+
+![Faites défiler Overview dans l’éditeur de PNJ pour parcourir les rubriques.](assets/media/guides/dec-20261213/policy.mp4 "Suite de captures · DW 0.3.4 / Forge 1.20.1 · EN. Faites défiler Overview dans l’éditeur de PNJ pour parcourir les rubriques.")
+
+![Status and Policy concerne le PNJ sélectionné. Modifiez la limite de recrutement sur le serveur.](assets/media/guides/dec-20261213/policy-0.png "DW 0.3.4 / Forge 1.20.1 · EN. Status and Policy concerne le PNJ sélectionné. Modifiez la limite de recrutement sur le serveur.")
 
 ## Caractéristiques qui dépendent l'une de l'autre
 

@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: Schedules
 section: editor
 status: Guide
-version: 0.1.6
+version: 0.1.8
 audience: NPC creators
 ---
 
@@ -68,6 +68,14 @@ The NPC walks to the vehicle. Attempts default to 600 ticks, adjustable from 20�
 Compatible SuperbWarfare vehicles on older targets accept seats 0–63. The ordinary 26.3 vehicle selector uses vanilla vehicles and cannot skip a preceding passenger seat; DW/DWE vehicle features are not available on 26.3. In supported Create environments, **Create seat** is assigned separately as a block.
 
 Dismounting waits until the vehicle stops and a safe exit is available. Configure driving, patrols and weapons in DWE or the vehicle's own settings.
+
+## Assign a passenger to a ship
+
+DNPC 0.1.8 supports Small Ships on Forge 1.20.1 and Fabric or NeoForge 1.21.1 only. Install a compatible Small Ships build and bring the NPC to the pier. In Day Cycle, click the ship name or magnifier to search within 32 blocks of the NPC.
+
+![For identical names, compare UUIDs and the distance at bottom left. Apply the selection, then save the schedule.](assets/media/guides/dec-20261213/ship-0.png "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. For identical names, compare UUIDs and the distance at bottom left. Apply the selection, then save the schedule.")
+
+![The NPC boards an empty passenger seat when the slot starts. If it stays aboard after the slot ends, stop the ship and clear a safe landing on the pier.](assets/media/guides/dec-20261213/ship.mp4 "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. The NPC boards an empty passenger seat when the slot starts. If it stays aboard after the slot ends, stop the ship and clear a safe landing on the pier.")
 
 ## Create job schedules
 

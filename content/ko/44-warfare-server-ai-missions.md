@@ -7,7 +7,7 @@ product: dochi-warfare
 category: 월드 도구
 section: tools
 status: Draft
-version: 0.3.4
+version: Forge 0.3.5 / Fabric & NeoForge 0.3.6
 audience: 서버 운영자와 맵 제작자
 tags:
   - server
@@ -27,6 +27,14 @@ tags:
 4. 그 뒤 해당 NPC의 Cover·Senses 등 개별 설정으로 돌아가 조건을 맞춥니다.
 
 **Basic combat preset**은 확장 AI 기능을 한꺼번에 제한합니다. **Allow all features**는 전역 제한을 풉니다. 모든 NPC의 세부 행동을 같은 값으로 덮어쓰는 버튼은 아닙니다. 기본값을 모르는 상태에서 프리셋을 누르기 전에 현재 정책을 확인하세요.
+
+## 용병 고용 한도와 NPC 설정 구분하기
+
+DW 서버 설정의 `mercenary.maxPerPlayer`는 플레이어 한 명이 고용할 수 있는 용병 수입니다. 기본 5명, 범위 0~32명입니다. 0으로 설정하면 기존 계약은 유지되고 신규 고용만 중단됩니다. Forge 1.20.1은 0.3.5, Fabric·NeoForge 1.21.1은 0.3.6에서 확인했습니다.
+
+![NPC 편집기의 Overview를 아래로 스크롤해 항목별 요약을 확인합니다.](assets/media/guides/dec-20261213/policy.mp4 "화면 순서 · DW 0.3.4 / Forge 1.20.1 · EN. NPC 편집기의 Overview를 아래로 스크롤해 항목별 요약을 확인합니다.")
+
+![Status and Policy는 선택한 NPC의 상태입니다. 고용 한도는 서버 설정에서 변경하세요.](assets/media/guides/dec-20261213/policy-0.png "DW 0.3.4 / Forge 1.20.1 · EN. Status and Policy는 선택한 NPC의 상태입니다. 고용 한도는 서버 설정에서 변경하세요.")
 
 ## 기능 사이의 연결
 

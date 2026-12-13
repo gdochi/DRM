@@ -30,7 +30,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--run', required=True)
     parser.add_argument('--views', default='')
-    parser.add_argument('--locale', choices=['en_us', 'ko_kr'], default='en_us')
+    parser.add_argument('--locale', choices=['en_us'], default='en_us')
     parser.add_argument('--all-editors', action='store_true')
     parser.add_argument('--plan')
     parser.add_argument('--extra-mod', action='append', default=[])

@@ -7,7 +7,7 @@ product: dochi-spawn-control
 category: Règles
 section: rules
 status: Projet
-version: 0.1.5
+version: 0.1.6
 audience: Opérateurs équilibrant les apparition naturels
 tags:
   - conditions
@@ -84,6 +84,14 @@ Les majuscules comptent les entités marquées et suivies comme générées par 
 | `Shared Group ID` / `Shared Group Cap` | Limite combinée partagée par les profils avec le même identifiant de groupe non vide |
 
 Quand une cible a plusieurs profils, le Cible Cap combine ces profils. Utilisez un groupe partagé lorsque différentes cibles doivent partager une limite de population plus large.
+
+## Si une escouade n’apparaît pas
+
+En 0.1.6, les groupes de 49 à 64 peuvent vérifier leurs positions initiales même avec le budget par défaut de 48. Pour 60 membres, vérifiez que les plafonds laissent 60 places et que chacun a assez d’espace. Le groupe apparaît au complet ou la tentative échoue.
+
+![Vérifiez les lieux et les membres puis ouvrez Advanced Diagnostics. Commencez par Check Here. Confirmer Spawn One crée de vraies entités.](assets/media/guides/dec-20261213/diagnose.mp4 "Suite de captures · Spawn Control 0.1.5 / Fabric 26.3 · EN. Vérifiez les lieux et les membres puis ouvrez Advanced Diagnostics. Commencez par Check Here. Confirmer Spawn One crée de vraies entités.")
+
+![Seules les règles naturelles actives arrivées à échéance comptent dans la limite par tick. Un échec de groupe ne réduit pas le quota de réussites.](assets/media/guides/dec-20261213/diagnose-2.png "Spawn Control 0.1.5 / Fabric 26.3 · EN. Seules les règles naturelles actives arrivées à échéance comptent dans la limite par tick. Un échec de groupe ne réduit pas le quota de réussites.")
 
 ## Cycle de vie
 

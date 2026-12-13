@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: PNJ, horaires et emploi
 section: editor
 status: Guide
-version: 0.1.6
+version: 0.1.8
 audience: Créateurs / opérateurs de serveur
 translationSource: en
 translationMethod: assisted
@@ -41,6 +41,14 @@ Equipez l'armure sous **Inventory & Equipment → Equipment**, en utilisant **He
 Sélectionnez **Weapon & ammunition** sur la gauche. **Idle hands** définit ce que le PNJ détient en dehors du combat; **Combat hands** définit ce qu'il détient en cours de combat. Choisissez son arme à distance et ses munitions en **Ranged weapon** et **Ammunition**.
 
 ![DNPC L'écran Weapon & ammunition. L'onglet Weapons sur la droite montre les fentes pour les mains inactives et de combat, une fente pour les armes à distance et une fente pour les munitions.](assets/media/guides/dnpc-013-neo1211/dnpc-weapons.png "DNPC 0.1.3 / NeoForge 1.21.1, anglais UI. Utilisez les emplacements dans l'onglet Weapons. NPC storage au milieu se trouve l'inventaire, séparé de la main et des emplacements d'armes sur la droite.")
+
+## Position du modèle, apparence et relations
+
+**Model position offset** accepte de −4 à 4 blocs par axe du monde. Les valeurs positives déplacent le modèle vers l’est en X, vers le haut en Y et vers le sud en Z. Si le modèle s’enfonce dans le sol, augmentez progressivement Y.
+
+Sur **Fabric et NeoForge 26.3**, réglez **Skin tint** sur `#FFFFFF` pour conserver les couleurs du modèle humanoïde. Choisissez une texture dans **Overlay texture**. Désactiver **Show skin layers** masque les couches externes et la texture ajoutée. L’équipement reste visible.
+
+Dans **Relationships → NPC kill penalty**, activez **Reduce score on NPC kill** pour le groupe, réglez **Score loss** et enregistrez. Pour un PNJ, choisissez **No penalty** pour une exemption, **Set NPC penalty** pour un montant personnalisé ou **Use group setting** pour appliquer la règle du groupe.
 
 ## Donnez un emploi au PNJ
 

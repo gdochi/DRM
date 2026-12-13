@@ -47,6 +47,14 @@ No DWE 0.3.5, [escolha as armas individuais dos veículos de apoio](#dochi-warfa
 
 Desligue a IA do veículo antes de dirigi-la. As armas disponíveis dependem do que o veículo realmente tem.
 
+## Da visão geral ao mapa de assentos
+
+No editor de veículos 0.3.5, confira o veículo e a IA em Overview. Gimmicks gerencia eventos e Crew gerencia assentos. Use DWE 0.3.5 no cliente e no servidor.
+
+![Compare Overview → Gimmicks → Crew no mesmo veículo.](assets/media/guides/dec-20261213/crew.mp4 "Sequência de capturas · DWE 0.3.5 / Forge 1.20.1 · EN. Compare Overview → Gimmicks → Crew no mesmo veículo.")
+
+![Selecione um assento em Crew para ver Seat Details à direita. Use Refresh para atualizar.](assets/media/guides/dec-20261213/crew-2.png "DWE 0.3.5 / Forge 1.20.1 · EN. Selecione um assento em Crew para ver Seat Details à direita. Use Refresh para atualizar.")
+
 ## O que adicionar a seguir
 
 - Retirada, fumaça e desmontagem de combate: [Reações do veículo](#dochi-warfare-expanded/expanded-vehicle-gimmicks)

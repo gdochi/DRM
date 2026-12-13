@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: NPCs, horários e emprego
 section: editor
 status: Guia
-version: 0.1.6
+version: 0.1.8
 audience: Criadores / operadores de servidor
 translationSource: en
 translationMethod: assisted
@@ -41,6 +41,14 @@ Equipar armadura sob **Inventory & Equipment → Equipment**, usando **Head / Ch
 Selecione **Weapon & ammunition** à esquerda. **Idle hands** define o que o NPC mantém fora do combate; **Combat hands** define o que ele mantém durante o combate. Escolha sua arma e munição em **Ranged weapon** e **Ammunition**.
 
 ![DNPC's Weapon & ammunition tela. A aba Weapons à direita mostra slots de mão ociosos e de combate, um slot de arma de alcance e um slot de munição.](assets/media/guides/dnpc-013-neo1211/dnpc-weapons.png "DNPC 0.1.3 / NeoForge 1.21.1, IU Inglês. Use os slots na guia Weapons. NPC storage no meio é o inventário, separado da mão e arma slots à direita.")
+
+## Posição do modelo, aparência e relações
+
+**Model position offset** aceita de −4 a 4 blocos por eixo do mundo. Valores positivos deslocam o modelo para leste em X, para cima em Y e para sul em Z. Se o modelo parecer afundado no chão, aumente Y aos poucos.
+
+No **Fabric e NeoForge 26.3**, use `#FFFFFF` em **Skin tint** para preservar as cores do humanoide. Escolha uma textura em **Overlay texture**. Desativar **Show skin layers** oculta as camadas externas e a textura adicional. O equipamento continua visível.
+
+Em **Relationships → NPC kill penalty**, ative **Reduce score on NPC kill** para o grupo, defina **Score loss** e salve. Para um NPC específico, escolha **No penalty** para isentar, **Set NPC penalty** para personalizar a perda ou **Use group setting** para herdar a regra.
 
 ## Dê um emprego ao NPC.
 

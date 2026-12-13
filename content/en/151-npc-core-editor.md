@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: NPCs, schedules and employment
 section: editor
 status: Guide
-version: 0.1.6
+version: 0.1.8
 audience: Creators / server operators
 ---
 
@@ -39,6 +39,14 @@ Equip armor under **Inventory & Equipment → Equipment**, using **Head / Chest 
 Select **Weapon & ammunition** on the left. **Idle hands** sets what the NPC holds outside combat; **Combat hands** sets what it holds during combat. Choose its ranged weapon and ammo in **Ranged weapon** and **Ammunition**.
 
 ![DNPC's Weapon & ammunition screen. The Weapons tab on the right shows idle and combat hand slots, a ranged weapon slot, and an ammunition slot.](assets/media/guides/dnpc-013-neo1211/dnpc-weapons.png "DNPC 0.1.3 / NeoForge 1.21.1, English UI. Use the slots in the Weapons tab. NPC storage in the middle is the inventory, separate from the hand and weapon slots on the right.")
+
+## Model position, skins and relationship scores
+
+**Model position offset** uses world axes, from −4 to 4 blocks per axis. Positive X moves east, Y up and Z south. If the model appears sunk into the floor, increase Y in small steps.
+
+On **Fabric and NeoForge 26.3**, set **Skin tint** to `#FFFFFF` to preserve the humanoid skin colors. Choose an **Overlay texture**. Turning off **Show skin layers** hides both the outer layers and the overlay. Equipment stays visible.
+
+In **Relationships → NPC kill penalty**, enable **Reduce score on NPC kill** for the group, set **Score loss** and save. On an individual NPC, select **No penalty** for an exception, **Set NPC penalty** for a custom amount or **Use group setting** to inherit the group rule.
 
 ## Give the NPC a job
 

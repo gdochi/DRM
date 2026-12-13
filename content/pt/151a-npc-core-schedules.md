@@ -7,7 +7,7 @@ product: dochi-npc-core
 category: Horários
 section: editor
 status: Guia
-version: 0.1.6
+version: 0.1.8
 audience: Criadores de NPC
 translationSource: en
 translationMethod: assisted
@@ -70,6 +70,14 @@ O NPC vai até o veículo. Tentativas padrão para 600 ticks, ajustáveis a part
 Veículos SuperbWarfare compatíveis em alvos antigos aceitam assentos 0–63. O seletor comum do 26.3 usa veículos vanilla e não pula um assento anterior; veículos DW/DWE não estão disponíveis no 26.3. Em ambientes Create compatíveis, **Create seat** é atribuído separadamente como bloco.
 
 A desmontagem espera até que o veículo pare e uma saída segura esteja disponível. Configure a condução, patrulhas e armas em DWE ou configurações do próprio veículo.
+
+## Embarcar um passageiro
+
+O DNPC 0.1.8 aceita Small Ships apenas no Forge 1.20.1 e no Fabric ou NeoForge 1.21.1. Instale uma versão compatível e leve o NPC ao cais. Em Day Cycle, clique no nome do navio ou na lupa para buscar em um raio de 32 blocos do NPC.
+
+![Se os nomes coincidirem, compare os UUIDs e a distância no canto inferior esquerdo. Aplique a seleção e salve a agenda.](assets/media/guides/dec-20261213/ship-0.png "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. Se os nomes coincidirem, compare os UUIDs e a distância no canto inferior esquerdo. Aplique a seleção e salve a agenda.")
+
+![No início do horário, o NPC ocupa um assento livre de passageiro. Se não desembarcar no fim, pare o navio e libere um espaço seguro no cais.](assets/media/guides/dec-20261213/ship.mp4 "DNPC 0.1.8 / Small Ships 2.0.2 / Forge 1.20.1 · EN. No início do horário, o NPC ocupa um assento livre de passageiro. Se não desembarcar no fim, pare o navio e libere um espaço seguro no cais.")
 
 ## Horários de tarefas Create
 

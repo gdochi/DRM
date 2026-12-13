@@ -43,6 +43,14 @@ Selecciona una ronda y abre **Battle Strategy → AI → AI Knowledge**. Los ent
 
 El antiguo valor **Battle Knowledge** ahora se llama **Damage precision** y determina con qué precisión calcula la IA el daño.
 
+## Revisar un cambio de la IA
+
+Usa `/dce debug on` antes de combatir con un entrenador de DRM. Abre `/dce debug` al terminar. Los jugadores sin permisos de operador deben esperar al final. Cada combate terminado guarda un JSON en `dce/debug/` en el cliente. Detén el registro con `/dce debug off`.
+
+![Selecciona un sustituto en el turno 3 y abre Scores. El daño recibido se estima sobre los PS restantes y el causado sobre los PS máximos.](assets/media/guides/dec-20261213/review.mp4 "Secuencia de capturas · DCE 0.3.4 / Fabric 1.21.1 · EN. Selecciona un sustituto en el turno 3 y abre Scores. El daño recibido se estima sobre los PS restantes y el causado sobre los PS máximos.")
+
+![Tatsugiri y Hydrapple empatan con 10155 puntos y Margin indica 0.0. El azul marca el candidato consultado. Final action indica la decisión.](assets/media/guides/dec-20261213/review-2.png "DCE 0.3.4 / Fabric 1.21.1 · EN. Tatsugiri y Hydrapple empatan con 10155 puntos y Margin indica 0.0. El azul marca el candidato consultado. Final action indica la decisión.")
+
 ## Equipo aleatorio
 
 ![Aspectos básicos del equipo aleatorio, generar y aplicar.](assets/media/guides/cobble-029-neo1211/cobble-party-generator.png "Abrir equipo Pokemon → Generar equipo. Establece el tamaño, los niveles y los filtros, genera una vista previa y, a continuación, aplícalo al equipo actual.")

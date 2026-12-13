@@ -4308,6 +4308,181 @@
       "locale": "en_us",
       "width": 1440,
       "height": 810
+    },
+    "assets/media/guides/dec-20261213/ship-0.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 810
+    },
+    "assets/media/guides/dec-20261213/ship.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 810
+    },
+    "assets/media/guides/dec-20261213/ship.mp4": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1440,
+      "height": 810,
+      "durationMs": 14960,
+      "poster": "assets/media/guides/dec-20261213/ship.png",
+      "webm": "assets/media/guides/dec-20261213/ship.webm"
+    },
+    "assets/media/guides/dec-20261213/review-2.png": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1360,
+      "height": 760
+    },
+    "assets/media/guides/dec-20261213/review.png": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1360,
+      "height": 760
+    },
+    "assets/media/guides/dec-20261213/review.mp4": {
+      "minecraft": "1.21.1",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1360,
+      "height": 760,
+      "durationMs": 12000,
+      "poster": "assets/media/guides/dec-20261213/review.png",
+      "webm": "assets/media/guides/dec-20261213/review.webm"
+    },
+    "assets/media/guides/dec-20261213/diagnose-2.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 854,
+      "height": 480
+    },
+    "assets/media/guides/dec-20261213/diagnose.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 854,
+      "height": 480
+    },
+    "assets/media/guides/dec-20261213/diagnose.mp4": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 854,
+      "height": 480,
+      "durationMs": 12000,
+      "poster": "assets/media/guides/dec-20261213/diagnose.png",
+      "webm": "assets/media/guides/dec-20261213/diagnose.webm"
+    },
+    "assets/media/guides/dec-20261213/policy-0.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dec-20261213/policy.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dec-20261213/policy.mp4": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 12000,
+      "poster": "assets/media/guides/dec-20261213/policy.png",
+      "webm": "assets/media/guides/dec-20261213/policy.webm"
+    },
+    "assets/media/guides/dec-20261213/crew-2.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dec-20261213/crew.png": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dec-20261213/crew.mp4": {
+      "minecraft": "1.20.1",
+      "loader": "Forge",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 12000,
+      "poster": "assets/media/guides/dec-20261213/crew.png",
+      "webm": "assets/media/guides/dec-20261213/crew.webm"
+    },
+    "assets/media/guides/dec-20261213/pack-0.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1152,
+      "height": 648
+    },
+    "assets/media/guides/dec-20261213/pack.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1152,
+      "height": 648
+    },
+    "assets/media/guides/dec-20261213/pack.mp4": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1152,
+      "height": 648,
+      "durationMs": 7560,
+      "poster": "assets/media/guides/dec-20261213/pack.png",
+      "webm": "assets/media/guides/dec-20261213/pack.webm"
+    },
+    "assets/media/guides/dec-20261213/arcade-1.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dec-20261213/arcade-4.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dec-20261213/arcade.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/dec-20261213/arcade.mp4": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 20000,
+      "poster": "assets/media/guides/dec-20261213/arcade.png",
+      "webm": "assets/media/guides/dec-20261213/arcade.webm"
     }
   }
 }

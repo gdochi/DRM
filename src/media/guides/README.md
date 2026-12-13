@@ -1,5 +1,7 @@
 # In-game screenshots
 
+Set the game to English (US) before every DOCS recording or screenshot. Verify both `lang:en_us` in the capture instance and the visible English UI. Apply this rule to imported footage, stills, posters, GIFs and step sequences in every locale. Reuse English originals and localize only the surrounding text, alt text and captions. Record the actual locale in the capture manifest. Never relabel a non-English capture.
+
 Store screenshots under a mod folder here. The build copies them unchanged to `dist/assets/media/guides/`.
 
 Add a screenshot on its own line in a guide. The optional quoted title becomes a visible caption. Readers can click or tap the image to zoom inside the guide, pan or pinch to inspect controls, and close the viewer to return to the same reading position. The viewer also links to the original image.
