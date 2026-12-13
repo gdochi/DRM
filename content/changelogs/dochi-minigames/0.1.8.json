@@ -1,0 +1,31 @@
+{
+  "product": "dochi-minigames",
+  "version": "0.1.8",
+  "projectId": 1739148,
+  "source": "author",
+  "publishedAt": "2026-12-13T11:17:52.377Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## 미니게임스\n### 0.1.8 Change Log\n> Install the separate MWENT mod for card battles, decks and packs. Migrate a copy of your world before opening it with both mods.\n#### Global\n##### Added\n* Added Claw Machine for grabbing items from a customizable prize pool.\n* Added Mob Chain for matching mob heads to trigger chain reactions.\n* Added settings for the perfect zone and bonus in Timing Challenge.\n* Added settings for card ranges, ties and streak bonuses in High Low.\n* Added skins, obstacles and bonus food options for Snake.\n* Added custom backgrounds and score panel settings for Toy Russian Roulette.\n* Added eight interface themes, bringing the total to 12 in Mods Config and the DRM tab.\n* Added a mod icon for the mod list.\n##### Fixed\n* Fixed the editor replacing the default appearance when browsing artwork.\n* Fixed missing localized inventory names for arcade cabinets and the creative table.\n##### Changed\n* Changed Item Roulette to use green felt, brass trim and a matching prize list.\n* Changed Snake, Slots and Timing Challenge cabinets to light nearby blocks even when idle.\n* Changed the Snake cabinet to remove the bright strips beside its screen.\n* Changed Timing Challenge to show a swinging brass metronome above piano keys.\n* Changed Shooting Gallery to use a sunset backdrop, wooden targets and a 3D toy revolver.\n* Changed Slots to use a red cabinet and 3D lever while preserving custom lever artwork.\n##### Improved\n* Improved Whack target visibility with gold glints on targets and red exclamation marks on traps.\n* Improved lighting and shadows in the default Toy Russian Roulette room while preserving custom background layouts.\n* Improved pixel art for backgrounds and controls across ten games.\n* Improved textures and trim on ten arcade cabinets.\n",
+  "html": "<h4>Global</h4>\n<blockquote><p>Install the separate MWENT mod for card battles, decks and packs. Migrate a copy of your world before opening it with both mods.</p></blockquote>\n<h5>Added</h5>\n<ul>\n<li>Added Claw Machine for grabbing items from a customizable prize pool.</li>\n<li>Added Mob Chain for matching mob heads to trigger chain reactions.</li>\n<li>Added settings for the perfect zone and bonus in Timing Challenge.</li>\n<li>Added settings for card ranges, ties and streak bonuses in High Low.</li>\n<li>Added skins, obstacles and bonus food options for Snake.</li>\n<li>Added custom backgrounds and score panel settings for Toy Russian Roulette.</li>\n<li>Added eight interface themes, bringing the total to 12 in Mods Config and the DRM tab.</li>\n<li>Added a mod icon for the mod list.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed the editor replacing the default appearance when browsing artwork.</li>\n<li>Fixed missing localized inventory names for arcade cabinets and the creative table.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed Item Roulette to use green felt, brass trim and a matching prize list.</li>\n<li>Changed Snake, Slots and Timing Challenge cabinets to light nearby blocks even when idle.</li>\n<li>Changed the Snake cabinet to remove the bright strips beside its screen.</li>\n<li>Changed Timing Challenge to show a swinging brass metronome above piano keys.</li>\n<li>Changed Shooting Gallery to use a sunset backdrop, wooden targets and a 3D toy revolver.</li>\n<li>Changed Slots to use a red cabinet and 3D lever while preserving custom lever artwork.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved Whack target visibility with gold glints on targets and red exclamation marks on traps.</li>\n<li>Improved lighting and shadows in the default Toy Russian Roulette room while preserving custom background layouts.</li>\n<li>Improved pixel art for backgrounds and controls across ten games.</li>\n<li>Improved textures and trim on ten arcade cabinets.</li>\n</ul>\n"
+}
