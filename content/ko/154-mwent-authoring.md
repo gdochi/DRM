@@ -1,5 +1,5 @@
 ---
-title: 테이블·카드·팩 설정
+title: 레거시 뭰트 · 테이블·카드·팩 설정
 slug: authoring
 order: 1540
 description: 운영자의 테이블 연결, 사용자 카드와 카드팩 제작 및 저장 위치입니다.

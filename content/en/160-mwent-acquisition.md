@@ -1,5 +1,5 @@
 ---
-title: MWENT card acquisition
+title: Legacy MWENT · Card acquisition
 slug: acquisition
 order: 1545
 description: Configure merchant trades, chest loot, weighted pools and profile activation.

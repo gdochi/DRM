@@ -7,17 +7,17 @@ product: mwent
 category: Factions and cards
 section: cards
 status: Guide
-version: 0.1.6
+version: 0.1.1
 audience: Players
 ---
 
 ## Choose a faction
 
-Start with a preset and inspect its cards on the right. **Use this deck** opens the builder, where you can adjust quantities, leader and opening tactic. If deck names are unfamiliar, find a play style in the table below and try that faction's preset.
+Pick a strategy from the table below and try a recommended deck for that faction.
 
-![Avalin's Companion Chorus preset with faction, strategy and mod filters.](assets/media/guides/minigames-016-neo1211/mwent016-faction-select.png "Minigames 0.1.6 / NeoForge 1.21.1, English UI. Use All factions to narrow the list and inspect cards on the right. Locked optional-mod presets cannot be selected because their providers are absent in this instance.")
+![Table designs and colors for all six factions](assets/media/guides/mwent-standalone/tables.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Table designs and colors for all six factions")
 
-A deck combines its chosen faction with neutral cards. There are four basic presets per faction, 24 total, and three leader choices per faction. The core strategies below were already present in the 0.1.1 upload. See [0.1.6 changes](#mwent/version-0-1-6) for new scenarios, locations, traps and siege cards.
+A deck can include cards from your faction and neutral cards.
 
 | Faction | Main synergies | Counterplay |
 | --- | --- | --- |
@@ -39,5 +39,7 @@ Avalin's different categories are not merely different card names. Another card 
 ## Check your first deck
 
 Pair engines with cards meeting their conditions: Supply income with spending, resurrection with graveyard targets, and growth with its triggers. A legal deck can still fail to produce its synergies.
+
+![Volkar’s Undying Guard gains 1 power at the end of your turn if it has Armor.](assets/media/guides/mwent-standalone/unit.png "MWENT 0.1.1 / Fabric 26.3 · EN. Volkar’s Undying Guard gains 1 power at the end of your turn if it has Armor.")
 
 Changing leaders can change the provision limit. See [collections and decks](#mwent/cards-decks) and the [card specification catalog](#mwent/card-catalog).

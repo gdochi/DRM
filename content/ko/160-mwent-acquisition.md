@@ -1,5 +1,5 @@
 ---
-title: MWENT 카드 획득
+title: 레거시 뭰트 · 카드 획득
 slug: acquisition
 order: 1545
 description: 상인 거래·상자 보상·카드 풀과 프로필 저장·적용 방법입니다.

@@ -17,7 +17,7 @@ audience: 플레이어 / 서버 운영자
 
 미니게임스 0.1.8에는 뭰트가 포함되지 않습니다. 카드 대전과 팩은 독립 모드 MWENT를 설치하세요. 이전 통합판은 레거시 뭰트입니다. [레거시 뭰트 안내](#dochi-minigames/minigames-mwent)
 
-![손패 10장과 전열·후열, 점수·패스 버튼이 보이는 MWENT 전투 시작 화면.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minigames 0.1.5 / NeoForge 1.21.1 영문 화면. 왼쪽은 점수와 라운드 표시, 아래는 내 손패, 오른쪽은 덱·묘지와 Pass round입니다. 각 진영의 두 줄은 각각 소켓 9개를 사용합니다.")
+![전열과 후열에 배치된 두 플레이어의 유닛](assets/media/guides/mwent-standalone/board.png "MWENT 0.1.1 / Fabric 26.3 · EN. 전열과 후열에 배치된 두 플레이어의 유닛")
 
 ## 설치
 
@@ -29,7 +29,7 @@ audience: 플레이어 / 서버 운영자
 
 > Fabric 26.3에서 MWENT·DRM 0.3.5·DNPC 0.1.7·미니게임스 0.1.8을 함께 실행한 검사에서는 Loader 0.19.3에서 기동에 실패했고 0.20.1에서 통과했습니다. 이 결과는 해당 조합에 한정됩니다.
 
-미니게임스 0.1.5 전투 화면은 이전 통합판 예시입니다. [레거시 뭰트 카드 변경 이력](#mwent/releases)
+[레거시 뭰트 카드 변경 이력](#mwent/releases)
 
 ## 독립판에서 카드팩 열기
 

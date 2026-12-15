@@ -7,17 +7,17 @@ product: mwent
 category: Playing
 section: play
 status: Guide
-version: 0.1.6
+version: 0.1.1
 audience: Players
 ---
 
 ## Victory and the battlefield
 
-Win **two rounds** in a match lasting up to three rounds. Each player has front and back rows with nine fixed sockets per row. Your score is the current power of units remaining on your board. Armor, Shield and Supply do not directly add points. The scenarios, locations and traps introduced in 0.1.5 occupy sockets without adding unit power.
+Win **two rounds** in a match lasting up to three rounds. Each player has front and back rows with nine fixed sockets per row. Your score is the current power of units remaining on your board. Armor, Shield and Supply do not directly add points. The scenarios, locations and traps occupy sockets without adding unit power.
 
 When both players pass, compare scores. The higher score earns a round win; a tied round gives both players a win. The whole match can therefore finish as a draw.
 
-![MWENT battle with ten hand cards, front/back rows, scores and the pass control.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minigames 0.1.5 / NeoForge 1.21.1, English UI. Scores and round markers are left, your hand is below, and decks, graveyards and Pass round are right. Each side has two rows of nine sockets.")
+![Choose a card from your hand at the bottom and look for an open space on your side.](assets/media/guides/mwent-standalone/hand.png "MWENT 0.1.1 / Fabric 26.3 · EN. Choose a card from your hand at the bottom and look for an open space on your side.")
 
 ## 1. Select a deck and mulligan
 
@@ -27,9 +27,9 @@ Later rounds draw up to three cards while the deck has cards left. The hand limi
 
 ## 2. Play a card on your turn
 
-The first player may use the **opening tactic** chosen during preparation once. It is separate from playing a hand card, and 0.1.6 offers five choices. See [selection and actual use](#mwent/version-0-1-6) for Golem seal core turning into a four-power Golem in the same socket.
+The player who goes first after the coin toss can use an opening tactic separately from their hand.
 
-![Use Golem seal core and watch a four-power Golem appear in the same socket.](assets/media/guides/extra-videos-20261106/mwent-golem.mp4 "Minigames 0.1.6 / NeoForge 1.21.1, English UI. This is the first player’s opening tactic; board power changes from 0 to 4.")
+![Play a card from your hand to place its unit on the field.](assets/media/guides/mwent-standalone/play.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Play a card from your hand to place its unit on the field.")
 
 1. Select a hand card. Right-click first to inspect its abilities and current status.
 2. Place units in a legal empty socket. Rows and immediate neighbors can affect abilities.

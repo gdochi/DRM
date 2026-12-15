@@ -7,7 +7,7 @@ product: mwent
 category: Facções e cartas
 section: cards
 status: Guia
-version: 0.1.6
+version: 0.1.1
 audience: Jogadores
 translationSource: en
 translationMethod: assisted
@@ -29,14 +29,14 @@ Impressões regulares e animadas são itens físicos separados e contagens próp
 
 ## Criar um deck
 
-![O navegador do deck de preparação, com filtros predefinidos à esquerda e cartões Companion Chorus, contagens e provisões à direita.](assets/media/guides/minigames-015-neo1211/minigames-mwent-play.png "Jogo de teste em Minigames 0.1.5 / NeoForge 1.21.1. Use este deck abre a preparação com o deck selecionado. Meus decks encontram seus decks salvos.")
+![Filtre por facção na enciclopédia e confira as provisões e o limite de cópias à direita.](assets/media/guides/mwent-standalone/collection.png "MWENT 0.1.1 / Fabric 26.3 · EN. Filtre por facção na enciclopédia e confira as provisões e o limite de cópias à direita.")
 
 1. Abra **My Decks → New Deck** do cofre, enciclopédia ou preparação de batalha.
 2. Escolha uma facção e verifique o líder e o limite de provisão.
 3. Adicione cartas de facção ou neutras, nomeie o baralho e salve-o.
 4. Selecione o baralho salvo antes de uma partida. Corrigir requisitos incompletos ou faltar cópias de propriedade primeiro.
 
-Em 0.1.6 preparação, também escolher um dos [Cinco táticas de abertura](#mwent/version-0-1-6). É separado de cartas de mão e é colocado para o jogador que ganha o primeiro lance de moeda.
+Combine cartas da sua facção com cartas neutras.
 
 | Exigência | Deck completo |
 | --- | --- |
@@ -50,16 +50,16 @@ Em 0.1.6 preparação, também escolher um dos [Cinco táticas de abertura](#mwe
 
 Economize até 16 decks. Os rascunhos incompletos podem ser salvos, mas não podem entrar automaticamente em uma correspondência. A mudança de facção limpa a composição e requer um novo líder; mudando apenas o líder preserva os cartões e verifica novamente o novo limite.
 
-![Preparação do convés com facção, líder e provisões à esquerda, mais/menos controles de cartas à direita e começar a partida acima.](assets/media/guides/minigames-015-neo1211/minigames-mwent-mulligan.png "Ajustar contagens com +/$, verificar o total de cartões, unidades e Provisões e, em seguida, começar a correspondência. Esta é a preparação do convés, antes da mão aberta redesenhar.")
-
 ## Enciclopédia e inspeção
 
 A enciclopédia não concede ou consome cartas. Escolha cartas para ler nomes, facções, raridade, poder, provisões e habilidades. Clique com o botão direito na batalha para mais detalhes. Distinguir valores base dos valores atuais afetados por danos ou aumentos.
 
-Cartões não usados ainda podem ser inspecionados. Um cartão opcional que aparece na lista não significa que pode ser jogado sem seu provedor. O catálogo atual contém 335 definições incorporadas e 89 definições de mods opcionais; a disponibilidade real depende de mods e ativos instalados. Slots de cartão personalizado não usados são excluídos dessas contagens.
+![Clique com o botão direito em uma carta da mão para ler as habilidades e volte à batalha.](assets/media/guides/mwent-standalone/inspect.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Clique com o botão direito em uma carta da mão para ler as habilidades e volte à batalha.")
+
+Você pode consultar cartas que ainda não possui. Confira os valores e efeitos atuais no jogo.
 
 Use o [catálogo de especificações](#mwent/card-catalog) para valores de cartas e habilidades e o [Liberar histórico](#mwent/releases) para adições e mudanças.
 
-## Se um modelo de cartão DNPC estiver faltando
+## MWENT legado · Se um modelo de cartão DNPC estiver faltando
 
 Desde 0.1.5, DNPC as configurações do modelo Gecko são lidas e as visualizações temporárias criadas durante o carregamento de ativos são atualizadas. O modelo, os ativos e as bibliotecas de renderização opcionais devem estar disponíveis; uma entrada de catálogo não instala a integração.

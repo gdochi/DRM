@@ -7,7 +7,7 @@ product: mwent
 category: Factions et cartes
 section: cards
 status: Guide
-version: 0.1.6
+version: 0.1.1
 audience: Joueurs
 translationSource: en
 translationMethod: assisted
@@ -29,14 +29,14 @@ Les tirages réguliers et animés sont des objets physiques distincts et des com
 
 ## Créer un deck
 
-![Le navigateur de deck de préparation, avec des filtres prédéfinis à gauche et des cartes Companion Chorus, compte et provisions à droite.](assets/media/guides/minigames-015-neo1211/minigames-mwent-play.png "Jouer à Test dans Minigames 0.1.5 / NeoForge 1.21.1. Utilisez cette préparation d'ouverture de deck avec le deck sélectionné ; Mes decks trouvent vos decks sauvegardés.")
+![Filtrez par faction dans l’encyclopédie et vérifiez les provisions et la limite d’exemplaires à droite.](assets/media/guides/mwent-standalone/collection.png "MWENT 0.1.1 / Fabric 26.3 · EN. Filtrez par faction dans l’encyclopédie et vérifiez les provisions et la limite d’exemplaires à droite.")
 
 1. Ouvrez **My Decks → New Deck** depuis le coffre-fort, l'encyclopédie ou la préparation au combat.
 2. Choisissez une faction et vérifiez le chef et la limite de provision.
 3. Ajoutez une faction ou des cartes neutres, nommez le deck et enregistrez-le.
 4. Sélectionnez le deck sauvegardé avant un match. Réparez d'abord les exigences incomplètes ou les copies possédées manquantes.
 
-En 0.1.6 préparation, choisissez également l'un des [Cinq tactiques d'ouverture](#mwent/version-0-1-6). Il est séparé des cartes à main et est placé pour le joueur qui gagne le tirage au sort de la pièce du premier joueur.
+Vous pouvez associer les cartes de votre faction à des cartes neutres.
 
 | Besoins | Deck complet |
 | --- | --- |
@@ -50,16 +50,16 @@ En 0.1.6 préparation, choisissez également l'un des [Cinq tactiques d'ouvertur
 
 Économisez jusqu'à seize ponts. Les brouillons incomplets peuvent être enregistrés mais ne peuvent pas entrer automatiquement une correspondance. Changer de faction efface la composition et nécessite un nouveau chef ; changer seulement le chef préserve les cartes et revérifie la nouvelle limite.
 
-![Préparation du deck avec la faction, le leader et les provisions à gauche, plus/moins les contrôles des cartes à droite et commencer le match ci-dessus.](assets/media/guides/minigames-015-neo1211/minigames-mwent-mulligan.png "Ajustez les nombres avec +/-, vérifiez le total des cartes, des unités et des provisions, puis commencez la correspondance. Il s'agit de la préparation du pont, avant l'ouverture - redessiner à la main.")
-
 ## Encyclopédie et inspection
 
 L'encyclopédie n'accorde ou ne consomme pas de cartes. Sélectionnez des cartes pour lire les noms, les factions, la rareté, le pouvoir, les provisions et les capacités. Faites un clic droit dans la bataille pour plus de détails. Distinguer les valeurs de base des valeurs actuelles affectées par les dégâts ou les boosts.
 
-Les cartes non possédées peuvent encore être inspectées. Une carte optionnelle apparaissant dans la liste ne signifie pas qu'elle peut être jouée sans son fournisseur. Le catalogue actuel contient 335 définitions intégrées et 89 définitions optionnelles ; la disponibilité réelle dépend des mods et des ressources installés. Les emplacements de cartes personnalisées inutilisés sont exclus de ces comptes.
+![Faites un clic droit sur une carte en main pour lire ses capacités, puis revenez au combat.](assets/media/guides/mwent-standalone/inspect.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Faites un clic droit sur une carte en main pour lire ses capacités, puis revenez au combat.")
+
+Vous pouvez consulter les cartes que vous ne possédez pas. Vérifiez les valeurs et effets actuels en jeu.
 
 Utilisez le [spécification catalogue](#mwent/card-catalog) pour les valeurs et les capacités des cartes [Libérer l'historique](#mwent/releases) pour les ajouts et les changements.
 
-## Si un modèle de carte DNPC est manquant
+## Ancienne version de MWENT · Si un modèle de carte DNPC est manquant
 
 Depuis 0.1.5, DNPC les paramètres du modèle Gecko sont lus et les aperçus temporaires créés pendant le chargement des ressources sont actualisés. Le modèle, les ressources et les bibliothèques de rendu optionnelles doivent être disponibles ; une entrée de catalogue n'installe pas l'intégration.

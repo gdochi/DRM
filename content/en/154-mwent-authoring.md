@@ -1,5 +1,5 @@
 ---
-title: Configure tables, cards and packs
+title: Legacy MWENT · Table, card and pack settings
 slug: authoring
 order: 1540
 description: Operator table mappings, custom cards, card packs and owned storage paths.

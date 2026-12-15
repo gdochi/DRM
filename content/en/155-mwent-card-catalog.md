@@ -1,5 +1,5 @@
 ---
-title: Card specification catalog
+title: Legacy MWENT · Card specification catalog
 slug: card-catalog
 order: 1550
 description: Power, provisions, frame, rarity, abilities and first versions for 424 definitions.

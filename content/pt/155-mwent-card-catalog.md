@@ -1,5 +1,5 @@
 ---
-title: Catálogo de especificações do cartão
+title: MWENT legado · Catálogo de cartas
 slug: card-catalog
 order: 1550
 description: Poder, provisões, moldura, raridade, habilidades e primeiras versões para 424 definições.

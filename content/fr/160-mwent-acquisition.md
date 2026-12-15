@@ -1,5 +1,5 @@
 ---
-title: MWENT achat de cartes
+title: Ancienne version de MWENT · Obtention des cartes
 slug: acquisition
 order: 1545
 description: Configurez les trades marchands, le butin de coffre, les pools pondérés et l'activation de profil.

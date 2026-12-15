@@ -1,5 +1,5 @@
 ---
-title: MWENT aquisição de cartão
+title: MWENT legado · Obtenção de cartas
 slug: acquisition
 order: 1545
 description: Configurar comércios comerciais, saques no peito, piscinas ponderadas e ativação de perfil.

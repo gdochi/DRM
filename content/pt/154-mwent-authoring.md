@@ -1,5 +1,5 @@
 ---
-title: Configurar tabelas, cartões e pacotes
+title: MWENT legado · Configuração de mesas, cartas e pacotes
 slug: authoring
 order: 1540
 description: Mapeamentos de tabelas de operadores, cartões personalizados, pacotes de cartões e caminhos de armazenamento próprios.

@@ -1,5 +1,5 @@
 ---
-title: 카드 스펙 목록
+title: 레거시 뭰트 · 카드 스펙 목록
 slug: card-catalog
 order: 1550
 description: 424종의 전력·비용·프레임·희귀도·능력과 최초 공개 버전을 정리합니다.

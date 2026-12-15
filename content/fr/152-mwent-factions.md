@@ -7,7 +7,7 @@ product: mwent
 category: Factions et cartes
 section: cards
 status: Guide
-version: 0.1.6
+version: 0.1.1
 audience: Joueurs
 translationSource: en
 translationMethod: assisted
@@ -15,11 +15,11 @@ translationMethod: assisted
 
 ## Choisissez une faction
 
-Commencez avec un préréglage et inspectez ses cartes sur la droite. **Use this deck** ouvre le constructeur, où vous pouvez ajuster les quantités, le leader et la tactique d'ouverture. Si les noms de deck ne sont pas familiers, trouvez un style de jeu dans le tableau ci-dessous et essayez le préréglage de cette faction.
+Choisissez une stratégie dans le tableau puis essayez un deck recommandé pour cette faction.
 
-![Préréglage du Chœur Compagnon d'Avalin avec filtres de faction, stratégie et mod.](assets/media/guides/minigames-016-neo1211/mwent016-faction-select.png "Minijeux 0.1.6 / NeoForge 1.21.1, interface utilisateur anglaise. Utilisez toutes les factions pour affiner la liste et inspecter les cartes sur la droite. Les préréglages de mod optionnel verrouillés ne peuvent pas être sélectionnés car leurs fournisseurs sont absents dans ce cas.")
+![Motifs et couleurs des tables des six factions](assets/media/guides/mwent-standalone/tables.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Motifs et couleurs des tables des six factions")
 
-Un deck combine sa faction choisie avec des cartes neutres. Il y a quatre préréglages de base par faction, 24 au total, et trois choix de leader par faction. Les stratégies de base ci-dessous étaient déjà présentes dans le téléchargement 0.1.1. Voir [0.1.6 changements](#mwent/version-0-1-6) pour de nouveaux scénarios, emplacements, pièges et cartes de siège.
+Vous pouvez associer les cartes de votre faction à des cartes neutres.
 
 | Faction | Principales synergies | Contre-jeu |
 | --- | --- | --- |
@@ -41,5 +41,7 @@ Les différentes catégories d'Avalin ne sont pas simplement des noms de cartes 
 ## Vérifiez votre premier deck
 
 Jumeler les moteurs avec des cartes répondant à leurs conditions: Fournir des revenus avec les dépenses, la résurrection avec des cibles de cimetière, et la croissance avec ses déclencheurs. Une plate-forme juridique peut encore ne pas produire ses synergies.
+
+![Undying Guard de Volkar gagne 1 point de puissance à la fin de votre tour si elle a de l’armure.](assets/media/guides/mwent-standalone/unit.png "MWENT 0.1.1 / Fabric 26.3 · EN. Undying Guard de Volkar gagne 1 point de puissance à la fin de votre tour si elle a de l’armure.")
 
 Changer de leader peut modifier la limite de provision. Voir [Collections et Decks](#mwent/cards-decks) et les [carte spécification catalogue](#mwent/card-catalog).

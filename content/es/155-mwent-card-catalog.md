@@ -1,5 +1,5 @@
 ---
-title: Catálogo de especificaciones de tarjetas
+title: MWENT clásico · Catálogo de cartas
 slug: card-catalog
 order: 1550
 description: Poder, provisiones, marco, rareza, habilidades y primeras versiones para las definiciones 424.

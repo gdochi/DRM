@@ -17,7 +17,7 @@ audience: Players / server operators
 
 Minigames 0.1.8 no longer includes MWENT. Install standalone MWENT for card battles and packs. The older bundled edition is Legacy MWENT. [Legacy MWENT](#dochi-minigames/minigames-mwent)
 
-![MWENT battle with ten hand cards, front/back rows, scores and the pass control.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minigames 0.1.5 / NeoForge 1.21.1, English UI. Scores and round markers are left, your hand is below, and decks, graveyards and Pass round are right. Each side has two rows of nine sockets.")
+![Both armies on the front and back rows](assets/media/guides/mwent-standalone/board.png "MWENT 0.1.1 / Fabric 26.3 · EN. Both armies on the front and back rows")
 
 ## Installation
 
@@ -29,7 +29,7 @@ Stop the server and migrate a copy first. The source tool `tools/migrate_world.p
 
 > On Fabric 26.3, the specific combination of MWENT, DRM 0.3.5, DNPC 0.1.7 and Minigames 0.1.8 failed to start on Loader 0.19.3 and started on 0.20.1. This result applies only to that combination.
 
-The Minigames 0.1.5 battle image shows the older bundled edition. [Legacy MWENT card history](#mwent/releases)
+[Legacy MWENT card history](#mwent/releases)
 
 ## Open a pack in standalone MWENT
 

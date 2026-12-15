@@ -1,6 +1,85 @@
 {
   "description": "Screenshot environments from reviewed capture records; these describe the images, not a mod compatibility matrix.",
   "captures": {
+    "assets/media/guides/mwent-standalone/board.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/mwent-standalone/hand.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 720
+    },
+    "assets/media/guides/mwent-standalone/collection.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1920,
+      "height": 1080
+    },
+    "assets/media/guides/mwent-standalone/unit.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1280,
+      "height": 804
+    },
+    "assets/media/guides/mwent-standalone/play.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1016,
+      "height": 646
+    },
+    "assets/media/guides/mwent-standalone/play.mp4": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 1016,
+      "height": 646,
+      "durationMs": 5480,
+      "poster": "assets/media/guides/mwent-standalone/play.png",
+      "webm": "assets/media/guides/mwent-standalone/play.webm"
+    },
+    "assets/media/guides/mwent-standalone/inspect.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 800,
+      "height": 616
+    },
+    "assets/media/guides/mwent-standalone/inspect.mp4": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 800,
+      "height": 616,
+      "durationMs": 7640,
+      "poster": "assets/media/guides/mwent-standalone/inspect.png",
+      "webm": "assets/media/guides/mwent-standalone/inspect.webm"
+    },
+    "assets/media/guides/mwent-standalone/tables.png": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 720,
+      "height": 550
+    },
+    "assets/media/guides/mwent-standalone/tables.mp4": {
+      "minecraft": "26.3",
+      "loader": "Fabric",
+      "locale": "en_us",
+      "width": 720,
+      "height": 550,
+      "durationMs": 8720,
+      "poster": "assets/media/guides/mwent-standalone/tables.png",
+      "webm": "assets/media/guides/mwent-standalone/tables.webm"
+    },
     "assets/media/guides/dw-034-dual-wield/gun-controls.png": {
       "minecraft": "1.20.1",
       "loader": "Forge",

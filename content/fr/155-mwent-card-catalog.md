@@ -1,5 +1,5 @@
 ---
-title: Carte de spécification catalogue
+title: Ancienne version de MWENT · Catalogue des cartes
 slug: card-catalog
 order: 1550
 description: Puissance, provisions, cadre, rareté, capacités et premières versions pour les définitions 424.

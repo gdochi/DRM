@@ -7,7 +7,7 @@ product: mwent
 category: Jogando
 section: play
 status: Guia
-version: 0.1.6
+version: 0.1.1
 audience: Jogadores
 translationSource: en
 translationMethod: assisted
@@ -15,11 +15,11 @@ translationMethod: assisted
 
 ## Vitória e o campo de batalha
 
-Vencer **duas rodadas** em uma partida com duração de até três rodadas. Cada jogador tem linhas dianteiras e traseiras com nove soquetes fixos por linha. Sua pontuação é o poder atual das unidades restantes em seu conselho. Armadura, Escudo e Abastecimento não adicionam pontos diretamente. Os cenários, locais e armadilhas introduzidos em 0.1.5 ocupar soquetes sem adicionar unidade de energia.
+Vencer **duas rodadas** em uma partida com duração de até três rodadas. Cada jogador tem linhas dianteiras e traseiras com nove soquetes fixos por linha. Sua pontuação é o poder atual das unidades restantes em seu conselho. Armadura, Escudo e Abastecimento não adicionam pontos diretamente. Os cenários, locais e armadilhas ocupam soquetes sem adicionar unidade de energia.
 
 Quando ambos os jogadores passarem, compare as pontuações. A pontuação mais alta ganha uma rodada; uma rodada empatada dá a ambos os jogadores uma vitória. A partida inteira pode terminar como um empate.
 
-![MWENT batalha com dez cartas de mão, frente / costas linhas, pontuação e o controle de passagem.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minigames 0.1.5 / NeoForge 1.21.1, interface inglesa. Pontuações e marcadores redondos são deixados, sua mão está embaixo, e decks, cemitérios e passes redondos estão certos. Cada lado tem duas fileiras de nove tomadas.")
+![Escolha uma carta na parte inferior da tela e procure um espaço livre do seu lado.](assets/media/guides/mwent-standalone/hand.png "MWENT 0.1.1 / Fabric 26.3 · EN. Escolha uma carta na parte inferior da tela e procure um espaço livre do seu lado.")
 
 ## 1. Selecione um deck e mulligan
 
@@ -29,9 +29,9 @@ Mais tarde, as rodadas desenham até três cartas enquanto o baralho ainda tem c
 
 ## 2. Jogue uma carta no seu turno.
 
-O primeiro jogador pode usar o **tática de abertura** escolhido durante a preparação uma vez. É separado de jogar uma carta de mão, e 0.1.6 oferece cinco opções. Veja. [seleção e uso real](#mwent/version-0-1-6) para o núcleo do selo Golem se transformar em um Golem de quatro potências no mesmo soquete.
+Quem começa após o cara ou coroa pode usar uma tática de abertura sem gastar uma carta da mão.
 
-![Usar Golem seal core e ver um Golem de quatro pontos surgir no mesmo espaço.](assets/media/guides/extra-videos-20261106/mwent-golem.mp4 "Minigames 0.1.6 / NeoForge 1.21.1, interface em inglês. Tática inicial do primeiro jogador; a força do tabuleiro passa de 0 para 4.")
+![Ao jogar uma carta da mão, a unidade aparece na casa escolhida.](assets/media/guides/mwent-standalone/play.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Ao jogar uma carta da mão, a unidade aparece na casa escolhida.")
 
 1. Selecione um cartão de mão. Clique com o botão direito primeiro para inspecionar suas habilidades e status atual.
 2. Coloque unidades em um soquete vazio legal. Linhas e vizinhos imediatos podem afetar habilidades.

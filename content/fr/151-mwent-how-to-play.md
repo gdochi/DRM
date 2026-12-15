@@ -7,7 +7,7 @@ product: mwent
 category: Lecture
 section: play
 status: Guide
-version: 0.1.6
+version: 0.1.1
 audience: Joueurs
 translationSource: en
 translationMethod: assisted
@@ -15,11 +15,11 @@ translationMethod: assisted
 
 ## La victoire et le champ de bataille
 
-Gagnez ** deux rounds** dans un match qui dure jusqu'à trois rounds. Chaque joueur a des rangées avant et arrière avec neuf prises fixes par rangée. Votre score est la puissance actuelle des unités restant sur votre tableau. Armure, Bouclier et Fourniture n'ajoutent pas directement de points. Les scénarios, emplacements et pièges introduits en 0.1.5 occupent les sockets sans ajouter de puissance unitaire.
+Gagnez ** deux rounds** dans un match qui dure jusqu'à trois rounds. Chaque joueur a des rangées avant et arrière avec neuf prises fixes par rangée. Votre score est la puissance actuelle des unités restant sur votre tableau. Armure, Bouclier et Fourniture n'ajoutent pas directement de points. Les scénarios, emplacements et pièges occupent les sockets sans ajouter de puissance unitaire.
 
 Lorsque les deux joueurs passent, comparez les scores. Le score le plus élevé gagne un tour; un tour à égalité donne aux deux joueurs une victoire. L'ensemble du match peut donc se terminer comme un tirage au sort.
 
-![MWENT bataille avec dix cartes de main, rangées avant / arrière, les scores et le contrôle de passe.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minijeux 0.1.5 / NeoForge 1.21.1, interface utilisateur anglaise. Les partitions et les marqueurs ronds sont à gauche, votre main est en dessous, et les ponts, les cimetières et les passes sont à droite. Chaque côté a deux rangées de neuf douilles.")
+![Choisissez une carte en bas de l’écran et repérez une case libre de votre côté.](assets/media/guides/mwent-standalone/hand.png "MWENT 0.1.1 / Fabric 26.3 · EN. Choisissez une carte en bas de l’écran et repérez une case libre de votre côté.")
 
 ## 1. Choisir un deck et un mulligan
 
@@ -29,9 +29,9 @@ Les tours suivants tirent jusqu'à trois cartes alors que le paquet a des cartes
 
 ## 2. Jouez une carte à votre tour
 
-Le premier joueur peut utiliser **tactique d'ouverture** choisi lors de la préparation une fois. Il est séparé de jouer une carte de main, et 0.1.6 offre cinq choix. Voir [sélection et utilisation réelle](#mwent/version-0-1-6) pour le noyau de joint de Golem se transformant en un Golem à quatre puissances dans la même prise.
+Le joueur qui commence après le tirage au sort peut utiliser une tactique d’ouverture sans dépenser de carte en main.
 
-![Utiliser Golem seal core et voir un Golem de puissance quatre apparaître sur la même case.](assets/media/guides/extra-videos-20261106/mwent-golem.mp4 "Minigames 0.1.6 / NeoForge 1.21.1, interface anglaise. Tactique initiale du premier joueur ; la puissance du plateau passe de 0 à 4.")
+![Jouez une carte de votre main pour placer son unité sur le terrain.](assets/media/guides/mwent-standalone/play.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Jouez une carte de votre main pour placer son unité sur le terrain.")
 
 1. Sélectionnez une carte à main. Cliquez d'abord avec le bouton droit pour inspecter ses capacités et son état actuel.
 2. Placez les unités dans une prise vide légale. Les rangées et les voisins immédiats peuvent affecter les capacités.

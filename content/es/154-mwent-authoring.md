@@ -1,5 +1,5 @@
 ---
-title: Configurar tablas, tarjetas y paquetes
+title: MWENT clásico · Configuración de mesas, cartas y sobres
 slug: authoring
 order: 1540
 description: Mapeos de tablas de operadores, tarjetas personalizadas, paquetes de tarjetas y rutas de almacenamiento propias.

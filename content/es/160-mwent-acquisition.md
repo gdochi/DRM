@@ -1,5 +1,5 @@
 ---
-title: MWENT adquisición de la tarjeta
+title: MWENT clásico · Obtención de cartas
 slug: acquisition
 order: 1545
 description: Configure operaciones comerciales, botín de pecho, piscinas ponderadas y activación de perfil.

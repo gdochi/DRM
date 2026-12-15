@@ -7,7 +7,7 @@ product: mwent
 category: Facciones y tarjetas
 section: cards
 status: Guía
-version: 0.1.6
+version: 0.1.1
 audience: Jugadores
 translationSource: en
 translationMethod: assisted
@@ -29,14 +29,14 @@ Las impresiones regulares y animadas son elementos físicos separados y cuentas 
 
 ## Crear un mazo
 
-![El navegador de la baraja de preparación, con filtros preestablecidos a la izquierda y las cartas del Coro Compañero, cuenta y proporciona a la derecha.](assets/media/guides/minigames-015-neo1211/minigames-mwent-play.png "Prueba de juego en Minigames 0.1.5 / NeoForge 1.21.1. Usa este mazo para abrir la preparación con el mazo seleccionado; Mis mazos encuentran tus mazos guardados.")
+![Filtra por facción en la enciclopedia y consulta las provisiones y el límite de copias a la derecha.](assets/media/guides/mwent-standalone/collection.png "MWENT 0.1.1 / Fabric 26.3 · EN. Filtra por facción en la enciclopedia y consulta las provisiones y el límite de copias a la derecha.")
 
 1. Abrir **My Decks → New Deck** desde la bóveda, enciclopedia o preparación de batalla.
 2. Elige una facción y comprueba el líder y el límite de provisión.
 3. Añadir facción o cartas neutrales, nombre de la cubierta y guardarlo.
 4. Selecciona el mazo guardado antes de un partido. Corrige primero los requisitos incompletos o las copias que faltan.
 
-En 0.1.6 preparación, también elegir una de [ cinco tácticas de apertura](#mwent/version-0-1-6). Está separado de las cartas de mano y se coloca para el jugador que gana el lanzamiento de la moneda del primer jugador.
+Puedes combinar cartas de tu facción con cartas neutrales.
 
 | Requisito | Cubierta completa |
 | --- | --- |
@@ -50,16 +50,16 @@ En 0.1.6 preparación, también elegir una de [ cinco tácticas de apertura](#mw
 
 Ahorra hasta dieciséis cubiertas. Los borradores incompletos se pueden guardar, pero no pueden entrar automáticamente en una partida. El cambio de facción elimina la composición y requiere un nuevo líder; cambiar solo el líder conserva las cartas y vuelve a verificar el nuevo límite.
 
-![Preparación del mazo con la facción, el líder y las disposiciones a la izquierda, más / menos controles de cartas a la derecha y el partido Begin arriba.](assets/media/guides/minigames-015-neo1211/minigames-mwent-mulligan.png "Ajustar cuentas con +/-, comprobar el total de cartas, unidades y Provisiones y, a continuación, comenzar la partida. Esta es la preparación de la cubierta, antes de la mano de apertura.")
-
 ## Enciclopedia e inspección
 
 La enciclopedia no concede ni consume cartas. Selecciona cartas para leer nombres, facciones, rarezas, poder, provisiones y habilidades. Haga clic derecho en la batalla para más detalles. Distinguir los valores base de los valores actuales afectados por daños o aumentos.
 
-Las tarjetas sin dueño todavía se pueden inspeccionar. Una carta opcional que aparece en la lista no significa que se pueda jugar sin su proveedor. El catálogo actual contiene 335 definiciones integradas y 89 definiciones de mods opcionales; la disponibilidad real depende de los mods y los activos instalados. Las ranuras de tarjetas personalizadas no utilizadas se excluyen de estos recuentos.
+![Haz clic derecho en una carta de la mano para consultar sus habilidades y vuelve al combate.](assets/media/guides/mwent-standalone/inspect.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Haz clic derecho en una carta de la mano para consultar sus habilidades y vuelve al combate.")
+
+Puedes consultar cartas que no tengas. Comprueba sus valores y efectos actuales en el juego.
 
 Utilice la [catálogo de especificación](#mwent/card-catalog) para los valores y habilidades de la tarjeta y el [Historial de lanzamientos](#mwent/releases) para adiciones y cambios.
 
-## Si falta un modelo de tarjeta DNPC
+## MWENT clásico · Si falta un modelo de tarjeta DNPC
 
 Dado que 0.1.5, DNPC se leen los ajustes del modelo Gecko y se actualizan las vistas previas temporales creadas durante la carga de activos. El modelo, los recursos y las bibliotecas de representación opcionales deben estar disponibles; una entrada de catálogo no instala la integración.

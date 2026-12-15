@@ -7,7 +7,7 @@ product: mwent
 category: Facciones y tarjetas
 section: cards
 status: Guía
-version: 0.1.6
+version: 0.1.1
 audience: Jugadores
 translationSource: en
 translationMethod: assisted
@@ -15,11 +15,11 @@ translationMethod: assisted
 
 ## Elige una facción
 
-Comience con un preajuste e inspeccione sus tarjetas a la derecha. **Use this deck** abre el constructor, donde puedes ajustar las cantidades, el líder y la táctica de apertura. Si los nombres de las barajas no están familiarizados, encuentra un estilo de juego en la tabla de abajo y prueba el preajuste de esa facción.
+Elige una estrategia de la tabla y prueba un mazo recomendado de esa facción.
 
-![Coro acompañante de Avalin con filtros de facción, estrategia y mod.](assets/media/guides/minigames-016-neo1211/mwent016-faction-select.png "Minijuegos 0.1.6 / NeoForge 1.21.1, Inglés UI. Usa Todas las facciones para reducir la lista e inspeccionar las cartas de la derecha. No se pueden seleccionar preajustes de mod opcional bloqueados porque sus proveedores están ausentes en este caso.")
+![Diseños y colores de las mesas de las seis facciones](assets/media/guides/mwent-standalone/tables.mp4 "MWENT 0.1.1 / Fabric 26.3 · EN. Diseños y colores de las mesas de las seis facciones")
 
-Una baraja combina su facción elegida con cartas neutrales. Hay cuatro preajustes básicos por facción, 24 en total y tres opciones de líder por facción. Las estrategias centrales a continuación ya estaban presentes en la carga 0.1.1. Ver [0.1.6 cambios](#mwent/version-0-1-6) para nuevos escenarios, ubicaciones, trampas y cartas de asedio.
+Puedes combinar cartas de tu facción con cartas neutrales.
 
 | Facción | Principales sinergias | Contrajuego |
 | --- | --- | --- |
@@ -41,5 +41,7 @@ Las diferentes categorías de Avalin no son simplemente diferentes nombres de ca
 ## Revisa tu primer mazo
 
 Combine motores con tarjetas que cumplan con sus condiciones: proporcione ingresos con gastos, resurrección con objetivos de cementerio y crecimiento con sus desencadenantes. Un mazo legal todavía puede fallar en producir sus sinergias.
+
+![Undying Guard de Volkar gana 1 de poder al final de tu turno si tiene armadura.](assets/media/guides/mwent-standalone/unit.png "MWENT 0.1.1 / Fabric 26.3 · EN. Undying Guard de Volkar gana 1 de poder al final de tu turno si tiene armadura.")
 
 Los líderes cambiantes pueden cambiar el límite de provisión. Véase [colecciones y cubiertas](#mwent/cards-decks) y el catálogo de especificaciones [card](#mwent/card-catalog).

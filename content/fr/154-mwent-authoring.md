@@ -1,5 +1,5 @@
 ---
-title: Configurer des tables, cartes et packs
+title: Ancienne version de MWENT · Réglages des tables, cartes et paquets
 slug: authoring
 order: 1540
 description: Mappages de table d'opérateur, cartes personnalisées, packs de cartes et chemins de stockage possédés.

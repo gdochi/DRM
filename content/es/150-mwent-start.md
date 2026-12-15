@@ -19,7 +19,7 @@ translationMethod: assisted
 
 Minigames 0.1.8 ya no incluye MWENT. Instala MWENT por separado para las partidas y los sobres. La edición anterior integrada es MWENT clásico. [MWENT clásico](#dochi-minigames/minigames-mwent)
 
-![MWENT batalla con diez cartas de mano, filas delanteras / traseras, puntuaciones y el control de pase.](assets/media/guides/minigames-015-neo1211/mwent-battle.png "Minijuegos 0.1.5 / NeoForge 1.21.1, Inglés UI. Las puntuaciones y los marcadores redondos quedan, su mano está debajo, y las cubiertas, los cementerios y el pase redondo están a la derecha. Cada lado tiene dos filas de nueve tomas.")
+![Unidades de ambos jugadores en las dos filas](assets/media/guides/mwent-standalone/board.png "MWENT 0.1.1 / Fabric 26.3 · EN. Unidades de ambos jugadores en las dos filas")
 
 ## Instalación
 
@@ -31,7 +31,7 @@ Detén el servidor y migra primero una copia. El script del código fuente `tool
 
 > En Fabric 26.3, MWENT con DRM 0.3.5, DNPC 0.1.7 y Minigames 0.1.8 no arrancó con Loader 0.19.3 y arrancó con 0.20.1. Solo se comprobó esa combinación.
 
-La captura de combate de Minigames 0.1.5 muestra la edición anterior integrada. [historial de cartas de MWENT clásico](#mwent/releases)
+[historial de cartas de MWENT clásico](#mwent/releases)
 
 ## Abrir un sobre en MWENT independiente
 
