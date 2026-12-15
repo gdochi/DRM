@@ -1,0 +1,31 @@
+{
+  "product": "mwent",
+  "version": "0.1.2",
+  "projectId": null,
+  "source": "author",
+  "publishedAt": "2026-12-15T13:04:34.814Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## MWENT\n### 0.1.2 Change Log\n#### Global\n##### Added\n* Added controls for operators to change or reset the power and provision costs of built-in cards.\n* Added personal AI presets for practice and shared AI presets that update linked tables for future matches.\n* Added global decks operators can build without owning cards and anyone can use on either side in practice.\n* Added fixed or random player decks for matches against table AI, with optional selection weights.\n* Added a book menu for MWENT editors and settings that describes each entry on hover.\n##### Changed\n* Changed MWENT settings to open separately even when Dochi RPG Maker is installed.\n* Changed table management and access to the lobby editor menu to require Creative mode.\n* Changed tables to follow normal block-breaking rules without ownership restrictions.\n* Changed the table menu to show appearance and match settings in one window over the lobby.\n* Changed the lobby to show deck selection below your portrait and practice opponent selection on the AI side.\n* Changed the lobby to let you manage participants through player portraits and the spectator list.\n* Changed the Rules Editor to group entry fees and requirements on the Entry Conditions tab.\n* Changed the Rewards tab to group payout rules with shared and individual reward conditions.\n* Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.\n##### Improved\n* Improved appearance settings with live previews of table designs and match boards.\n* Improved table deck selection with live search, faction and source filters, and previews showing card counts.\n* Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added controls for operators to change or reset the power and provision costs of built-in cards.</li>\n<li>Added personal AI presets for practice and shared AI presets that update linked tables for future matches.</li>\n<li>Added global decks operators can build without owning cards and anyone can use on either side in practice.</li>\n<li>Added fixed or random player decks for matches against table AI, with optional selection weights.</li>\n<li>Added a book menu for MWENT editors and settings that describes each entry on hover.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed MWENT settings to open separately even when Dochi RPG Maker is installed.</li>\n<li>Changed table management and access to the lobby editor menu to require Creative mode.</li>\n<li>Changed tables to follow normal block-breaking rules without ownership restrictions.</li>\n<li>Changed the table menu to show appearance and match settings in one window over the lobby.</li>\n<li>Changed the lobby to show deck selection below your portrait and practice opponent selection on the AI side.</li>\n<li>Changed the lobby to let you manage participants through player portraits and the spectator list.</li>\n<li>Changed the Rules Editor to group entry fees and requirements on the Entry Conditions tab.</li>\n<li>Changed the Rewards tab to group payout rules with shared and individual reward conditions.</li>\n<li>Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved appearance settings with live previews of table designs and match boards.</li>\n<li>Improved table deck selection with live search, faction and source filters, and previews showing card counts.</li>\n<li>Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.</li>\n</ul>"
+}

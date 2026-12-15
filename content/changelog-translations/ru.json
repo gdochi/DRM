@@ -2151,5 +2151,22 @@
   "Improved stat and effect icons in card details and made Korean text easier to read on cards, battle controls and match results.": "Улучшены значки характеристик и эффектов в сведениях о картах. Корейский текст на картах, элементах управления боем и экране результатов стало легче читать.",
   "Improved card artwork with faction backgrounds, updated inventory portraits and more detailed battlefield miniatures.": "Добавлены фракционные фоны карт, обновлены портреты в инвентаре и повышена детализация миниатюр на поле боя.",
   "Improved battle feedback with distinct sounds and pixel effects for card abilities.": "По характерным звукам и пиксельным эффектам теперь легче различать способности карт в бою.",
-  "Improved server joining by reusing unchanged custom cards on return visits.": "При повторном подключении к серверу игра использует уже загруженные данные неизменённых пользовательских карт."
+  "Improved server joining by reusing unchanged custom cards on return visits.": "При повторном подключении к серверу игра использует уже загруженные данные неизменённых пользовательских карт.",
+  "Added controls for operators to change or reset the power and provision costs of built-in cards.": "Операторы могут менять и сбрасывать силу и стоимость в провизии у встроенных карт.",
+  "Added personal AI presets for practice and shared AI presets that update linked tables for future matches.": "Добавлены личные наборы настроек ИИ для тренировок и общие наборы настроек ИИ. Изменения общих настроек действуют за связанными столами со следующей партии.",
+  "Added global decks operators can build without owning cards and anyone can use on either side in practice.": "Операторы могут собирать глобальные колоды, даже если у них нет этих карт. На тренировке любой игрок может выбрать такую колоду для себя или для ИИ.",
+  "Added fixed or random player decks for matches against table AI, with optional selection weights.": "В партиях против ИИ за столом игроку можно назначить фиксированную или случайную колоду. При желании можно задать вес каждой колоды при случайном выборе.",
+  "Added a book menu for MWENT editors and settings that describes each entry on hover.": "В новом меню книги можно открыть редакторы и настройки MWENT. При наведении курсора на пункт меню появляется его описание.",
+  "Changed MWENT settings to open separately even when Dochi RPG Maker is installed.": "Настройки MWENT теперь открываются отдельно, даже если установлен Dochi RPG Maker.",
+  "Changed table management and access to the lobby editor menu to require Creative mode.": "Для управления столами и доступа к меню редакторов в лобби теперь нужен творческий режим.",
+  "Changed tables to follow normal block-breaking rules without ownership restrictions.": "Столы теперь можно ломать по обычным правилам разрушения блоков независимо от владельца.",
+  "Changed the table menu to show appearance and match settings in one window over the lobby.": "В меню стола настройки внешнего вида и матча теперь собраны в одном окне поверх лобби.",
+  "Changed the lobby to show deck selection below your portrait and practice opponent selection on the AI side.": "В лобби выбор колоды теперь расположен под вашим портретом, а выбор соперника для тренировки — на стороне ИИ.",
+  "Changed the lobby to let you manage participants through player portraits and the spectator list.": "Управлять участниками в лобби теперь можно через портреты игроков и список зрителей.",
+  "Changed the Rules Editor to group entry fees and requirements on the Entry Conditions tab.": "В редакторе правил вступительные взносы и требования к участникам собраны на вкладке «Условия участия».",
+  "Changed the Rewards tab to group payout rules with shared and individual reward conditions.": "На вкладке «Награды» собраны правила выдачи наград и общие и индивидуальные условия их получения.",
+  "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "В редакторе правил скрыты элементы управления GUI Maker. Прежние настройки макета сохранены.",
+  "Improved appearance settings with live previews of table designs and match boards.": "В настройках внешнего вида можно в реальном времени оценить оформление столов и игровых полей.",
+  "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "При выборе колоды за столом доступны поиск по мере ввода, фильтры по фракции и источнику и предпросмотр с указанием количества карт.",
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "На вкладке «Способности» в редакторе карт появилось краткое описание эффектов, а для списка карт стало больше места."
 }

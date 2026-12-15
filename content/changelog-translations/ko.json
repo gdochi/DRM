@@ -2151,5 +2151,22 @@
   "Improved stat and effect icons in card details and made Korean text easier to read on cards, battle controls and match results.": "카드 상세 정보의 능력치와 효과 아이콘을 다듬고 카드, 전투 조작부, 대전 결과에서 한글 가독성을 높였습니다.",
   "Improved card artwork with faction backgrounds, updated inventory portraits and more detailed battlefield miniatures.": "카드에 진영별 배경을 적용하고 인벤토리 초상화를 교체했으며 전장 미니어처를 더 세밀하게 표현했습니다.",
   "Improved battle feedback with distinct sounds and pixel effects for card abilities.": "카드 능력마다 구분되는 소리와 픽셀 효과를 추가해 전투 중 발동 여부를 알아보기 쉬워졌습니다.",
-  "Improved server joining by reusing unchanged custom cards on return visits.": "서버에 다시 접속할 때 변경되지 않은 커스텀 카드 데이터를 재사용하도록 개선했습니다."
+  "Improved server joining by reusing unchanged custom cards on return visits.": "서버에 다시 접속할 때 변경되지 않은 커스텀 카드 데이터를 재사용하도록 개선했습니다.",
+  "Added controls for operators to change or reset the power and provision costs of built-in cards.": "운영자가 기본 카드의 전투력과 편성 비용을 변경하거나 초기화할 수 있습니다.",
+  "Added personal AI presets for practice and shared AI presets that update linked tables for future matches.": "연습용 개인 AI 프리셋과 공유 AI 프리셋을 추가했습니다. 공유 프리셋을 수정하면 연결된 테이블의 다음 대전부터 적용됩니다.",
+  "Added global decks operators can build without owning cards and anyone can use on either side in practice.": "운영자는 카드를 보유하지 않아도 글로벌 덱을 만들 수 있습니다. 누구나 연습 대전에서 자신이나 상대 AI에게 글로벌 덱을 지정할 수 있습니다.",
+  "Added fixed or random player decks for matches against table AI, with optional selection weights.": "테이블 AI와 대전할 때 플레이어 덱을 고정하거나 무작위로 배정할 수 있습니다. 덱별로 선택 가중치도 설정할 수 있습니다.",
+  "Added a book menu for MWENT editors and settings that describes each entry on hover.": "MWENT 편집기와 설정을 여는 책 메뉴를 추가했습니다. 항목에 마우스를 올리면 설명이 표시됩니다.",
+  "Changed MWENT settings to open separately even when Dochi RPG Maker is installed.": "Dochi RPG Maker가 설치되어 있어도 MWENT 설정이 별도로 열립니다.",
+  "Changed table management and access to the lobby editor menu to require Creative mode.": "이제 크리에이티브 모드에서만 테이블을 관리하고 로비의 편집기 메뉴를 열 수 있습니다.",
+  "Changed tables to follow normal block-breaking rules without ownership restrictions.": "이제 테이블 소유자와 관계없이 일반 블록 파괴 규칙에 따라 테이블을 부술 수 있습니다.",
+  "Changed the table menu to show appearance and match settings in one window over the lobby.": "로비 위에 열리는 테이블 메뉴에서 외형과 대전 설정을 한 창에 표시합니다.",
+  "Changed the lobby to show deck selection below your portrait and practice opponent selection on the AI side.": "로비에서 내 초상화 아래에 덱 선택 메뉴를, AI 쪽에 연습 상대 선택 메뉴를 배치했습니다.",
+  "Changed the lobby to let you manage participants through player portraits and the spectator list.": "로비에서 플레이어 초상화와 관전자 목록을 통해 참가자를 관리할 수 있습니다.",
+  "Changed the Rules Editor to group entry fees and requirements on the Entry Conditions tab.": "규칙 편집기의 입장 조건 탭에 입장료와 입장 요건을 모았습니다.",
+  "Changed the Rewards tab to group payout rules with shared and individual reward conditions.": "보상 탭에 지급 규칙과 공통·개인별 보상 조건을 모았습니다.",
+  "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "규칙 편집기에서 기존 레이아웃 설정을 유지하면서 GUI Maker 조작 항목을 숨겼습니다.",
+  "Improved appearance settings with live previews of table designs and match boards.": "외형 설정에서 테이블 디자인과 대전 보드를 실시간으로 미리 볼 수 있습니다.",
+  "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "테이블에서 덱을 선택할 때 실시간 검색과 진영·출처 필터를 사용할 수 있으며 미리 보기에서 카드 수를 확인할 수 있습니다.",
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "카드 편집기의 능력 탭에 효과 요약을 추가하고 카드 목록 영역을 넓혔습니다."
 }

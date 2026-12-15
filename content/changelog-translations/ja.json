@@ -2151,5 +2151,22 @@
   "Improved stat and effect icons in card details and made Korean text easier to read on cards, battle controls and match results.": "カード詳細のステータスと効果のアイコンを改良し、カード、戦闘操作、対戦結果の韓国語を読みやすくしました。",
   "Improved card artwork with faction backgrounds, updated inventory portraits and more detailed battlefield miniatures.": "カードに陣営別の背景を追加し、インベントリの肖像を更新して戦場のミニチュアを精細にしました。",
   "Improved battle feedback with distinct sounds and pixel effects for card abilities.": "カード能力ごとに異なる効果音とピクセル演出で発動を判別しやすくしました。",
-  "Improved server joining by reusing unchanged custom cards on return visits.": "サーバー再接続時に変更のないカスタムカードを再利用するようにしました。"
+  "Improved server joining by reusing unchanged custom cards on return visits.": "サーバー再接続時に変更のないカスタムカードを再利用するようにしました。",
+  "Added controls for operators to change or reset the power and provision costs of built-in cards.": "オペレーターが標準カードの戦力と編成コストを変更したり、初期値に戻したりできるようになりました。",
+  "Added personal AI presets for practice and shared AI presets that update linked tables for future matches.": "練習用の個人用AIプリセットと共有AIプリセットを追加しました。共有プリセットの変更は、連携したテーブルで次の対戦から反映されます。",
+  "Added global decks operators can build without owning cards and anyone can use on either side in practice.": "オペレーターは未所持のカードでもグローバルデッキを組めます。練習では誰でも自分と相手のAIのどちらにも指定できます。",
+  "Added fixed or random player decks for matches against table AI, with optional selection weights.": "テーブルのAIと対戦する際、プレイヤーのデッキを固定するか、ランダムに選べます。選出確率の重みも設定できます。",
+  "Added a book menu for MWENT editors and settings that describes each entry on hover.": "MWENTの各エディターと設定を開く本のメニューを追加しました。項目にカーソルを合わせると説明が表示されます。",
+  "Changed MWENT settings to open separately even when Dochi RPG Maker is installed.": "Dochi RPG Makerを導入していても、MWENTの設定は個別に開くようになりました。",
+  "Changed table management and access to the lobby editor menu to require Creative mode.": "テーブルの管理とロビーのエディターメニューの利用にはクリエイティブモードが必要になりました。",
+  "Changed tables to follow normal block-breaking rules without ownership restrictions.": "所有者に関係なく、通常のブロックと同じルールでテーブルを壊せるようになりました。",
+  "Changed the table menu to show appearance and match settings in one window over the lobby.": "ロビーに重ねて表示されるテーブルメニューで、外観と対戦の設定を一つのウィンドウにまとめました。",
+  "Changed the lobby to show deck selection below your portrait and practice opponent selection on the AI side.": "ロビーのデッキ選択を自分のポートレートの下に、練習相手の選択をAI側に移しました。",
+  "Changed the lobby to let you manage participants through player portraits and the spectator list.": "ロビーでプレイヤーのポートレートと観戦者リストから参加者を管理できるようになりました。",
+  "Changed the Rules Editor to group entry fees and requirements on the Entry Conditions tab.": "ルールエディターの「参加条件」タブに参加費と参加要件をまとめました。",
+  "Changed the Rewards tab to group payout rules with shared and individual reward conditions.": "「報酬」タブに配布ルールと共通・個別の報酬条件をまとめました。",
+  "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "既存のレイアウト設定を維持したまま、ルールエディターのGUI Makerの操作項目を非表示にしました。",
+  "Improved appearance settings with live previews of table designs and match boards.": "外観設定でテーブルのデザインと対戦ボードをリアルタイムでプレビューできます。",
+  "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "テーブルでのデッキ選択にリアルタイム検索と勢力・入手元の絞り込みを追加し、プレビューにカード枚数を表示するようにしました。",
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "カードエディターの「能力」タブに効果の概要を追加し、カード一覧の表示領域を広げました。"
 }

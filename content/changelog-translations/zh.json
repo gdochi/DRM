@@ -2151,5 +2151,22 @@
   "Improved stat and effect icons in card details and made Korean text easier to read on cards, battle controls and match results.": "优化了卡牌详情中的属性和效果图标，提高了卡牌、战斗控件和对战结果中韩文的可读性。",
   "Improved card artwork with faction backgrounds, updated inventory portraits and more detailed battlefield miniatures.": "新增阵营背景，更新了物品栏中的卡牌肖像，战场上的微缩模型也更加精细。",
   "Improved battle feedback with distinct sounds and pixel effects for card abilities.": "各种卡牌能力现在有不同的音效和像素特效，便于辨别战斗中触发的能力。",
-  "Improved server joining by reusing unchanged custom cards on return visits.": "重新加入服务器时会复用未更改的自定义卡牌数据。"
+  "Improved server joining by reusing unchanged custom cards on return visits.": "重新加入服务器时会复用未更改的自定义卡牌数据。",
+  "Added controls for operators to change or reset the power and provision costs of built-in cards.": "管理员现在可以修改或重置内置卡牌的战力和组牌费用。",
+  "Added personal AI presets for practice and shared AI presets that update linked tables for future matches.": "新增练习用的个人 AI 预设和共享 AI 预设。修改共享预设后，关联牌桌将从下一场对战起应用更改。",
+  "Added global decks operators can build without owning cards and anyone can use on either side in practice.": "管理员无需拥有卡牌即可组建全局牌组。练习时，任何人都可以为自己或对手 AI 指定全局牌组。",
+  "Added fixed or random player decks for matches against table AI, with optional selection weights.": "与牌桌 AI 对战时，可为玩家指定固定牌组或随机分配牌组，还可设置各牌组的抽取权重。",
+  "Added a book menu for MWENT editors and settings that describes each entry on hover.": "新增书本菜单，可打开 MWENT 的各个编辑器和设置。将鼠标悬停在菜单项上即可查看说明。",
+  "Changed MWENT settings to open separately even when Dochi RPG Maker is installed.": "即使安装了 Dochi RPG Maker，MWENT 设置也会单独打开。",
+  "Changed table management and access to the lobby editor menu to require Creative mode.": "现在只有在创造模式下才能管理牌桌和打开大厅中的编辑器菜单。",
+  "Changed tables to follow normal block-breaking rules without ownership restrictions.": "破坏牌桌时不再受所有权限制，按普通方块的破坏规则处理。",
+  "Changed the table menu to show appearance and match settings in one window over the lobby.": "牌桌菜单现在会在大厅上方的同一窗口中显示外观和对战设置。",
+  "Changed the lobby to show deck selection below your portrait and practice opponent selection on the AI side.": "大厅中的牌组选择已移至自己的头像下方，练习对手选择已移至 AI 一侧。",
+  "Changed the lobby to let you manage participants through player portraits and the spectator list.": "现在可在大厅中通过玩家头像和观战者列表管理参与者。",
+  "Changed the Rules Editor to group entry fees and requirements on the Entry Conditions tab.": "规则编辑器现将入场费和入场要求集中在“入场条件”选项卡中。",
+  "Changed the Rewards tab to group payout rules with shared and individual reward conditions.": "“奖励”选项卡现集中显示发放规则以及公共和个人奖励条件。",
+  "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "规则编辑器现已隐藏 GUI Maker 控件，并保留原有的布局设置。",
+  "Improved appearance settings with live previews of table designs and match boards.": "外观设置现支持实时预览牌桌设计和对战棋盘。",
+  "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "在牌桌选择牌组时，现可实时搜索、按阵营和来源筛选，并在预览中查看卡牌数量。",
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "卡牌编辑器的“能力”选项卡新增了效果摘要，并扩大了卡牌列表的显示区域。"
 }
