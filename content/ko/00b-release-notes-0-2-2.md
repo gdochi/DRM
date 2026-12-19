@@ -34,6 +34,6 @@ DRM 서버 에셋의 PNG와 리소스팩 텍스처를 구분해 해석하며 다
 
 ## 새 지도 애드온
 
-[MapIcon Integration 0.1.0](#dochi-mapicon-integration/mapicon-setup)은 별도 설치하는 DRM 애드온입니다. Xaero 지도 아이콘을 JSON 타입·파일·NPC별로 설정하며 Core만 설치해서 지도 아이콘 기능이 생기지는 않습니다.
+[MapIcon Integration 0.1.0 (DWA)](#dochi-world-atlas/dwa-npc-icons)은 별도 설치하는 DRM 애드온입니다. Xaero 지도 아이콘을 JSON 타입·파일·NPC별로 설정하며 Core만 설치해서 지도 아이콘 기능이 생기지는 않습니다.
 
 기존 [0.2.1 변경 기록](#core/release-0-2-1)은 NPC Shop 재고와 GUI 타일 설정의 당시 안내로 보존합니다.

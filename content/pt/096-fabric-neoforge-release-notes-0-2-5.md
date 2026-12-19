@@ -38,6 +38,6 @@ DRM Núcleo para Minecraft 1.21.1 / Java 21 foi **0.2.5** em Fabric e NeoForge. 
 | --- | --- |
 | Cobblemon Editor 0.2.4 | [Battle Scheduler](#drm-cobblemon-editor/cobblemon-battle-scheduler), estágios de bloco/FX, treinadores e NPCs de serviço |
 | Minijogos 0.1.0 | [Monty Hall, slots e memória ](#dochi-minigames/minigames-setup), taxas de entrada/recompensas e NPC/ligações de diálogo |
-| MapIcon Integração 0.1.0 | [Xaero map icons](#dochi-mapicon-integration/mapicon-setup), regras JSON e configurações por NPC |
+| MapIcon Integration 0.1.0 (DWA) | [Xaero map icons](#dochi-world-atlas/dwa-npc-icons), regras JSON e configurações por NPC |
 
 Instale cada addon separadamente e satisfaça a dependência necessária do Core CustomNPCs. O mais cedo [0.2.4 gravar](#core-fabric/release-notes-0-2-4) permanece disponível para restock-relógio e GUI-tiling mudanças.

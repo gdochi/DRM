@@ -32,7 +32,7 @@ Créez des PNJ avec **DNPC**. ** CustomNPCs est indisponible sur 26.3 ** DRM et 
 | Créer un PNJ enregistré à partir d'un bloc | Spawn Control + DRM + DNPC |
 | Effets d'armure de PNJ | Real Armor et un mod PNJ supporté |
 | Minijeux/MWENT tableaux | Minigames |
-| Icônes de carte PNJ | DRM + MapIcon + une carte prise en charge |
+| Icônes de carte PNJ | [DWA](#dochi-world-atlas/dwa-npc-icons) + DRM + DNPC. Les cartes externes sont facultatives. |
 
 Cobblemon L'éditeur et DW/DWE ne sont pas inclus comme mods 26.3 ici. Utilisez leurs guides plus anciens 1.21.1 / 1.20.1.
 

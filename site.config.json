@@ -1,7 +1,7 @@
 {
   "title": "Dochi's Wiki",
   "brand": "Dochi's Wiki",
-  "description": "Documentation for Dochi mods: RPG Maker, NPC Core, Cobblemon Editor, BattleWorks, Warfare, Spawn Control, Real Armor, Minigames and MapIcon Integration.",
+  "description": "Documentation for Dochi mods: RPG Maker, NPC Core, Cobblemon Editor, BattleWorks, Warfare, Spawn Control, Real Armor, Minigames and World Atlas (DWA).",
   "defaultLocale": "en",
   "fallbackLocale": "en",
   "startPages": {
@@ -16,7 +16,7 @@
     "dochi-real-armor": "dochi-real-armor-setup",
     "dochi-minigames": "minigames-setup",
     "mwent": "start",
-    "dochi-mapicon-integration": "mapicon-setup"
+    "dochi-world-atlas": "dwa-start"
   },
   "homeTasks": [
     {
@@ -347,18 +347,24 @@
       "curseForgeUrl": "https://www.curseforge.com/minecraft/mc-mods/dochi-real-armor"
     },
     {
-      "id": "dochi-mapicon-integration",
-      "label": "Dochi's MapIcon Integration",
-      "label_ko": "Dochi's MapIcon Integration",
-      "shortLabel": "MapIcon",
-      "shortLabel_ko": "지도 아이콘",
-      "description": "Mark NPC shops, trainers and services with icons on your map.",
-      "description_ko": "상점·트레이너·안내 NPC를 지도 아이콘으로 알아보기 쉽게 표시합니다.",
-      "product": "dochi-mapicon-integration",
-      "curseForgeUrl": "https://www.curseforge.com/minecraft/mc-mods/dochi-s-mapicon-integration",
-      "logo": "assets/mod-logos/dochi_mapicon_integration.png",
-      "logoAlt": "Dochi's MapIcon Integration logo",
-      "logoAlt_ko": "Dochi's MapIcon Integration 로고"
+      "id": "dochi-world-atlas",
+      "label": "Dochi's World Atlas",
+      "label_ko": "Dochi's World Atlas",
+      "shortLabel": "DWA",
+      "shortLabel_ko": "DWA",
+      "description": "Explore with a world map and minimap, follow quests, save private pings and share places.",
+      "description_ko": "월드맵과 미니맵으로 길을 찾고, 퀘스트를 추적하고, 나만의 핑과 모두의 장소를 관리하세요.",
+      "product": "dochi-world-atlas",
+      "curseForgeUrl": "https://www.curseforge.com/minecraft/mc-mods/dochi-s-world-atlas",
+      "logo": "assets/mod-logos/dochi_world_atlas.png",
+      "logoAlt": "Dochi's World Atlas logo",
+      "logoAlt_ko": "Dochi's World Atlas 로고",
+      "description_es": "Explora con el mapa y el minimapa, sigue misiones, guarda marcas privadas y comparte lugares.",
+      "description_fr": "Explorez la carte et la minicarte, suivez vos quêtes, placez des repères privés et partagez des lieux.",
+      "description_pt": "Explore o mapa e o minimapa, acompanhe missões, salve marcadores pessoais e compartilhe locais.",
+      "description_ja": "ワールドマップとミニマップで探索し、クエストの追跡や個人ピンの保存、場所の共有ができます。",
+      "description_zh": "用世界地图和小地图探路，追踪任务，保存个人标记，共享地点。",
+      "description_ru": "Исследуйте мир с картой и мини-картой, отслеживайте задания, ставьте личные метки и делитесь местами."
     }
   ],
   "locales": {
@@ -381,12 +387,12 @@
     "en": {
       "label": "English",
       "shortLabel": "EN",
-      "description": "Documentation hub for Dochi's RPG Maker and Dochi mods: Cobblemon Editor, BattleWorks, Warfare, Spawn Control, Real Armor, Minigames and MapIcon Integration."
+      "description": "Documentation hub for Dochi's RPG Maker and Dochi mods: Cobblemon Editor, BattleWorks, Warfare, Spawn Control, Real Armor, Minigames and World Atlas (DWA)."
     },
     "ko": {
       "label": "한국어",
       "shortLabel": "KO",
-      "description": "Dochi RPG Maker와 Cobblemon Editor·BattleWorks·Warfare·Spawn Control·Real Armor·Minigames·MapIcon Integration 문서 허브입니다."
+      "description": "Dochi RPG Maker와 Cobblemon Editor·BattleWorks·Warfare·Spawn Control·Real Armor·Minigames·World Atlas (DWA) 문서 허브입니다."
     },
     "ru": {
       "label": "Русский",
@@ -1523,35 +1529,66 @@
         }
       ]
     },
-    "dochi-mapicon-integration": {
-      "label": "Dochi's MapIcon Integration",
-      "label_ko": "Dochi's MapIcon Integration",
-      "shortLabel": "MapIcon",
-      "shortLabel_ko": "지도 아이콘",
-      "description": "Mark NPC shops, trainers and services with icons on your map.",
-      "description_ko": "상점·트레이너·안내 NPC를 지도 아이콘으로 알아보기 쉽게 표시합니다.",
+    "dochi-world-atlas": {
+      "label": "Dochi's World Atlas",
+      "label_ko": "Dochi's World Atlas",
+      "shortLabel": "DWA",
+      "shortLabel_ko": "DWA",
+      "description": "Explore with a world map and minimap, follow quests, save private pings and share places.",
+      "description_ko": "월드맵과 미니맵으로 길을 찾고, 퀘스트를 추적하고, 나만의 핑과 모두의 장소를 관리하세요.",
       "accent": "blue",
       "sections": [
         {
-          "id": "setup",
-          "label": "Setup",
-          "label_ko": "설치와 시작",
-          "description": "Get the required mods and make your first working example.",
-          "description_ko": "필요한 모드를 설치하고 첫 작업을 완성합니다."
+          "id": "explore",
+          "label": "Exploration",
+          "label_ko": "지도와 탐험",
+          "label_es": "Exploración",
+          "label_fr": "Exploration",
+          "label_pt": "Exploração",
+          "label_ja": "探索",
+          "label_zh": "探索",
+          "label_ru": "Исследование",
+          "description": "Install DWA, read the maps and follow a ping.",
+          "description_ko": "DWA를 설치하고 지형을 읽으며 목적지를 찾아갑니다."
         },
         {
-          "id": "editor",
-          "label": "Icons and Rules",
-          "label_ko": "아이콘과 규칙",
-          "description": "Find controls and change your saved setup.",
-          "description_ko": "편집 화면의 조작과 설정을 익힙니다."
+          "id": "display",
+          "label": "Map styles and radar",
+          "label_ko": "지도 꾸미기와 레이더",
+          "label_es": "Estilos y radar",
+          "label_fr": "Styles et radar",
+          "label_pt": "Estilos e radar",
+          "label_ja": "スタイルとレーダー",
+          "label_zh": "样式与雷达",
+          "label_ru": "Стили и радар",
+          "description": "Customize terrain, frames, markers and textures.",
+          "description_ko": "지형, 프레임, 아이콘과 PNG를 바꿉니다."
         },
         {
-          "id": "operations",
-          "label": "Files and Troubleshooting",
-          "label_ko": "파일과 문제 해결",
-          "description": "Find saved files, move work and fix problems.",
-          "description_ko": "저장한 파일을 찾거나 옮기고 문제를 해결합니다."
+          "id": "quests",
+          "label": "Quest tracking",
+          "label_ko": "퀘스트 추적",
+          "label_es": "Seguimiento de misiones",
+          "label_fr": "Suivi des quêtes",
+          "label_pt": "Acompanhamento de missões",
+          "label_ja": "クエスト追跡",
+          "label_zh": "任务追踪",
+          "label_ru": "Отслеживание заданий",
+          "description": "Follow DRM and FTB Quests objectives.",
+          "description_ko": "DRM과 FTB Quests의 목표를 찾아갑니다."
+        },
+        {
+          "id": "server",
+          "label": "Shared places and server settings",
+          "label_ko": "공유 장소와 서버 운영",
+          "label_es": "Lugares y servidor",
+          "label_fr": "Lieux et serveur",
+          "label_pt": "Locais e servidor",
+          "label_ja": "共有地点とサーバー",
+          "label_zh": "共享地点与服务器",
+          "label_ru": "Общие места и сервер",
+          "description": "Publish places, set permissions and manage NPC icons.",
+          "description_ko": "공유 장소를 등록하고 서버 정책과 NPC 아이콘을 관리합니다."
         },
         {
           "id": "releases",
@@ -1572,7 +1609,13 @@
           "label_ja": "更新履歴",
           "description_ja": "バージョンごとの変更記録とリリース情報です。"
         }
-      ]
+      ],
+      "description_es": "Explora con el mapa y el minimapa, sigue misiones, guarda marcas privadas y comparte lugares.",
+      "description_fr": "Explorez la carte et la minicarte, suivez vos quêtes, placez des repères privés et partagez des lieux.",
+      "description_pt": "Explore o mapa e o minimapa, acompanhe missões, salve marcadores pessoais e compartilhe locais.",
+      "description_ja": "ワールドマップとミニマップで探索し、クエストの追跡や個人ピンの保存、場所の共有ができます。",
+      "description_zh": "用世界地图和小地图探路，追踪任务，保存个人标记，共享地点。",
+      "description_ru": "Исследуйте мир с картой и мини-картой, отслеживайте задания, ставьте личные метки и делитесь местами."
     },
     "dochi-npc-core": {
       "label": "Dochi's NPC Core",

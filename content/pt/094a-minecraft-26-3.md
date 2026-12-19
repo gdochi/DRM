@@ -32,7 +32,7 @@ Crie NPCs com **DNPC**. **CustomNPCs não está disponível em 26.3.** DRM e DNP
 | Espalhe um NPC salvo de um bloco | Spawn Control + DRM + DNPC |
 | Efeitos de armadura NPC | Real Armor e um mod NPC suportado |
 | Minijogos/MWENT tabelas | Minijogos |
-| ícones de mapa NPC | DRM + MapIcon + um mapa suportado |
+| ícones de mapa NPC | [DWA](#dochi-world-atlas/dwa-npc-icons) + DRM + DNPC. Mapas externos são opcionais. |
 
 Cobblemon Editor e DW/DWE não estão incluídos como 26.3 Mods aqui. Use o mais velho deles. 1.21.1/1.20.1 Guias.
 

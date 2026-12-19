@@ -36,6 +36,6 @@ Minecraft 1.21.1 / Java 21의 Fabric·NeoForge DRM Core는 **0.2.5**입니다. �
 | --- | --- |
 | Cobblemon Editor 0.2.4 | [배틀 스케줄러](#drm-cobblemon-editor/cobblemon-battle-scheduler), 블록 무대·FX, 트레이너·서비스 NPC |
 | Minigames 0.1.0 | [몬티홀·슬롯·기억력](#dochi-minigames/minigames-setup), 참가비·보상, NPC·대화 연결 |
-| MapIcon Integration 0.1.0 | [Xaero 지도 아이콘](#dochi-mapicon-integration/mapicon-setup), JSON 규칙·NPC별 설정 |
+| MapIcon Integration 0.1.0 (DWA) | [Xaero 지도 아이콘](#dochi-world-atlas/dwa-npc-icons), JSON 규칙·NPC별 설정 |
 
 각 기능은 별도 애드온을 설치해야 합니다. 0.2.5 당시의 CustomNPCs 필수 조건도 함께 충족해야 했습니다. 현재 설치 조건은 위 0.3.1 안내를 따릅니다. 이전 [0.2.4 기록](#core-fabric/release-notes-0-2-4)은 재입고 시간 기준·GUI 타일 변경의 당시 안내로 유지합니다.

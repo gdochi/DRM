@@ -30,7 +30,7 @@ NPC는 **DNPC**로 만듭니다. **CustomNPCs는 26.3에서 사용할 수 없습
 | 저장한 NPC를 블록에서 소환 | Spawn Control + DRM + DNPC |
 | NPC 갑옷 효과 | Real Armor와 지원 NPC |
 | 미니게임·MWENT 테이블 | Minigames |
-| 지도 NPC 아이콘 | DRM + MapIcon + 지원 지도 |
+| 지도 NPC 아이콘 | [DWA](#dochi-world-atlas/dwa-npc-icons) + DRM + DNPC. 외부 지도는 선택 사항입니다. |
 
 Cobblemon Editor와 DW/DWE는 이 안내의 26.3 모드에 포함하지 않습니다. 각각 기존 1.21.1 또는 1.20.1 문서를 사용하세요.
 

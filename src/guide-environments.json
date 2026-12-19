@@ -4562,6 +4562,244 @@
       "durationMs": 20000,
       "poster": "assets/media/guides/dec-20261213/arcade.png",
       "webm": "assets/media/guides/dec-20261213/arcade.webm"
+    },
+    "assets/media/guides/dwa-013/drm-quest-journal.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/drm-quest-journal.webm",
+      "poster": "assets/media/guides/dwa-013/drm-quest-journal.png",
+      "durationMs": 15700,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/drm-quest-journal.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/drm-quest-tracking.mp4": {
+      "locale": "en_us",
+      "width": 1440,
+      "webm": "assets/media/guides/dwa-013/drm-quest-tracking.webm",
+      "poster": "assets/media/guides/dwa-013/drm-quest-tracking.png",
+      "durationMs": 18633,
+      "height": 810,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/drm-quest-tracking.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 810,
+      "width": 1440
+    },
+    "assets/media/guides/dwa-013/entity-icons.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/entity-icons.webm",
+      "poster": "assets/media/guides/dwa-013/entity-icons.png",
+      "durationMs": 3300,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/entity-icons.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/ftb-quests-location-ping.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/ftb-quests-location-ping.webm",
+      "poster": "assets/media/guides/dwa-013/ftb-quests-location-ping.png",
+      "durationMs": 12000,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/ftb-quests-location-ping.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/ftb-quests-pin-and-complete.mp4": {
+      "locale": "en_us",
+      "width": 1440,
+      "webm": "assets/media/guides/dwa-013/ftb-quests-pin-and-complete.webm",
+      "poster": "assets/media/guides/dwa-013/ftb-quests-pin-and-complete.png",
+      "durationMs": 22333,
+      "height": 810,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/ftb-quests-pin-and-complete.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 810,
+      "width": 1440
+    },
+    "assets/media/guides/dwa-013/map-styles-in-game.mp4": {
+      "locale": "en_us",
+      "width": 1440,
+      "webm": "assets/media/guides/dwa-013/map-styles-in-game.webm",
+      "poster": "assets/media/guides/dwa-013/map-styles-in-game.png",
+      "durationMs": 10900,
+      "height": 810,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/map-styles-in-game.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 810,
+      "width": 1440
+    },
+    "assets/media/guides/dwa-013/map-terrain-and-frame.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/map-terrain-and-frame.webm",
+      "poster": "assets/media/guides/dwa-013/map-terrain-and-frame.png",
+      "durationMs": 9733,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/map-terrain-and-frame.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/minimap-navigation.mp4": {
+      "locale": "en_us",
+      "width": 1440,
+      "webm": "assets/media/guides/dwa-013/minimap-navigation.webm",
+      "poster": "assets/media/guides/dwa-013/minimap-navigation.png",
+      "durationMs": 7333,
+      "height": 810,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/minimap-navigation.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 810,
+      "width": 1440
+    },
+    "assets/media/guides/dwa-013/minimap-shape.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/minimap-shape.webm",
+      "poster": "assets/media/guides/dwa-013/minimap-shape.png",
+      "durationMs": 4400,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/minimap-shape.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/minimap.mp4": {
+      "locale": "en_us",
+      "width": 1440,
+      "webm": "assets/media/guides/dwa-013/minimap.webm",
+      "poster": "assets/media/guides/dwa-013/minimap.png",
+      "durationMs": 4133,
+      "height": 810,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/minimap.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 810,
+      "width": 1440
+    },
+    "assets/media/guides/dwa-013/personal-pings.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/personal-pings.webm",
+      "poster": "assets/media/guides/dwa-013/personal-pings.png",
+      "durationMs": 10233,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/personal-pings.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/ping-style.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/ping-style.webm",
+      "poster": "assets/media/guides/dwa-013/ping-style.png",
+      "durationMs": 5700,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/ping-style.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/shared-place-editor.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/shared-place-editor.webm",
+      "poster": "assets/media/guides/dwa-013/shared-place-editor.png",
+      "durationMs": 10367,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/shared-place-editor.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
+    },
+    "assets/media/guides/dwa-013/world-map-and-places.mp4": {
+      "locale": "en_us",
+      "width": 1920,
+      "webm": "assets/media/guides/dwa-013/world-map-and-places.webm",
+      "poster": "assets/media/guides/dwa-013/world-map-and-places.png",
+      "durationMs": 6567,
+      "height": 1080,
+      "minecraft": "1.21.1",
+      "loader": "Fabric"
+    },
+    "assets/media/guides/dwa-013/world-map-and-places.png": {
+      "locale": "en_us",
+      "loader": "Fabric",
+      "minecraft": "1.21.1",
+      "height": 1080,
+      "width": 1920
     }
   }
 }

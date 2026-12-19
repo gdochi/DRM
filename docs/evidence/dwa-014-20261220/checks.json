@@ -1,0 +1,297 @@
+{
+  "version": "0.1.4",
+  "artifacts": [
+    {
+      "jar": "dochi_world_atlas-0.1.4-forge-1.20.1.jar",
+      "sha256": "59fb66beb4511c295a4a8a4f1fef0560a79aee8521bb0c333eb2e72a3c784941"
+    },
+    {
+      "jar": "dochi_world_atlas-0.1.4-fabric-1.21.1.jar",
+      "sha256": "3dd7ea9ced72395454e2965f8dc26a7fd03c9da64eed03eb3fd40d53d00b3bae"
+    },
+    {
+      "jar": "dochi_world_atlas-0.1.4-neoforge-1.21.1.jar",
+      "sha256": "0ef20814cce7e0a8192c550107a23c7c0f25747ccc9d239c950978039dad85d3"
+    },
+    {
+      "jar": "dochi_world_atlas-0.1.4-fabric-26.3.jar",
+      "sha256": "233dc94f96e7fa314b68fa4137d312ab13ef170491e3aa153842eaca43f5c672"
+    },
+    {
+      "jar": "dochi_world_atlas-0.1.4-neoforge-26.3.jar",
+      "sha256": "c6b9c4c2ba3e6bd0495823cf664ecb5b520e6138602d557d1bed9db2e23f1e85"
+    }
+  ],
+  "recordings": [
+    {
+      "source": "01-Minimap.mp4",
+      "sha256": "64e5d94814b0d07b9648fa2719876aeef0348a98d64c86a90a495f734b36a42b",
+      "asset": "assets/media/guides/dwa-013/minimap.mp4",
+      "durationMs": 4133
+    },
+    {
+      "source": "02-Shared-Place-Editor.mp4",
+      "sha256": "130092a2376fd1c86d5de805bb983d7088ab9042a821e194b985912f082797fb",
+      "asset": "assets/media/guides/dwa-013/shared-place-editor.mp4",
+      "durationMs": 10367
+    },
+    {
+      "source": "03-World-Map-and-Places.mp4",
+      "sha256": "1480b9a10de88f79bab7f5b73fdac075a23b88d49def0d4484aa85392b94011b",
+      "asset": "assets/media/guides/dwa-013/world-map-and-places.mp4",
+      "durationMs": 6567
+    },
+    {
+      "source": "04-Personal-Pings.mp4",
+      "sha256": "8ce4c7b099771b2187be8481ca128e866d80e2a51c787b1a2e299f0060bce278",
+      "asset": "assets/media/guides/dwa-013/personal-pings.mp4",
+      "durationMs": 10233
+    },
+    {
+      "source": "05-Minimap-Navigation.mp4",
+      "sha256": "5452b21e5b8c014ab0283c44d66b0c26491d212d8717d336d151b6380624dcea",
+      "asset": "assets/media/guides/dwa-013/minimap-navigation.mp4",
+      "durationMs": 7333
+    },
+    {
+      "source": "06-Map-Terrain-and-Frame.mp4",
+      "sha256": "286d5ba2087c7cfbf6a4b024b97548cf3a9becbda89e7f1e4846e25d37e48f98",
+      "asset": "assets/media/guides/dwa-013/map-terrain-and-frame.mp4",
+      "durationMs": 9733
+    },
+    {
+      "source": "07-Minimap-Shape.mp4",
+      "sha256": "8ec99b3256c36760df5d76d52148ff349eb4f05886bfde2d2de8b5ea6303cf0a",
+      "asset": "assets/media/guides/dwa-013/minimap-shape.mp4",
+      "durationMs": 4400
+    },
+    {
+      "source": "08-Entity-Icons.mp4",
+      "sha256": "e525a7f7a4b8af3fabcc2463234ae5b8a7bf1121cb4b20860a41d2e713e890de",
+      "asset": "assets/media/guides/dwa-013/entity-icons.mp4",
+      "durationMs": 3300
+    },
+    {
+      "source": "09-Ping-Style.mp4",
+      "sha256": "5be0b9b80b80689227cf85b98a7f5b2346d1dbda30108d918b0accb538935965",
+      "asset": "assets/media/guides/dwa-013/ping-style.mp4",
+      "durationMs": 5700
+    },
+    {
+      "source": "10-Map-Styles-in-Game.mp4",
+      "sha256": "6ae42e71b8a2cbfd806b08b10552dfc53782b5a96cd06433ce9c06dcfd5ab2a1",
+      "asset": "assets/media/guides/dwa-013/map-styles-in-game.mp4",
+      "durationMs": 10900
+    },
+    {
+      "source": "11-FTB-Quests-Location-Ping.mp4",
+      "sha256": "c65d182af2b7ecfdd84f77d3f1433970b0e8f7f3ae71dbbef68bb2e32d989131",
+      "asset": "assets/media/guides/dwa-013/ftb-quests-location-ping.mp4",
+      "durationMs": 12000
+    },
+    {
+      "source": "12-FTB-Quests-Pin-and-Complete.mp4",
+      "sha256": "7ca4074c78b76b2e61634b39477db9325ea030d8d355010716cec85e8899480d",
+      "asset": "assets/media/guides/dwa-013/ftb-quests-pin-and-complete.mp4",
+      "durationMs": 22333
+    },
+    {
+      "source": "13-DRM-Quest-Journal.mp4",
+      "sha256": "704a8cd397b3ff535d8f1eb4976e7037d296fcb8f3454dce3127864bd937fbc3",
+      "asset": "assets/media/guides/dwa-013/drm-quest-journal.mp4",
+      "durationMs": 15700
+    },
+    {
+      "source": "14-DRM-Quest-Tracking.mp4",
+      "sha256": "c588435057e30f016e6b31b4c4c6d0e987668d6534d4182966cc49e3a5a352a2",
+      "asset": "assets/media/guides/dwa-013/drm-quest-tracking.mp4",
+      "durationMs": 18633
+    }
+  ],
+  "docs": {
+    "ko": {
+      "pages": 12,
+      "json": 3,
+      "movies": 14
+    },
+    "en": {
+      "pages": 12,
+      "json": 3,
+      "movies": 14
+    },
+    "es": {
+      "pages": 12,
+      "json": 3,
+      "movies": 14
+    },
+    "fr": {
+      "pages": 12,
+      "json": 3,
+      "movies": 14
+    },
+    "pt": {
+      "pages": 12,
+      "json": 3,
+      "movies": 14
+    }
+  },
+  "views": 288,
+  "legacy": [
+    "mapicon-setup",
+    "mapicon-editor-rules",
+    "mapicon-files-operations",
+    "",
+    "Forge/1.20.1",
+    "Fabric/1.21.1",
+    "NeoForge/1.21.1",
+    "Fabric/26.3",
+    "NeoForge/26.3",
+    "0.1.2"
+  ],
+  "errors": [],
+  "changelogRoutes": 357,
+  "videoViews": 140,
+  "reducedMotion": true,
+  "playback": [
+    {
+      "source": "/assets/media/guides/dwa-013/minimap.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/world-map-and-places.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/personal-pings.webm",
+      "decodedFrames": 19,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/minimap-navigation.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/ping-style.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/map-terrain-and-frame.webm",
+      "decodedFrames": 19,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/minimap-shape.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/map-styles-in-game.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/entity-icons.webm",
+      "decodedFrames": 20,
+      "seekTime": 1.65,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/drm-quest-journal.webm",
+      "decodedFrames": 19,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/drm-quest-tracking.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/ftb-quests-location-ping.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/ftb-quests-pin-and-complete.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    },
+    {
+      "source": "/assets/media/guides/dwa-013/shared-place-editor.webm",
+      "decodedFrames": 20,
+      "seekTime": 2,
+      "seek": true,
+      "byteRanges": true,
+      "pause": true,
+      "loop": true,
+      "mp4Fallback": true
+    }
+  ]
+}

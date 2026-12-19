@@ -1,6 +1,6 @@
 // One character = one pixel. Coordinates in a 16 x 16 canvas.
 const fs=require('fs'), z=require('zlib')
-const ids=["dochi_battleworks","dochi_mapicon_integration","dochi_minigames","dochi_npc","dochi_real_armor","dochi_warfare","dochi_warfare_expanded","drm_spawn_control","dochi_cobblemon_editor","dochi_rpg_maker","dochi_rpg_maker_fabric","mwent"]
+const ids=["dochi_battleworks","dochi_world_atlas","dochi_minigames","dochi_npc","dochi_real_armor","dochi_warfare","dochi_warfare_expanded","drm_spawn_control","dochi_cobblemon_editor","dochi_rpg_maker","dochi_rpg_maker_fabric","mwent"]
 const ink={
  '#':'191421', k:'312333', m:'563443', b:'874937', c:'bb7046', t:'eaa567', f:'ffda97', w:'fff4d4', W:'ffffff',
  S:'36374c', s:'565971', i:'8890a3', l:'bfcbd0', I:'e4f1ea',
@@ -35,17 +35,6 @@ function sprite(id,name,x=0,y=0,rows='',colors={}){
  png('_modIcon/'+ids[id]+'.png',16,16,(x,y)=>pixels[y*16+x])
 }
 const base='도치 디폴트'
-sprite(1,base,7,1,`
-....b..b
-..bbwbwfb
-.bwfrwfrb
-bwfHhrrtb
-bfHhrftrb
-bfuvufHtb
-bfhHffbb
-bffbbt
-.bb
-`,{H:'9caa63',h:'6f8a4d',u:'55879a',v:'87adb2',w:'efdfaf',f:'ddc68a',r:'a03a2d'})
 sprite(4,base,4,1,`
 .sss....sss
 .sIIs..sIIs
@@ -83,6 +72,7 @@ BggpJpggB
 
 // Reference the production item art directly. Forge 1.20.1 uses a different DRM core.
 const sources={
+  "1": "../CO_D_WorldAtlas/fabric/src/main/resources/assets/dochi_world_atlas/mod_icon.png",
   "0": "../CO_D_BattleWorkes/common/src/main/resources/assets/dochi_battleworks/textures/item/battleworks_wand.png",
   "2": "../26.3_D_MiniGames/common/src/main/resources/assets/dochi_minigames/textures/item/minigames.png",
   "3": "../26.3_DNPC/[FABRIC 26.3] Dochi NPC/src/main/resources/assets/dochi_npc/textures/item/dochi_core.png",

@@ -34,6 +34,6 @@ Los PNGs del activo del servidor y las texturas del paquete de recursos se resue
 
 ## Nuevo complemento de mapa
 
-[MapIcon La integración 0.1.0](#dochi-mapicon-integration/mapicon-setup) se instala por separado. Configura los iconos de Xaero por tipo JSON, archivo y NPC; la instalación de Core por sí sola no proporciona iconos de mapa.
+[MapIcon Integration 0.1.0 (DWA)](#dochi-world-atlas/dwa-npc-icons) se instala por separado. Configura los iconos de Xaero por tipo JSON, archivo y NPC; la instalación de Core por sí sola no proporciona iconos de mapa.
 
 Los [0.2.1 registro](#core/release-0-2-1) sigue estando disponible para su NPC Shop cambios en las existencias y los mosaicos de la GUI.

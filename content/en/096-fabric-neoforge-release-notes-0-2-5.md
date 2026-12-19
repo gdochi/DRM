@@ -36,6 +36,6 @@ DRM Core for Minecraft 1.21.1 / Java 21 was **0.2.5** on Fabric and NeoForge. Bo
 | --- | --- |
 | Cobblemon Editor 0.2.4 | [Battle Scheduler](#drm-cobblemon-editor/cobblemon-battle-scheduler), block stages/FX, trainers and service NPCs |
 | Minigames 0.1.0 | [Monty Hall, slots and memory](#dochi-minigames/minigames-setup), entry fees/rewards and NPC/dialogue bindings |
-| MapIcon Integration 0.1.0 | [Xaero map icons](#dochi-mapicon-integration/mapicon-setup), JSON rules and per-NPC settings |
+| MapIcon Integration 0.1.0 (DWA) | [Xaero map icons](#dochi-world-atlas/dwa-npc-icons), JSON rules and per-NPC settings |
 
 Install each addon separately and satisfy Core's required CustomNPCs dependency. The earlier [0.2.4 record](#core-fabric/release-notes-0-2-4) remains available for restock-clock and GUI-tiling changes.

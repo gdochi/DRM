@@ -694,6 +694,19 @@
   function renderPage(options = {}) {
     const route = parseHash();
     const { view, product } = route;
+    // Keep bookmarks and the links embedded in older CurseForge file notes working.
+    if (product === "dochi-mapicon-integration" && !route.invalid) {
+      const atlas = "dochi-world-atlas";
+      const slugs = new Map([
+        ["mapicon-setup", "dwa-start"],
+        ["mapicon-editor-rules", "dwa-npc-icons"],
+        ["mapicon-files-operations", "dwa-files"]
+      ]);
+      location.replace(view === "changelog"
+        ? changelogLink(atlas, route.loader, route.minecraft, route.version)
+        : linkForDoc({ product: atlas, slug: slugs.get(route.doc) || route.doc || "dwa-start" }, route.section));
+      return;
+    }
     if (view === "changelog" && product === "mwent" && !route.invalid && !hasChangelog(product)) {
       location.replace(cardHistoryLink(product));
       return;
