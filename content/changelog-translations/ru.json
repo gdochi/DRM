@@ -2168,5 +2168,15 @@
   "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "В редакторе правил скрыты элементы управления GUI Maker. Прежние настройки макета сохранены.",
   "Improved appearance settings with live previews of table designs and match boards.": "В настройках внешнего вида можно в реальном времени оценить оформление столов и игровых полей.",
   "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "При выборе колоды за столом доступны поиск по мере ввода, фильтры по фракции и источнику и предпросмотр с указанием количества карт.",
-  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "На вкладке «Способности» в редакторе карт появилось краткое описание эффектов, а для списка карт стало больше места."
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "На вкладке «Способности» в редакторе карт появилось краткое описание эффектов, а для списка карт стало больше места.",
+  "Added speech bubbles that show NPC greetings only to the player who right-clicks the NPC.": "Приветствие NPC теперь отображается в речевом облачке, которое видит только игрок, нажавший на NPC правой кнопкой мыши.",
+  "Added Move NPC to reposition NPCs by up to four blocks per axis.": "Кнопка «Сдвинуть NPC» позволяет переместить NPC на расстояние до четырёх блоков по каждой оси.",
+  "Added Align Hitbox to move an NPC's hitbox to its model without moving the model.": "Кнопка «Совместить хитбокс» позволяет переместить хитбокс NPC к модели, не сдвигая саму модель.",
+  "Added nearby NPC hitbox outlines while holding an editing tool.": "Когда вы держите инструмент редактирования, отображаются контуры хитбоксов ближайших NPC.",
+  "Added a shortcut to global interaction settings beside “Use global defaults”.": "Рядом с пунктом «Использовать глобальные значения по умолчанию» добавлена кнопка для быстрого перехода к глобальным настройкам взаимодействия.",
+  "Fixed nameplates, titles, and shadows staying behind when NPC models were offset.": "Исправлена ошибка, из-за которой таблички с именами, титулы и тени оставались на прежнем месте при смещении моделей NPC.",
+  "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "В глобальных настройках приветствий и настройках отдельных NPC теперь можно независимо включать и отключать речевые облачка, чат и звук.",
+  "Changed the Messages tab to keep message editing available when sound is enabled.": "На вкладке «Сообщения» теперь можно редактировать сообщения даже при включённом звуке.",
+  "Improved greeting lists by displaying probabilities and messages in separate columns.": "В списках приветствий вероятности и сообщения теперь отображаются в отдельных столбцах.",
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "На вкладке «Сообщения» теперь указано, когда NPC использует собственные сообщения и звуки."
 }

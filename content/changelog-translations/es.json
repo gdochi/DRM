@@ -2168,5 +2168,15 @@
   "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "El editor de reglas oculta los controles de GUI Maker y conserva los ajustes de diseño existentes.",
   "Improved appearance settings with live previews of table designs and match boards.": "Los ajustes de apariencia permiten previsualizar en tiempo real los diseños de mesa y los tableros de juego.",
   "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "Al elegir un mazo en la mesa, puedes buscar mientras escribes, filtrar por facción y origen y ver el número de cartas en la vista previa.",
-  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "La pestaña «Habilidades» del editor de cartas incluye un resumen de los efectos y más espacio para la lista de cartas."
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "La pestaña «Habilidades» del editor de cartas incluye un resumen de los efectos y más espacio para la lista de cartas.",
+  "Added speech bubbles that show NPC greetings only to the player who right-clicks the NPC.": "Se añadieron bocadillos de saludo que solo ve el jugador que hace clic derecho en el NPC.",
+  "Added Move NPC to reposition NPCs by up to four blocks per axis.": "Con «Mover NPC» puedes desplazar al NPC hasta cuatro bloques por eje.",
+  "Added Align Hitbox to move an NPC's hitbox to its model without moving the model.": "«Alinear colisión» permite mover la caja de colisión del NPC hasta su modelo sin mover el modelo.",
+  "Added nearby NPC hitbox outlines while holding an editing tool.": "Al sostener una herramienta de edición se muestra el contorno de las cajas de colisión de los NPC cercanos.",
+  "Added a shortcut to global interaction settings beside “Use global defaults”.": "Se añadió un acceso directo a los ajustes globales de interacción junto a «Usar valores globales».",
+  "Fixed nameplates, titles, and shadows staying behind when NPC models were offset.": "Se corrigió un error que dejaba las placas de nombre, los títulos y las sombras en su posición original al desplazar los modelos de los NPC.",
+  "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "Los ajustes de saludo globales y de cada NPC permiten activar o desactivar por separado los bocadillos, el chat y el sonido.",
+  "Changed the Messages tab to keep message editing available when sound is enabled.": "Ahora puedes editar los mensajes en la pestaña «Mensajes» incluso con el sonido activado.",
+  "Improved greeting lists by displaying probabilities and messages in separate columns.": "Las listas de saludos muestran las probabilidades y los mensajes en columnas separadas.",
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "La pestaña «Mensajes» ahora explica cuándo usa un NPC sus propios mensajes y sonidos."
 }

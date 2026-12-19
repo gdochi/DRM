@@ -2168,5 +2168,15 @@
   "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "규칙 편집기에서 기존 레이아웃 설정을 유지하면서 GUI Maker 조작 항목을 숨겼습니다.",
   "Improved appearance settings with live previews of table designs and match boards.": "외형 설정에서 테이블 디자인과 대전 보드를 실시간으로 미리 볼 수 있습니다.",
   "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "테이블에서 덱을 선택할 때 실시간 검색과 진영·출처 필터를 사용할 수 있으며 미리 보기에서 카드 수를 확인할 수 있습니다.",
-  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "카드 편집기의 능력 탭에 효과 요약을 추가하고 카드 목록 영역을 넓혔습니다."
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "카드 편집기의 능력 탭에 효과 요약을 추가하고 카드 목록 영역을 넓혔습니다.",
+  "Added speech bubbles that show NPC greetings only to the player who right-clicks the NPC.": "NPC를 우클릭한 플레이어에게만 NPC의 인사말이 말풍선으로 표시됩니다.",
+  "Added Move NPC to reposition NPCs by up to four blocks per axis.": "‘NPC 이동’으로 각 축을 따라 최대 네 블록까지 NPC를 옮길 수 있습니다.",
+  "Added Align Hitbox to move an NPC's hitbox to its model without moving the model.": "‘히트박스 맞추기’로 모델은 그대로 두고 NPC의 히트박스만 모델 위치로 옮길 수 있습니다.",
+  "Added nearby NPC hitbox outlines while holding an editing tool.": "편집 도구를 들고 있으면 주변 NPC의 히트박스 윤곽선이 표시됩니다.",
+  "Added a shortcut to global interaction settings beside “Use global defaults”.": "‘공통 설정 사용’ 옆에 상호작용 공통 설정을 여는 바로가기를 추가했습니다.",
+  "Fixed nameplates, titles, and shadows staying behind when NPC models were offset.": "NPC 모델의 위치를 조정해도 이름표와 칭호, 그림자가 원래 자리에 남던 문제를 수정했습니다.",
+  "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "인사말 공통 설정과 NPC별 설정에서 말풍선, 채팅, 소리를 각각 켜거나 끌 수 있습니다.",
+  "Changed the Messages tab to keep message editing available when sound is enabled.": "소리를 켜도 메시지 탭에서 메시지를 편집할 수 있습니다.",
+  "Improved greeting lists by displaying probabilities and messages in separate columns.": "인사말 목록에서 확률과 메시지를 별도 열로 구분해 표시합니다.",
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "메시지 탭에 NPC가 개별 메시지와 소리를 사용하는 조건을 안내합니다."
 }

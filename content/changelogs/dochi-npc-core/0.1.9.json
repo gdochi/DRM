@@ -1,0 +1,31 @@
+{
+  "product": "dochi-npc-core",
+  "version": "0.1.9",
+  "projectId": 1764663,
+  "source": "author",
+  "publishedAt": "2026-12-19T00:21:01.250Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## DNPC\n### 0.1.9 Change Log\n#### Global\n##### Added\n* Added speech bubbles that show NPC greetings only to the player who right-clicks the NPC.\n* Added Move NPC to reposition NPCs by up to four blocks per axis.\n* Added Align Hitbox to move an NPC's hitbox to its model without moving the model.\n* Added nearby NPC hitbox outlines while holding an editing tool.\n* Added a shortcut to global interaction settings beside “Use global defaults”.\n##### Fixed\n* Fixed nameplates, titles, and shadows staying behind when NPC models were offset.\n##### Changed\n* Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.\n* Changed the Messages tab to keep message editing available when sound is enabled.\n##### Improved\n* Improved greeting lists by displaying probabilities and messages in separate columns.\n* Improved the Messages tab to explain when an NPC uses its own messages and sounds.\n",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added speech bubbles that show NPC greetings only to the player who right-clicks the NPC.</li>\n<li>Added Move NPC to reposition NPCs by up to four blocks per axis.</li>\n<li>Added Align Hitbox to move an NPC's hitbox to its model without moving the model.</li>\n<li>Added nearby NPC hitbox outlines while holding an editing tool.</li>\n<li>Added a shortcut to global interaction settings beside “Use global defaults”.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed nameplates, titles, and shadows staying behind when NPC models were offset.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.</li>\n<li>Changed the Messages tab to keep message editing available when sound is enabled.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved greeting lists by displaying probabilities and messages in separate columns.</li>\n<li>Improved the Messages tab to explain when an NPC uses its own messages and sounds.</li>\n</ul>\n"
+}

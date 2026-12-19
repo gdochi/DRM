@@ -2168,5 +2168,15 @@
   "Changed the Rules Editor to hide GUI Maker controls while keeping existing layout settings.": "既存のレイアウト設定を維持したまま、ルールエディターのGUI Makerの操作項目を非表示にしました。",
   "Improved appearance settings with live previews of table designs and match boards.": "外観設定でテーブルのデザインと対戦ボードをリアルタイムでプレビューできます。",
   "Improved table deck selection with live search, faction and source filters, and previews showing card counts.": "テーブルでのデッキ選択にリアルタイム検索と勢力・入手元の絞り込みを追加し、プレビューにカード枚数を表示するようにしました。",
-  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "カードエディターの「能力」タブに効果の概要を追加し、カード一覧の表示領域を広げました。"
+  "Improved the Card Editor's Abilities tab with an effect summary and more space for the card list.": "カードエディターの「能力」タブに効果の概要を追加し、カード一覧の表示領域を広げました。",
+  "Added speech bubbles that show NPC greetings only to the player who right-clicks the NPC.": "NPCを右クリックしたプレイヤーにだけ、NPCの挨拶が吹き出しで表示されるようになりました。",
+  "Added Move NPC to reposition NPCs by up to four blocks per axis.": "「NPCを移動」で各軸に沿って最大4ブロックまでNPCを移動できます。",
+  "Added Align Hitbox to move an NPC's hitbox to its model without moving the model.": "「当たり判定を合わせる」でモデルを動かさずにNPCの当たり判定をモデルの位置に合わせられます。",
+  "Added nearby NPC hitbox outlines while holding an editing tool.": "編集ツールを手に持つと、周囲のNPCの当たり判定が枠線で表示されます。",
+  "Added a shortcut to global interaction settings beside “Use global defaults”.": "「グローバルデフォルトを使用」の横に、交流のグローバル設定を開くショートカットを追加しました。",
+  "Fixed nameplates, titles, and shadows staying behind when NPC models were offset.": "NPCモデルの位置をずらした際に、ネームプレート、称号、影が元の位置に残る問題を修正しました。",
+  "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "挨拶のグローバル設定とNPCごとの設定で、吹き出し、チャット、サウンドを個別にオン・オフできます。",
+  "Changed the Messages tab to keep message editing available when sound is enabled.": "サウンドが有効でも「メッセージ」タブでメッセージを編集できます。",
+  "Improved greeting lists by displaying probabilities and messages in separate columns.": "挨拶の一覧で確率とメッセージを別々の列に表示するようにしました。",
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "「メッセージ」タブに、NPC固有のメッセージとサウンドが使われる条件を明記しました。"
 }
