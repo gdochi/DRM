@@ -1,0 +1,31 @@
+{
+  "product": "dochi-real-armor",
+  "version": "0.1.8",
+  "projectId": 1567803,
+  "source": "author",
+  "publishedAt": "2026-12-20T02:25:45.773Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## 리얼아머\n### 0.1.8 Change Log\n#### Global\n##### Added\n* Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.\n* Added eight texture themes to Real Armor settings and the Armor Drop Editor.\n* Added an Interface page for choosing control styles and themes without DRM.\n* Added a Real Armor icon to the mod list.\n",
+  "html": "<h2>Global</h2>\n<h3>Added</h3>\n<ul><li>Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.</li><li>Added eight texture themes to Real Armor settings and the Armor Drop Editor.</li><li>Added an Interface page for choosing control styles and themes without DRM.</li><li>Added a Real Armor icon to the mod list.</li></ul>"
+}

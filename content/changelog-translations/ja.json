@@ -2199,5 +2199,9 @@
   "Added a World Atlas icon to the mod list.": "Mod 一覧に World Atlas のアイコンを追加しました。",
   "Fixed map profiles changing after an NPC icon failed to save.": "NPC アイコンの保存に失敗するとマップのプロファイルが変わる問題を修正しました。",
   "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "Mod 名を Dochi's MapIcon Integration から Dochi's World Atlas に変更しました。",
-  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM が任意になり、導入しなくてもマップと設定を利用できます。"
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM が任意になり、導入しなくてもマップと設定を利用できます。",
+  "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "防具の各部位の耐久値が減るにつれて、防御力と防具強度が段階的に下がるように摩耗段階を設定できるようになりました。",
+  "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "Real Armor の設定と防具ドロップエディターにテクスチャテーマを8種類追加しました。",
+  "Added an Interface page for choosing control styles and themes without DRM.": "DRM がなくても操作部品のスタイルやテーマを選べる「インターフェース」ページを追加しました。",
+  "Added a Real Armor icon to the mod list.": "MOD 一覧に Real Armor のアイコンを追加しました。"
 }

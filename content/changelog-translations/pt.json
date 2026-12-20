@@ -2199,5 +2199,9 @@
   "Added a World Atlas icon to the mod list.": "O ícone do World Atlas foi adicionado à lista de mods.",
   "Fixed map profiles changing after an NPC icon failed to save.": "Corrigido um erro que alterava o perfil do mapa quando não era possível salvar o ícone de um NPC.",
   "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "Dochi's MapIcon Integration passou a se chamar Dochi's World Atlas.",
-  "Changed DRM to an optional dependency so maps and settings work without it.": "O DRM agora é opcional. Os mapas e as configurações funcionam sem ele."
+  "Changed DRM to an optional dependency so maps and settings work without it.": "O DRM agora é opcional. Os mapas e as configurações funcionam sem ele.",
+  "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "Agora é possível configurar estágios de desgaste que reduzem os pontos de armadura e a resistência de cada peça à medida que ela perde durabilidade.",
+  "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "Adicionamos oito temas de texturas às configurações do Real Armor e ao editor de drops de armadura.",
+  "Added an Interface page for choosing control styles and themes without DRM.": "Adicionamos a página Interface para escolher o estilo dos controles e o tema sem precisar instalar o DRM.",
+  "Added a Real Armor icon to the mod list.": "Adicionamos o ícone do Real Armor à lista de mods."
 }

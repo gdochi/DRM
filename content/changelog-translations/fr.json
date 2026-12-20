@@ -2199,5 +2199,9 @@
   "Added a World Atlas icon to the mod list.": "Ajout de l’icône de World Atlas à la liste des mods.",
   "Fixed map profiles changing after an NPC icon failed to save.": "Correction d’un changement de profil de carte en cas d’échec de l’enregistrement d’une icône de PNJ.",
   "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "Dochi's MapIcon Integration s’appelle désormais Dochi's World Atlas.",
-  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM est désormais facultatif. Les cartes et les paramètres fonctionnent sans lui."
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM est désormais facultatif. Les cartes et les paramètres fonctionnent sans lui.",
+  "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "Vous pouvez désormais définir des paliers d’usure qui réduisent les points d’armure et la robustesse de chaque pièce à mesure qu’elle perd en durabilité.",
+  "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "Huit thèmes de textures ont été ajoutés aux paramètres de Real Armor et à l’éditeur de butin d’armure.",
+  "Added an Interface page for choosing control styles and themes without DRM.": "La nouvelle page Interface permet de choisir le style des commandes et le thème sans installer DRM.",
+  "Added a Real Armor icon to the mod list.": "L’icône de Real Armor apparaît désormais dans la liste des mods."
 }

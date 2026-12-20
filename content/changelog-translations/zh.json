@@ -2199,5 +2199,9 @@
   "Added a World Atlas icon to the mod list.": "模组列表中新增了 World Atlas 图标。",
   "Fixed map profiles changing after an NPC icon failed to save.": "修复了保存 NPC 图标失败后地图配置方案发生变化的问题。",
   "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "模组名称由 Dochi's MapIcon Integration 改为 Dochi's World Atlas。",
-  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM 现为可选依赖，未安装时也可使用地图和设置。"
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM 现为可选依赖，未安装时也可使用地图和设置。",
+  "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "现在可以自定义护甲的磨损阶段。每件护甲的护甲值和盔甲韧性会随其耐久度的降低而逐级下降。",
+  "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "为 Real Armor 设置和护甲掉落编辑器添加了 8 种纹理主题。",
+  "Added an Interface page for choosing control styles and themes without DRM.": "新增“界面”页面，无需安装 DRM 即可选择控件样式和主题。",
+  "Added a Real Armor icon to the mod list.": "在模组列表中添加了 Real Armor 图标。"
 }
