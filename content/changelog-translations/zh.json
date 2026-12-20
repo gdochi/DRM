@@ -1,4 +1,11 @@
 {
+  "Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.": "添加了模组图标。在 NeoForge 26.3 中，左侧模组列表也会显示该图标。",
+  "Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.": "为编辑器新增了 8 款主题。现在可从下拉列表中选择 12 款主题，名称和纹理均与 DRM 一致。",
+  "Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.": "修复了 Funeral Executioner 行走和攻击时靴子与护胫之间出现缝隙的问题。",
+  "Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.": "修复了 Jar Fist 的奔跑动作循环衔接时头部抽动以及默认僵尸的死亡动画重复播放的问题。",
+  "Fixed Blockbench import errors in five built-in models' animations.": "修复了将 5 个内置模型的动画导入 Blockbench 时出现的错误。",
+  "Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.": "调整了默认僵尸、骷髅、蘑菇、Crow King 和 Jar Fist 的落脚位置。",
+  "Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.": "简化了僵尸的手和靴子以及 Veiled Pilgrim 的披风，保留了关节的活动能力。",
   "Added an icon for the mod list.": "为模组列表添加了图标。",
   "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "训练家的每个回合都可单独选择 AI 认知模式（拟真、默认或全知）。",
   "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "编辑器设置和 GUI Maker 新增了包括 Cobblemon 风格在内的 8 款材质主题。模组设置的下拉菜单中共有 12 款可选。",
@@ -2178,5 +2185,19 @@
   "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "现在可以在全局和单个 NPC 的问候设置中分别开关气泡、聊天和声音。",
   "Changed the Messages tab to keep message editing available when sound is enabled.": "启用声音后仍可在“消息”选项卡中编辑消息。",
   "Improved greeting lists by displaying probabilities and messages in separate columns.": "问候语列表现在分列显示概率和消息。",
-  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "“消息”选项卡现在会说明 NPC 何时使用自己的消息和声音。"
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "“消息”选项卡现在会说明 NPC 何时使用自己的消息和声音。",
+  "Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.": "请在客户端和服务端都将 MapIcon Integration 的 JAR 文件替换为 World Atlas 0.1.4 的 JAR 文件。",
+  "Addon developers using the Java API must switch to {1} and rebuild.": "使用 Java API 的附属模组开发者必须改用 {1} 包并重新构建模组。",
+  "Added a built-in world map and minimap that automatically record explored terrain.": "新增内置世界地图和小地图，可自动记录已探索的地形。",
+  "Added shared places that admins can mark separately in each dimension.": "管理员可以在各个维度分别标记共享地点。",
+  "Added private pings for saving locations and following a destination on the minimap.": "新增私人标记，可保存位置并在小地图上跟踪目的地。",
+  "Added entity radar with customizable icons for nearby players, mobs and vehicles.": "新增实体雷达，可自定义附近玩家、生物和载具的图标。",
+  "Added Cobblemon support for identifying Pokémon by species, form and shiny status.": "新增对 Cobblemon 的支持，可识别宝可梦的种类、形态以及是否为异色。",
+  "Added automatic DRM quest markers you can click on the world map to view quest details.": "世界地图会自动显示 DRM 任务标记，点击标记即可查看任务详情。",
+  "Added map markers for pinned location objectives from FTB Quests.": "地图会显示在 FTB Quests 中置顶的地点目标标记。",
+  "Added server controls to enable or disable map features or let players choose.": "服务器可启用或禁用地图功能，也可让玩家自行选择。",
+  "Added a World Atlas icon to the mod list.": "模组列表中新增了 World Atlas 图标。",
+  "Fixed map profiles changing after an NPC icon failed to save.": "修复了保存 NPC 图标失败后地图配置方案发生变化的问题。",
+  "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "模组名称由 Dochi's MapIcon Integration 改为 Dochi's World Atlas。",
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM 现为可选依赖，未安装时也可使用地图和设置。"
 }

@@ -1,0 +1,31 @@
+{
+  "product": "dochi-world-atlas",
+  "version": "0.1.4",
+  "projectId": 1738703,
+  "source": "author",
+  "publishedAt": "2026-12-19T16:49:54.540Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## Dochi's World Atlas\n### 0.1.4 Change Log\n> Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.\n> Addon developers using the Java API must switch to `net.dochi.worldatlas` and rebuild.\n#### Global\n##### Added\n* Added a built-in world map and minimap that automatically record explored terrain.\n* Added shared places that admins can mark separately in each dimension.\n* Added private pings for saving locations and following a destination on the minimap.\n* Added entity radar with customizable icons for nearby players, mobs and vehicles.\n* Added Cobblemon support for identifying Pokémon by species, form and shiny status.\n* Added automatic DRM quest markers you can click on the world map to view quest details.\n* Added map markers for pinned location objectives from FTB Quests.\n* Added server controls to enable or disable map features or let players choose.\n* Added a World Atlas icon to the mod list.\n##### Fixed\n* Fixed map profiles changing after an NPC icon failed to save.\n##### Changed\n* Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.\n* Changed DRM to an optional dependency so maps and settings work without it.\n",
+  "html": "<h4>Global</h4>\n<blockquote><p>Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.</p></blockquote>\n<blockquote><p>Addon developers using the Java API must switch to <code>net.dochi.worldatlas</code> and rebuild.</p></blockquote>\n<h5>Added</h5>\n<ul>\n<li>Added a built-in world map and minimap that automatically record explored terrain.</li>\n<li>Added shared places that admins can mark separately in each dimension.</li>\n<li>Added private pings for saving locations and following a destination on the minimap.</li>\n<li>Added entity radar with customizable icons for nearby players, mobs and vehicles.</li>\n<li>Added Cobblemon support for identifying Pokémon by species, form and shiny status.</li>\n<li>Added automatic DRM quest markers you can click on the world map to view quest details.</li>\n<li>Added map markers for pinned location objectives from FTB Quests.</li>\n<li>Added server controls to enable or disable map features or let players choose.</li>\n<li>Added a World Atlas icon to the mod list.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed map profiles changing after an NPC icon failed to save.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.</li>\n<li>Changed DRM to an optional dependency so maps and settings work without it.</li>\n</ul>\n"
+}

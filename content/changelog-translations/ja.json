@@ -1,4 +1,11 @@
 {
+  "Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.": "MODアイコンを追加しました。NeoForge 26.3では左側のMOD一覧にも表示されます。",
+  "Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.": "エディターにテーマを8種類追加しました。新しいドロップダウンからDRMと同じ名前とテクスチャのテーマ12種類を選べます。",
+  "Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.": "Funeral Executionerの歩行時や攻撃時にブーツとすね当ての間に隙間ができる問題を修正しました。",
+  "Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.": "Jar Fistの走行動作が先頭に戻るときに頭が跳ねる問題と、標準ゾンビの死亡アニメーションが繰り返される問題を修正しました。",
+  "Fixed Blockbench import errors in five built-in models' animations.": "内蔵モデル5種類のアニメーションをBlockbenchに読み込む際のエラーを修正しました。",
+  "Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.": "標準ゾンビ、スケルトン、キノコ、Crow King、Jar Fistの足の位置を調整しました。",
+  "Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.": "関節の可動性を保ちながら、ゾンビの手とブーツ、Veiled Pilgrimのマントを簡略化しました。",
   "Added an icon for the mod list.": "MOD一覧用のアイコンを追加しました。",
   "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "トレーナーのラウンドごとにAIの知識を「現実的」「標準」「全知」から選べるようになりました。",
   "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "エディター設定とGUI MakerにCobblemon風を含む8種類のテクスチャテーマを追加しました。MOD設定のプルダウンで全12種類から選べます。",
@@ -2178,5 +2185,19 @@
   "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "挨拶のグローバル設定とNPCごとの設定で、吹き出し、チャット、サウンドを個別にオン・オフできます。",
   "Changed the Messages tab to keep message editing available when sound is enabled.": "サウンドが有効でも「メッセージ」タブでメッセージを編集できます。",
   "Improved greeting lists by displaying probabilities and messages in separate columns.": "挨拶の一覧で確率とメッセージを別々の列に表示するようにしました。",
-  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "「メッセージ」タブに、NPC固有のメッセージとサウンドが使われる条件を明記しました。"
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "「メッセージ」タブに、NPC固有のメッセージとサウンドが使われる条件を明記しました。",
+  "Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.": "クライアントとサーバーの両方で、MapIcon Integration の JAR を World Atlas 0.1.4 の JAR に置き換えてください。",
+  "Addon developers using the Java API must switch to {1} and rebuild.": "Java API を使用するアドオンの開発者は、パッケージを {1} に切り替えて再ビルドする必要があります。",
+  "Added a built-in world map and minimap that automatically record explored terrain.": "探索した地形を自動で記録するワールドマップとミニマップを搭載しました。",
+  "Added shared places that admins can mark separately in each dimension.": "管理者がディメンションごとに共有地点を登録できるようになりました。",
+  "Added private pings for saving locations and following a destination on the minimap.": "個人用ピンで位置を保存し、ミニマップで目的地の方向を確認できます。",
+  "Added entity radar with customizable icons for nearby players, mobs and vehicles.": "周囲のプレイヤー、モブ、乗り物を表示するエンティティレーダーを追加しました。アイコンは変更できます。",
+  "Added Cobblemon support for identifying Pokémon by species, form and shiny status.": "Cobblemon との連携で、ポケモンの種類やフォルム、色違いかどうかを判別できます。",
+  "Added automatic DRM quest markers you can click on the world map to view quest details.": "ワールドマップに DRM のクエストマーカーが自動で表示され、クリックするとクエストの詳細を確認できます。",
+  "Added map markers for pinned location objectives from FTB Quests.": "FTB Quests でピン留めした場所の目標がマップに表示されます。",
+  "Added server controls to enable or disable map features or let players choose.": "サーバー側でマップ機能の有効・無効を設定したり、プレイヤーに選択を任せたりできます。",
+  "Added a World Atlas icon to the mod list.": "Mod 一覧に World Atlas のアイコンを追加しました。",
+  "Fixed map profiles changing after an NPC icon failed to save.": "NPC アイコンの保存に失敗するとマップのプロファイルが変わる問題を修正しました。",
+  "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "Mod 名を Dochi's MapIcon Integration から Dochi's World Atlas に変更しました。",
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM が任意になり、導入しなくてもマップと設定を利用できます。"
 }

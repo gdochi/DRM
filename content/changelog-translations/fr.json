@@ -1,4 +1,11 @@
 {
+  "Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.": "Ajout d’une icône pour le mod. Sous NeoForge 26.3, elle apparaît aussi dans la liste des mods à gauche.",
+  "Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.": "Ajout de huit thèmes à l’éditeur et d’un menu déroulant proposant les 12 thèmes de DRM avec les mêmes noms et textures.",
+  "Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.": "Correction de l’espace entre les bottes et les grèves de Funeral Executioner pendant la marche et les attaques.",
+  "Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.": "La tête de Jar Fist ne tressaute plus au début de chaque cycle de course et l’animation de mort du zombie par défaut ne se répète plus.",
+  "Fixed Blockbench import errors in five built-in models' animations.": "Correction des erreurs lors de l’importation des animations de cinq modèles intégrés dans Blockbench.",
+  "Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.": "Ajustement de la position des pieds du zombie par défaut, des squelettes, des champignons, de Crow King et de Jar Fist.",
+  "Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.": "Simplification des mains et des bottes des zombies ainsi que de la cape de Veiled Pilgrim sans limiter la mobilité des articulations.",
   "Added an icon for the mod list.": "Ajout d’une icône pour la liste des mods.",
   "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "Pour chaque manche du dresseur, choisissez le niveau de connaissance de l’IA parmi les modes réaliste, par défaut et omniscient.",
   "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "Huit thèmes de textures, dont le style Cobblemon, ont été ajoutés aux paramètres de l’éditeur et à GUI Maker. La liste déroulante des paramètres des mods propose désormais 12 thèmes.",
@@ -2178,5 +2185,19 @@
   "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "Les paramètres de salutation globaux et ceux de chaque PNJ permettent d’activer ou de désactiver séparément les bulles, le chat et le son.",
   "Changed the Messages tab to keep message editing available when sound is enabled.": "Vous pouvez désormais modifier les messages dans l’onglet « Messages » même si le son est activé.",
   "Improved greeting lists by displaying probabilities and messages in separate columns.": "Les listes de salutations affichent les probabilités et les messages dans des colonnes distinctes.",
-  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "L’onglet « Messages » précise désormais quand le PNJ utilise ses propres messages et sons."
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "L’onglet « Messages » précise désormais quand le PNJ utilise ses propres messages et sons.",
+  "Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.": "Remplacez le fichier JAR de MapIcon Integration par celui de World Atlas 0.1.4 sur le client et le serveur.",
+  "Addon developers using the Java API must switch to {1} and rebuild.": "Les développeurs d’extensions utilisant l’API Java doivent passer au package {1} et recompiler leurs extensions.",
+  "Added a built-in world map and minimap that automatically record explored terrain.": "La carte du monde et la mini-carte intégrées enregistrent automatiquement les terrains explorés.",
+  "Added shared places that admins can mark separately in each dimension.": "Les administrateurs peuvent marquer des lieux partagés séparément dans chaque dimension.",
+  "Added private pings for saving locations and following a destination on the minimap.": "Des repères privés permettent d’enregistrer des positions et de suivre une destination sur la mini-carte.",
+  "Added entity radar with customizable icons for nearby players, mobs and vehicles.": "Le radar d’entités affiche les joueurs, créatures et véhicules proches avec des icônes personnalisables.",
+  "Added Cobblemon support for identifying Pokémon by species, form and shiny status.": "L’intégration de Cobblemon permet de distinguer les Pokémon selon leur espèce, leur forme et leur caractère chromatique.",
+  "Added automatic DRM quest markers you can click on the world map to view quest details.": "Les marqueurs de quêtes DRM apparaissent automatiquement sur la carte du monde. Cliquez dessus pour consulter les détails.",
+  "Added map markers for pinned location objectives from FTB Quests.": "La carte affiche les objectifs de lieu épinglés dans FTB Quests.",
+  "Added server controls to enable or disable map features or let players choose.": "Le serveur peut activer ou désactiver les fonctions de la carte ou laisser les joueurs choisir.",
+  "Added a World Atlas icon to the mod list.": "Ajout de l’icône de World Atlas à la liste des mods.",
+  "Fixed map profiles changing after an NPC icon failed to save.": "Correction d’un changement de profil de carte en cas d’échec de l’enregistrement d’une icône de PNJ.",
+  "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "Dochi's MapIcon Integration s’appelle désormais Dochi's World Atlas.",
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM est désormais facultatif. Les cartes et les paramètres fonctionnent sans lui."
 }

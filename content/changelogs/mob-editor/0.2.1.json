@@ -1,0 +1,31 @@
+{
+  "product": "mob-editor",
+  "projectId": 1682651,
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "version": "0.2.1",
+  "source": "author",
+  "publishedAt": "2026-12-13T08:29:53.565Z",
+  "markdown": "## 배틀워크스\n### 0.2.1 Change Log\n#### Global\n##### Added\n* Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.\n* Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.\n##### Fixed\n* Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.\n* Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.\n* Fixed Blockbench import errors in five built-in models' animations.\n##### Improved\n* Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.\n* Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.\n",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.</li>\n<li>Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.</li>\n<li>Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.</li>\n<li>Fixed Blockbench import errors in five built-in models' animations.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.</li>\n<li>Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.</li>\n</ul>\n"
+}

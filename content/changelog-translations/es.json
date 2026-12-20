@@ -1,4 +1,11 @@
 {
+  "Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.": "Se añadió un icono para el mod. En NeoForge 26.3 también aparece en la lista de mods de la izquierda.",
+  "Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.": "Se añadieron ocho temas al editor y un menú desplegable con los 12 temas de DRM, con idénticos nombres y texturas.",
+  "Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.": "Se corrigió el hueco entre las botas y las grebas de Funeral Executioner al caminar y atacar.",
+  "Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.": "La cabeza de Jar Fist ya no da un tirón al reiniciarse el ciclo de carrera y la animación de muerte del zombi predeterminado ya no se repite.",
+  "Fixed Blockbench import errors in five built-in models' animations.": "Se corrigieron errores al importar en Blockbench las animaciones de cinco modelos integrados.",
+  "Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.": "Se ajustó la posición de los pies del zombi predeterminado, los esqueletos, las setas, Crow King y Jar Fist.",
+  "Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.": "Se simplificaron las manos y las botas de los zombis y la capa de Veiled Pilgrim sin perder movilidad en las articulaciones.",
   "Added an icon for the mod list.": "Se añadió un icono para la lista de mods.",
   "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "En cada ronda del entrenador se puede elegir el conocimiento de la IA entre realista, predeterminado y omnisciente.",
   "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "Se añadieron ocho temas de texturas, incluido el estilo Cobblemon, a los ajustes del editor y a GUI Maker. El menú desplegable de configuración de mods ofrece 12 temas en total.",
@@ -2178,5 +2185,19 @@
   "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "Los ajustes de saludo globales y de cada NPC permiten activar o desactivar por separado los bocadillos, el chat y el sonido.",
   "Changed the Messages tab to keep message editing available when sound is enabled.": "Ahora puedes editar los mensajes en la pestaña «Mensajes» incluso con el sonido activado.",
   "Improved greeting lists by displaying probabilities and messages in separate columns.": "Las listas de saludos muestran las probabilidades y los mensajes en columnas separadas.",
-  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "La pestaña «Mensajes» ahora explica cuándo usa un NPC sus propios mensajes y sonidos."
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "La pestaña «Mensajes» ahora explica cuándo usa un NPC sus propios mensajes y sonidos.",
+  "Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.": "Sustituye el JAR de MapIcon Integration por el de World Atlas 0.1.4 tanto en el cliente como en el servidor.",
+  "Addon developers using the Java API must switch to {1} and rebuild.": "Los desarrolladores de complementos que usen la API de Java deben cambiar al paquete {1} y volver a compilar sus complementos.",
+  "Added a built-in world map and minimap that automatically record explored terrain.": "El mapa del mundo y el minimapa integrados registran automáticamente el terreno explorado.",
+  "Added shared places that admins can mark separately in each dimension.": "Los administradores pueden marcar lugares compartidos por separado en cada dimensión.",
+  "Added private pings for saving locations and following a destination on the minimap.": "Los marcadores privados permiten guardar ubicaciones y seguir un destino en el minimapa.",
+  "Added entity radar with customizable icons for nearby players, mobs and vehicles.": "El radar de entidades muestra a los jugadores, criaturas y vehículos cercanos con iconos personalizables.",
+  "Added Cobblemon support for identifying Pokémon by species, form and shiny status.": "La integración con Cobblemon permite distinguir a los Pokémon por su especie, su forma y si son variocolor.",
+  "Added automatic DRM quest markers you can click on the world map to view quest details.": "Los marcadores de misiones de DRM aparecen automáticamente en el mapa del mundo. Haz clic en ellos para ver los detalles.",
+  "Added map markers for pinned location objectives from FTB Quests.": "El mapa muestra los objetivos de ubicación fijados en FTB Quests.",
+  "Added server controls to enable or disable map features or let players choose.": "El servidor puede activar o desactivar las funciones del mapa o dejar que los jugadores elijan.",
+  "Added a World Atlas icon to the mod list.": "Se añadió el icono de World Atlas a la lista de mods.",
+  "Fixed map profiles changing after an NPC icon failed to save.": "Se corrigió un error que cambiaba el perfil del mapa si fallaba el guardado del icono de un NPC.",
+  "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "Dochi's MapIcon Integration ahora se llama Dochi's World Atlas.",
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM ahora es opcional. Los mapas y los ajustes funcionan sin él."
 }

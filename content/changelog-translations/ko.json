@@ -1,4 +1,11 @@
 {
+  "Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.": "모드 아이콘을 추가했습니다. NeoForge 26.3에서는 모드 화면 왼쪽 목록에도 표시됩니다.",
+  "Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.": "편집기 테마 8종을 추가했습니다. 새 드롭다운에서 DRM과 이름과 텍스처가 같은 테마 12종을 선택할 수 있습니다.",
+  "Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.": "Funeral Executioner가 걷거나 공격할 때 장화와 정강이 보호대 사이가 벌어지던 문제를 수정했습니다.",
+  "Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.": "Jar Fist의 달리기 동작이 처음으로 돌아갈 때 머리가 움찔하던 문제와 기본 좀비의 사망 애니메이션이 반복되던 문제를 수정했습니다.",
+  "Fixed Blockbench import errors in five built-in models' animations.": "내장 모델 5종의 애니메이션을 Blockbench로 불러올 때 발생하던 오류를 수정했습니다.",
+  "Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.": "기본 좀비, 스켈레톤, 버섯, Crow King, Jar Fist의 발 위치를 조정했습니다.",
+  "Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.": "좀비의 손과 장화, Veiled Pilgrim의 망토를 단순화하면서 관절은 그대로 움직이도록 했습니다.",
   "Added an icon for the mod list.": "모드 목록에 표시할 아이콘을 추가했습니다.",
   "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "트레이너의 라운드마다 AI 정보 인식을 현실적, 기본, 전지적 중에서 선택할 수 있습니다.",
   "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "편집기 설정과 GUI Maker에 코블몬풍(Cobblemon Style)을 포함한 테마 8종을 추가했습니다. 모드 설정의 드롭다운에서 총 12종을 선택할 수 있습니다.",
@@ -2178,5 +2185,19 @@
   "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "인사말 공통 설정과 NPC별 설정에서 말풍선, 채팅, 소리를 각각 켜거나 끌 수 있습니다.",
   "Changed the Messages tab to keep message editing available when sound is enabled.": "소리를 켜도 메시지 탭에서 메시지를 편집할 수 있습니다.",
   "Improved greeting lists by displaying probabilities and messages in separate columns.": "인사말 목록에서 확률과 메시지를 별도 열로 구분해 표시합니다.",
-  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "메시지 탭에 NPC가 개별 메시지와 소리를 사용하는 조건을 안내합니다."
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "메시지 탭에 NPC가 개별 메시지와 소리를 사용하는 조건을 안내합니다.",
+  "Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.": "클라이언트와 서버 모두에서 MapIcon Integration JAR을 World Atlas 0.1.4 JAR로 교체하세요.",
+  "Addon developers using the Java API must switch to {1} and rebuild.": "Java API를 사용하는 애드온 개발자는 패키지를 {1}로 변경하고 애드온을 다시 빌드해야 합니다.",
+  "Added a built-in world map and minimap that automatically record explored terrain.": "탐험한 지형을 자동으로 기록하는 세계 지도와 미니맵이 내장되었습니다.",
+  "Added shared places that admins can mark separately in each dimension.": "관리자가 차원별로 공유 장소를 표시할 수 있습니다.",
+  "Added private pings for saving locations and following a destination on the minimap.": "개인 핑으로 위치를 저장하고 미니맵에서 목적지 방향을 따라갈 수 있습니다.",
+  "Added entity radar with customizable icons for nearby players, mobs and vehicles.": "주변 플레이어, 몹, 차량을 표시하는 엔티티 레이더가 추가되었습니다. 각 아이콘을 직접 설정할 수 있습니다.",
+  "Added Cobblemon support for identifying Pokémon by species, form and shiny status.": "Cobblemon 연동으로 포켓몬의 종과 폼, 이로치 여부를 구별할 수 있습니다.",
+  "Added automatic DRM quest markers you can click on the world map to view quest details.": "세계 지도에 DRM 퀘스트 마커가 자동으로 표시됩니다. 마커를 클릭하면 퀘스트 상세 정보를 볼 수 있습니다.",
+  "Added map markers for pinned location objectives from FTB Quests.": "FTB Quests에서 고정한 위치 목표가 지도에 표시됩니다.",
+  "Added server controls to enable or disable map features or let players choose.": "서버에서 지도 기능을 켜거나 끄거나 플레이어가 직접 선택하도록 설정할 수 있습니다.",
+  "Added a World Atlas icon to the mod list.": "모드 목록에 World Atlas 아이콘이 추가되었습니다.",
+  "Fixed map profiles changing after an NPC icon failed to save.": "NPC 아이콘 저장에 실패하면 지도 프로필이 바뀌던 문제를 수정했습니다.",
+  "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "모드 이름이 Dochi's MapIcon Integration에서 Dochi's World Atlas로 바뀌었습니다.",
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM이 선택 사항으로 바뀌어 DRM 없이도 지도와 설정을 사용할 수 있습니다."
 }

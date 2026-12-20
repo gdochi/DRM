@@ -1,4 +1,11 @@
 {
+  "Added a mod icon, including in the left-hand Mods list on NeoForge 26.3.": "Добавлен значок мода. В NeoForge 26.3 он также отображается в списке модов слева.",
+  "Added eight editor themes and a dropdown with the same 12 theme names and textures as DRM.": "В редактор добавлены восемь тем и раскрывающийся список из 12 тем с теми же названиями и текстурами, что и в DRM.",
+  "Fixed a gap between the Funeral Executioner's boots and greaves during walks and attacks.": "Устранён зазор между сапогами и поножами Funeral Executioner при ходьбе и атаках.",
+  "Fixed a head twitch when Jar Fist's run loops and stopped the default zombie's death animation from repeating.": "Голова Jar Fist больше не дёргается при повторе цикла бега, а анимация смерти стандартного зомби больше не зацикливается.",
+  "Fixed Blockbench import errors in five built-in models' animations.": "Исправлены ошибки при импорте анимаций пяти встроенных моделей в Blockbench.",
+  "Improved foot placement for the default zombie, skeletons, mushrooms, Crow King and Jar Fist.": "Скорректировано положение ступней стандартного зомби, скелетов, грибов, Crow King и Jar Fist.",
+  "Simplified zombie hands, boots and the Veiled Pilgrim's cloak while keeping the joints movable.": "Упрощены кисти рук и сапоги зомби, а также плащ Veiled Pilgrim. Подвижность суставов сохранена.",
   "Added an icon for the mod list.": "Добавлен значок для списка модов.",
   "Added Realistic, Default, and Omniscient AI Knowledge modes for each trainer round.": "Для каждого раунда тренера можно выбрать режим осведомлённости ИИ — реалистичный, стандартный или всеведущий.",
   "Added eight texture themes, including Cobblemon Style, to the editor settings and GUI Maker. Choose from all 12 themes in the Mods Config dropdown.": "В настройки редактора и GUI Maker добавлено восемь тем текстур, включая стиль Cobblemon. В раскрывающемся списке настроек модов теперь доступно 12 тем.",
@@ -2178,5 +2185,19 @@
   "Changed global and per-NPC greeting settings so you can toggle speech bubbles, chat, and sound independently.": "В глобальных настройках приветствий и настройках отдельных NPC теперь можно независимо включать и отключать речевые облачка, чат и звук.",
   "Changed the Messages tab to keep message editing available when sound is enabled.": "На вкладке «Сообщения» теперь можно редактировать сообщения даже при включённом звуке.",
   "Improved greeting lists by displaying probabilities and messages in separate columns.": "В списках приветствий вероятности и сообщения теперь отображаются в отдельных столбцах.",
-  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "На вкладке «Сообщения» теперь указано, когда NPC использует собственные сообщения и звуки."
+  "Improved the Messages tab to explain when an NPC uses its own messages and sounds.": "На вкладке «Сообщения» теперь указано, когда NPC использует собственные сообщения и звуки.",
+  "Replace the MapIcon Integration JAR with World Atlas 0.1.4 on both the client and server.": "Замените JAR-файл MapIcon Integration на JAR-файл World Atlas 0.1.4 и на клиенте, и на сервере.",
+  "Addon developers using the Java API must switch to {1} and rebuild.": "Разработчикам дополнений, использующим Java API, необходимо перейти на пакет {1} и пересобрать дополнения.",
+  "Added a built-in world map and minimap that automatically record explored terrain.": "Встроенные карта мира и мини-карта автоматически записывают исследованную местность.",
+  "Added shared places that admins can mark separately in each dimension.": "Администраторы могут отмечать общие места отдельно в каждом измерении.",
+  "Added private pings for saving locations and following a destination on the minimap.": "Личные метки позволяют сохранять локации и отслеживать направление к цели на мини-карте.",
+  "Added entity radar with customizable icons for nearby players, mobs and vehicles.": "Добавлен радар сущностей с настраиваемыми значками ближайших игроков, мобов и транспорта.",
+  "Added Cobblemon support for identifying Pokémon by species, form and shiny status.": "Интеграция с Cobblemon позволяет определить вид и форму покемона, а также узнать, является ли он сияющим.",
+  "Added automatic DRM quest markers you can click on the world map to view quest details.": "На карте мира автоматически появляются метки заданий DRM. Нажмите на метку, чтобы посмотреть подробности задания.",
+  "Added map markers for pinned location objectives from FTB Quests.": "На карте отображаются метки закреплённых в FTB Quests целей, связанных с посещением мест.",
+  "Added server controls to enable or disable map features or let players choose.": "На сервере можно включить или отключить функции карты либо оставить выбор за игроками.",
+  "Added a World Atlas icon to the mod list.": "В список модов добавлен значок World Atlas.",
+  "Fixed map profiles changing after an NPC icon failed to save.": "Исправлена смена профиля карты при неудачном сохранении значка NPC.",
+  "Changed the mod name from Dochi's MapIcon Integration to Dochi's World Atlas.": "Мод Dochi's MapIcon Integration переименован в Dochi's World Atlas.",
+  "Changed DRM to an optional dependency so maps and settings work without it.": "DRM теперь необязателен. Карты и настройки работают и без него."
 }
