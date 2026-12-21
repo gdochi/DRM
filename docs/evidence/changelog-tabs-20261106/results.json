@@ -1,6 +1,6 @@
 {
-  "completedAt": "2026-12-21T11:35:25.975Z",
-  "versions": 156,
+  "completedAt": "2026-12-21T11:50:40.974Z",
+  "versions": 157,
   "routes": [
     "#changelog/core/Forge/1.20.1/0.1.0",
     "#changelog/core/Forge/1.20.1/0.1.1",
@@ -234,6 +234,8 @@
     "#changelog/dochi-warfare/Forge/1.20.1/0.3.5",
     "#changelog/dochi-warfare/Fabric/1.21.1/0.3.5",
     "#changelog/dochi-warfare/NeoForge/1.21.1/0.3.5",
+    "#changelog/dochi-warfare/Fabric/1.21.1/0.3.6",
+    "#changelog/dochi-warfare/NeoForge/1.21.1/0.3.6",
     "#changelog/dochi-warfare-expanded/Forge/1.20.1/0.3.0",
     "#changelog/dochi-warfare-expanded/NeoForge/1.21.1/0.3.0",
     "#changelog/dochi-warfare-expanded/Forge/1.20.1/0.3.1",
@@ -378,7 +380,7 @@
     "#changelog/mwent/NeoForge/26.3/0.1.2"
   ],
   "checks": [
-    "All 374 environment/version routes show exactly one release, verified downloads when available and no mobile overflow.",
+    "All 376 environment/version routes show exactly one release, verified downloads when available and no mobile overflow.",
     "All eight interface languages keep Changelog immediately right of Open docs at 320, 390, 768 and 1440px.",
     "Beginner guides expose their own changelogs where available, and MWENT links to its legacy card history.",
     "Existing release links redirect to the same mod version in the separate changelog.",

@@ -2205,5 +2205,8 @@
   "Added an Interface page for choosing control styles and themes without DRM.": "DRM がなくても操作部品のスタイルやテーマを選べる「インターフェース」ページを追加しました。",
   "Added a Real Armor icon to the mod list.": "MOD 一覧に Real Armor のアイコンを追加しました。",
   "Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.": "会話エディターに「ジョーイさんの回復」アクションを追加しました。ジョーイさんに回復マシンを紐付け、任意の選択肢にこのアクションを追加すると、プレイヤーの手持ちを回復できます。",
-  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "ジョーイさんにカスタム会話を設定すると、何も持たずに右クリックして会話を開けます。Shift キーを押しながら右クリックすると、従来の回復確認画面が開きます。"
+  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "ジョーイさんにカスタム会話を設定すると、何も持たずに右クリックして会話を開けます。Shift キーを押しながら右クリックすると、従来の回復確認画面が開きます。",
+  "Fixed blurry item icons and text in the gun selection window.": "銃の選択画面でアイテムのアイコンと文字がぼやける問題を修正しました。",
+  "Fixed armored NPCs surviving lethal melee hits at low health.": "防具を装備した残り体力の少ないNPCが、致死量の近接ダメージを受けても生き残る問題を修正しました。",
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Init Eventを有効にしても、新たに出現したDochi NPCやそのクローンに元の装備選択が引き継がれる問題を修正しました。"
 }

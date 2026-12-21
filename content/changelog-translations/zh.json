@@ -2205,5 +2205,8 @@
   "Added an Interface page for choosing control styles and themes without DRM.": "新增“界面”页面，无需安装 DRM 即可选择控件样式和主题。",
   "Added a Real Armor icon to the mod list.": "在模组列表中添加了 Real Armor 图标。",
   "Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.": "对话编辑器新增了“乔伊小姐治疗”动作。将治疗机与乔伊小姐关联后，在任意对话选项中添加该动作即可治疗玩家队伍中的宝可梦。",
-  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "为乔伊小姐设置自定义对话后，空手右键点击她即可打开该对话。按住 Shift 键并右键点击可打开原来的治疗提示。"
+  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "为乔伊小姐设置自定义对话后，空手右键点击她即可打开该对话。按住 Shift 键并右键点击可打开原来的治疗提示。",
+  "Fixed blurry item icons and text in the gun selection window.": "修复了枪械选择窗口中物品图标和文字模糊的问题。",
+  "Fixed armored NPCs surviving lethal melee hits at low health.": "修复了穿戴护甲且生命值较低的 NPC 在受到致命近战攻击后仍能存活的问题。",
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "修复了启用 Init Event 后，新生成或克隆的 Dochi NPC 仍保留原有装备选择的问题。"
 }

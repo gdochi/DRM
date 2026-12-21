@@ -129,3 +129,5 @@
 최초 확인 근거는 [공개 업로드 인덱스](evidence/changelogs-20261105/curseforge-files.json)와 [최신 공개 파일 정보·릴리스 노트](evidence/changelogs-20261105/published-release-notes.json)에 보존한다. 2026-11-06에는 확인 목록의 공개 파일 189개를 재조회해 모드 버전 105개의 원문을 `content/changelogs/<product>/<version>.json`에 보관했다. 모드별 체인지로그 원본 폴더는 이번 문서 작업으로 수정하지 않았다.
 
 - 2026-12-20자 코블몬 에디터 0.3.5 작성자 기록의 간호순 회복 액션과 사용자 지정 대화 2개 항목을 Fabric과 NeoForge 1.21.1에 공통으로 표시한다.
+
+- 2026-12-13자 DW 0.3.6 작성자 기록은 Fabric과 NeoForge 1.21.1에만 추가 1건과 수정 3건을 표시한다. Forge 1.20.1은 변경이 없어 0.3.5 기록을 유지한다.

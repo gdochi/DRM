@@ -1,0 +1,19 @@
+{
+  "product": "dochi-warfare",
+  "version": "0.3.6",
+  "projectId": 1553237,
+  "source": "author",
+  "publishedAt": "2026-12-13T08:18:49.241Z",
+  "environments": [
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## DW\n### 0.3.6 Change Log\n#### Fabric & NeoForge 1.21.1\r\n##### Added\r\n* Added an icon for the mod list.\n##### Fixed\n* Fixed blurry item icons and text in the gun selection window.\n* Fixed armored NPCs surviving lethal melee hits at low health.\r\n* Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.",
+  "html": "<h3>0.3.6 Change Log</h3>\n<h4>Fabric &amp; NeoForge 1.21.1</h4>\n<h5>Added</h5>\n<ul>\n<li>Added an icon for the mod list.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed blurry item icons and text in the gun selection window.</li>\n<li>Fixed armored NPCs surviving lethal melee hits at low health.</li>\n<li>Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.</li>\n</ul>"
+}

@@ -2205,5 +2205,8 @@
   "Added an Interface page for choosing control styles and themes without DRM.": "La nouvelle page Interface permet de choisir le style des commandes et le thème sans installer DRM.",
   "Added a Real Armor icon to the mod list.": "L’icône de Real Armor apparaît désormais dans la liste des mods.",
   "Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.": "Ajout de l’action de soin de l’infirmière Joëlle à l’éditeur de dialogues. Associez une machine de soin à l’infirmière Joëlle, puis ajoutez cette action à une réponse au choix pour soigner l’équipe du joueur.",
-  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Attribuez un dialogue personnalisé à l’infirmière Joëlle pour l’ouvrir d’un clic droit à main vide. Maintenez Shift et faites un clic droit pour afficher la demande de soin d’origine."
+  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Attribuez un dialogue personnalisé à l’infirmière Joëlle pour l’ouvrir d’un clic droit à main vide. Maintenez Shift et faites un clic droit pour afficher la demande de soin d’origine.",
+  "Fixed blurry item icons and text in the gun selection window.": "Correction du flou des icônes des objets et du texte dans la fenêtre de sélection des armes à feu.",
+  "Fixed armored NPCs surviving lethal melee hits at low health.": "Les PNJ en armure ayant peu de points de vie ne survivent plus aux coups mortels au corps à corps.",
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Lorsque Init Event est activé, les PNJ de Dochi nouvellement apparus ou clonés ne conservent plus la sélection d’équipement d’origine."
 }
