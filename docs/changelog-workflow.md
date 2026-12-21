@@ -127,3 +127,5 @@
 기존 일반 릴리스 안내는 원본을 보존하고 `hiddenNav: true`로 공개 번들·메뉴·검색에서 제외했다. 연결된 문서의 링크는 해당 과거 CurseForge 파일 또는 새 공개 체인지로그로 바꿨다. MWENT의 과거 실제 카드 비교 자료는 유지하고, 별도 0.1.5 작업본 안내는 공개 목록에서 제외했다.
 
 최초 확인 근거는 [공개 업로드 인덱스](evidence/changelogs-20261105/curseforge-files.json)와 [최신 공개 파일 정보·릴리스 노트](evidence/changelogs-20261105/published-release-notes.json)에 보존한다. 2026-11-06에는 확인 목록의 공개 파일 189개를 재조회해 모드 버전 105개의 원문을 `content/changelogs/<product>/<version>.json`에 보관했다. 모드별 체인지로그 원본 폴더는 이번 문서 작업으로 수정하지 않았다.
+
+- 2026-12-20자 코블몬 에디터 0.3.5 작성자 기록의 간호순 회복 액션과 사용자 지정 대화 2개 항목을 Fabric과 NeoForge 1.21.1에 공통으로 표시한다.

@@ -2203,5 +2203,7 @@
   "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "现在可以自定义护甲的磨损阶段。每件护甲的护甲值和盔甲韧性会随其耐久度的降低而逐级下降。",
   "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "为 Real Armor 设置和护甲掉落编辑器添加了 8 种纹理主题。",
   "Added an Interface page for choosing control styles and themes without DRM.": "新增“界面”页面，无需安装 DRM 即可选择控件样式和主题。",
-  "Added a Real Armor icon to the mod list.": "在模组列表中添加了 Real Armor 图标。"
+  "Added a Real Armor icon to the mod list.": "在模组列表中添加了 Real Armor 图标。",
+  "Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.": "对话编辑器新增了“乔伊小姐治疗”动作。将治疗机与乔伊小姐关联后，在任意对话选项中添加该动作即可治疗玩家队伍中的宝可梦。",
+  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "为乔伊小姐设置自定义对话后，空手右键点击她即可打开该对话。按住 Shift 键并右键点击可打开原来的治疗提示。"
 }

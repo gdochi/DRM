@@ -2203,5 +2203,7 @@
   "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "Vous pouvez désormais définir des paliers d’usure qui réduisent les points d’armure et la robustesse de chaque pièce à mesure qu’elle perd en durabilité.",
   "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "Huit thèmes de textures ont été ajoutés aux paramètres de Real Armor et à l’éditeur de butin d’armure.",
   "Added an Interface page for choosing control styles and themes without DRM.": "La nouvelle page Interface permet de choisir le style des commandes et le thème sans installer DRM.",
-  "Added a Real Armor icon to the mod list.": "L’icône de Real Armor apparaît désormais dans la liste des mods."
+  "Added a Real Armor icon to the mod list.": "L’icône de Real Armor apparaît désormais dans la liste des mods.",
+  "Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.": "Ajout de l’action de soin de l’infirmière Joëlle à l’éditeur de dialogues. Associez une machine de soin à l’infirmière Joëlle, puis ajoutez cette action à une réponse au choix pour soigner l’équipe du joueur.",
+  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Attribuez un dialogue personnalisé à l’infirmière Joëlle pour l’ouvrir d’un clic droit à main vide. Maintenez Shift et faites un clic droit pour afficher la demande de soin d’origine."
 }

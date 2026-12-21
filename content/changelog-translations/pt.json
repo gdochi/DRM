@@ -2203,5 +2203,7 @@
   "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "Agora é possível configurar estágios de desgaste que reduzem os pontos de armadura e a resistência de cada peça à medida que ela perde durabilidade.",
   "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "Adicionamos oito temas de texturas às configurações do Real Armor e ao editor de drops de armadura.",
   "Added an Interface page for choosing control styles and themes without DRM.": "Adicionamos a página Interface para escolher o estilo dos controles e o tema sem precisar instalar o DRM.",
-  "Added a Real Armor icon to the mod list.": "Adicionamos o ícone do Real Armor à lista de mods."
+  "Added a Real Armor icon to the mod list.": "Adicionamos o ícone do Real Armor à lista de mods.",
+  "Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.": "Adicionamos a ação de cura da Enfermeira Joy ao editor de diálogos. Vincule uma máquina de cura à Enfermeira Joy e adicione a ação a qualquer opção de diálogo para curar a equipe do jogador.",
+  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Atribua um diálogo personalizado à Enfermeira Joy para abri-lo com um clique direito de mão vazia. Segure Shift e clique com o botão direito para abrir a mensagem de cura original."
 }

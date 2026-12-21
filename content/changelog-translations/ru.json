@@ -2203,5 +2203,7 @@
   "Added configurable wear stages that reduce armor and toughness as individual pieces lose durability.": "Теперь можно настроить стадии износа. По мере снижения прочности каждого предмета брони его показатели защиты и твёрдости снижаются поэтапно.",
   "Added eight texture themes to Real Armor settings and the Armor Drop Editor.": "В настройки Real Armor и редактор выпадения брони добавлено восемь текстурных тем.",
   "Added an Interface page for choosing control styles and themes without DRM.": "На новой странице «Интерфейс» можно выбрать стиль элементов управления и тему без установки DRM.",
-  "Added a Real Armor icon to the mod list.": "В список модов добавлен значок Real Armor."
+  "Added a Real Armor icon to the mod list.": "В список модов добавлен значок Real Armor.",
+  "Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.": "В редактор диалогов добавлено действие «Лечение у медсестры Джой». Привяжите лечебный аппарат к медсестре Джой и добавьте действие к любому варианту ответа, чтобы вылечить команду игрока.",
+  "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Назначьте медсестре Джой свой диалог, чтобы открывать его правой кнопкой мыши с пустой рукой. Удерживайте Shift и нажмите правую кнопку мыши, чтобы открыть исходное окно подтверждения лечения."
 }

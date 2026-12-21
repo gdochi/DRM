@@ -1,0 +1,19 @@
+{
+  "product": "drm-cobblemon-editor",
+  "version": "0.3.5",
+  "projectId": 1614833,
+  "source": "author",
+  "publishedAt": "2026-12-20T01:49:54.000Z",
+  "environments": [
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## Dochi's Cobblemon Editor\n### 0.3.5 Change Log\n#### Global\n##### Added\n* Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player's party.\n* Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added the Nurse Joy Heal action to the Dialogue Editor. Link a healing machine to Nurse Joy, then add the action to any dialogue choice to heal the player&#39;s party.</li>\n<li>Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.</li>\n</ul>"
+}
