@@ -1,0 +1,23 @@
+{
+  "product": "dochi-warfare-expanded",
+  "version": "0.3.6",
+  "projectId": 1723538,
+  "source": "author",
+  "publishedAt": "2026-12-25T23:02:29.269Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    }
+  ],
+  "markdown": "## DWE\n### 0.3.6 Change Log\n> Update DWE to 0.3.6 on both the client and server.\n#### Global\n##### Added\n* Added an NPC driver requirement switch for wheeled and tracked vehicles in the Crew tab.\n* Added a night accuracy switch and a 0–100% multiplier field for each NPC in the DW editor. DWE provides the server default.\n##### Changed\n* Players can take the wheel of supported ground vehicles while AI is enabled. The editor rejects changes that would make seated NPCs hostile to the vehicle.\n",
+  "html": "<h3>0.3.6 Change Log</h3>\n<blockquote><p>Update DWE to 0.3.6 on both the client and server.</p></blockquote>\n<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added an NPC driver requirement switch for wheeled and tracked vehicles in the Crew tab.</li>\n<li>Added a night accuracy switch and a 0–100% multiplier field for each NPC in the DW editor. DWE provides the server default.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Players can take the wheel of supported ground vehicles while AI is enabled. The editor rejects changes that would make seated NPCs hostile to the vehicle.</li>\n</ul>\n"
+}
