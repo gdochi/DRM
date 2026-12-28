@@ -2201,5 +2201,13 @@
   "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Asigna un diálogo personalizado a la enfermera Joy para abrirlo con un clic derecho con la mano vacía. Pulsa Shift y haz clic derecho para abrir el mensaje de curación original.",
   "Fixed blurry item icons and text in the gun selection window.": "Se corrigió la falta de nitidez de los iconos de objetos y del texto en la ventana de selección de armas de fuego.",
   "Fixed armored NPCs surviving lethal melee hits at low health.": "Se corrigió un error por el que los NPC con armadura y poca salud sobrevivían a golpes cuerpo a cuerpo letales.",
-  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Se corrigió un error por el que los NPC de Dochi recién generados o clonados conservaban la selección de equipo original con Init Event activado."
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Se corrigió un error por el que los NPC de Dochi recién generados o clonados conservaban la selección de equipo original con Init Event activado.",
+  "Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.": "El nuevo modo Estatua fija a los NPC humanoides en la postura elegida hasta que uses el núcleo de NPC en sus pies.",
+  "Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).": "Los NPC de entidades de mods ya usan las texturas personalizadas. Vacía el campo de textura para recuperar la original.",
+  "Fixed Shulker shells ignoring the NPC's custom texture.": "El caparazón del shulker ya muestra la textura personalizada del NPC.",
+  "Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.": "Los cuatro primeros temas ahora son Gold Legacy, Copper Workshop, Gunmetal e Ice Blue. Se conserva tu selección.",
+  "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "Se corrigieron los cambios bruscos y repetidos de inclinación de la cabeza en modelos de NPC como el allay.",
+  "Fixed NPC walking animations playing faster at higher frame rates.": "La animación de marcha de los NPC ya no se acelera al aumentar los FPS.",
+  "Improved custom texture support for additional cutout and translucent parts of NPC models.": "Más partes recortadas y translúcidas de los modelos de NPC admiten texturas personalizadas.",
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "Los NPC de dragón del End ya muestran la textura personalizada del cuerpo."
 }

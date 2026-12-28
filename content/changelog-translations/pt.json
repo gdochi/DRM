@@ -2201,5 +2201,13 @@
   "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Atribua um diálogo personalizado à Enfermeira Joy para abri-lo com um clique direito de mão vazia. Segure Shift e clique com o botão direito para abrir a mensagem de cura original.",
   "Fixed blurry item icons and text in the gun selection window.": "Corrigimos a falta de nitidez dos ícones de itens e do texto na janela de seleção de armas de fogo.",
   "Fixed armored NPCs surviving lethal melee hits at low health.": "Corrigimos um problema que permitia que NPCs com armadura e pouca vida sobrevivessem a golpes corpo a corpo letais.",
-  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Corrigimos um problema que fazia os NPCs do Dochi recém-gerados ou clonados manterem a seleção de equipamento original com Init Event ativado."
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Corrigimos um problema que fazia os NPCs do Dochi recém-gerados ou clonados manterem a seleção de equipamento original com Init Event ativado.",
+  "Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.": "O novo modo Estátua mantém NPCs humanoides na pose escolhida até você usar o núcleo de NPC nos pés deles.",
+  "Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).": "NPCs de entidades de mods agora usam texturas personalizadas. Limpe o campo de textura para restaurar a original.",
+  "Fixed Shulker shells ignoring the NPC's custom texture.": "A carapaça do shulker agora exibe a textura personalizada do NPC.",
+  "Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.": "Os quatro primeiros temas agora são Gold Legacy, Copper Workshop, Gunmetal e Ice Blue. Sua seleção foi mantida.",
+  "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "Corrigidas as mudanças bruscas e repetidas na inclinação da cabeça em modelos de NPC como o allay.",
+  "Fixed NPC walking animations playing faster at higher frame rates.": "A animação de caminhada dos NPCs não acelera mais com o aumento dos FPS.",
+  "Improved custom texture support for additional cutout and translucent parts of NPC models.": "Mais partes recortadas e translúcidas dos modelos de NPC aceitam texturas personalizadas.",
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "NPCs do dragão do End agora exibem a textura personalizada do corpo."
 }

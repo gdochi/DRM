@@ -2201,5 +2201,13 @@
   "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "ジョーイさんにカスタム会話を設定すると、何も持たずに右クリックして会話を開けます。Shift キーを押しながら右クリックすると、従来の回復確認画面が開きます。",
   "Fixed blurry item icons and text in the gun selection window.": "銃の選択画面でアイテムのアイコンと文字がぼやける問題を修正しました。",
   "Fixed armored NPCs surviving lethal melee hits at low health.": "防具を装備した残り体力の少ないNPCが、致死量の近接ダメージを受けても生き残る問題を修正しました。",
-  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Init Eventを有効にしても、新たに出現したDochi NPCやそのクローンに元の装備選択が引き継がれる問題を修正しました。"
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Init Eventを有効にしても、新たに出現したDochi NPCやそのクローンに元の装備選択が引き継がれる問題を修正しました。",
+  "Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.": "人型NPCを好きなポーズで固定する石像モードを追加しました。NPCの足元にNPCコアを使うと解除できます。",
+  "Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).": "MODのエンティティを使ったNPCにカスタムテクスチャが反映されない問題を修正しました。テクスチャ欄を空にすると元に戻ります。",
+  "Fixed Shulker shells ignoring the NPC's custom texture.": "シュルカーの殻にNPCのカスタムテクスチャが反映されない問題を修正しました。",
+  "Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.": "最初の4テーマをGold Legacy、Copper Workshop、Gunmetal、Ice Blueに変更しました。選択状態は維持されます。",
+  "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "アレイなどのNPCモデルで頭の傾きが何度も急に変わる問題を修正しました。",
+  "Fixed NPC walking animations playing faster at higher frame rates.": "フレームレートが高いほどNPCの歩行アニメーションが速くなる問題を修正しました。",
+  "Improved custom texture support for additional cutout and translucent parts of NPC models.": "NPCモデルでカスタムテクスチャに対応する切り抜きや半透明のパーツを増やしました。",
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "エンダードラゴンのNPCに胴体のカスタムテクスチャが反映されない問題を修正しました。"
 }

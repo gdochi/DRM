@@ -2201,5 +2201,13 @@
   "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "为乔伊小姐设置自定义对话后，空手右键点击她即可打开该对话。按住 Shift 键并右键点击可打开原来的治疗提示。",
   "Fixed blurry item icons and text in the gun selection window.": "修复了枪械选择窗口中物品图标和文字模糊的问题。",
   "Fixed armored NPCs surviving lethal melee hits at low health.": "修复了穿戴护甲且生命值较低的 NPC 在受到致命近战攻击后仍能存活的问题。",
-  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "修复了启用 Init Event 后，新生成或克隆的 Dochi NPC 仍保留原有装备选择的问题。"
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "修复了启用 Init Event 后，新生成或克隆的 Dochi NPC 仍保留原有装备选择的问题。",
+  "Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.": "新增雕像模式，可将人形 NPC 固定在指定姿势。对其脚部使用 NPC 核心即可解除。",
+  "Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).": "修复了模组实体 NPC 的自定义纹理不生效的问题。清空纹理栏即可恢复原始纹理。",
+  "Fixed Shulker shells ignoring the NPC's custom texture.": "修复了潜影贝的外壳不显示 NPC 自定义纹理的问题。",
+  "Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.": "前四个界面主题已改为 Gold Legacy、Copper Workshop、Gunmetal 和 Ice Blue，保留原有选择。",
+  "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "修复了悦灵等 NPC 模型的头部倾斜角度反复突变的问题。",
+  "Fixed NPC walking animations playing faster at higher frame rates.": "修复了帧率越高 NPC 行走动画越快的问题。",
+  "Improved custom texture support for additional cutout and translucent parts of NPC models.": "NPC 模型中更多镂空和半透明部件现已支持自定义纹理。",
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "修复了末影龙 NPC 的躯干自定义纹理不生效的问题。"
 }

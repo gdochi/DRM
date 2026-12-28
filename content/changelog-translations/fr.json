@@ -2201,5 +2201,13 @@
   "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Attribuez un dialogue personnalisé à l’infirmière Joëlle pour l’ouvrir d’un clic droit à main vide. Maintenez Shift et faites un clic droit pour afficher la demande de soin d’origine.",
   "Fixed blurry item icons and text in the gun selection window.": "Correction du flou des icônes des objets et du texte dans la fenêtre de sélection des armes à feu.",
   "Fixed armored NPCs surviving lethal melee hits at low health.": "Les PNJ en armure ayant peu de points de vie ne survivent plus aux coups mortels au corps à corps.",
-  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Lorsque Init Event est activé, les PNJ de Dochi nouvellement apparus ou clonés ne conservent plus la sélection d’équipement d’origine."
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Lorsque Init Event est activé, les PNJ de Dochi nouvellement apparus ou clonés ne conservent plus la sélection d’équipement d’origine.",
+  "Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.": "Le nouveau mode Statue fige les PNJ humanoïdes dans la pose choisie jusqu’à ce que vous utilisiez le cœur de PNJ sur leurs pieds.",
+  "Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).": "Les PNJ issus d’entités de mods utilisent désormais les textures personnalisées. Videz le champ de texture pour rétablir celle d’origine.",
+  "Fixed Shulker shells ignoring the NPC's custom texture.": "La carapace du Shulker affiche désormais la texture personnalisée du PNJ.",
+  "Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.": "Les quatre premiers thèmes deviennent Gold Legacy, Copper Workshop, Gunmetal et Ice Blue. Votre sélection est conservée.",
+  "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "Correction des à-coups répétés dans l’inclinaison de la tête de certains modèles de PNJ comme l’Allay.",
+  "Fixed NPC walking animations playing faster at higher frame rates.": "L’animation de marche des PNJ ne s’accélère plus quand le nombre d’images par seconde augmente.",
+  "Improved custom texture support for additional cutout and translucent parts of NPC models.": "Davantage de parties détourées et translucides des modèles de PNJ acceptent les textures personnalisées.",
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "Les PNJ de type dragon de l’End affichent désormais la texture personnalisée du corps."
 }

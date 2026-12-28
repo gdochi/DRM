@@ -1,0 +1,31 @@
+{
+  "product": "dochi-npc-core",
+  "version": "0.2.0",
+  "projectId": 1764663,
+  "source": "author",
+  "publishedAt": "2026-12-28T12:53:14.191Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## DNPC\n### 0.2.0 Change Log\n#### Global\n##### Added\n* Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.\n##### Fixed\n* Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).\n* Fixed Shulker shells ignoring the NPC's custom texture.\n##### Changed\n* Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.\n#### Forge 1.20.1 / Fabric & NeoForge 1.21.1\n##### Fixed\n* Fixed repeated jumps in head tilt on NPC models such as the Allay.\n* Fixed NPC walking animations playing faster at higher frame rates.\n##### Improved\n* Improved custom texture support for additional cutout and translucent parts of NPC models.\n#### Fabric & NeoForge 26.3\n##### Fixed\n* Fixed Ender Dragon NPCs ignoring custom body textures.\n",
+  "html": "<h4>Global</h4>\n<h5>Added</h5>\n<ul>\n<li>Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).</li>\n<li>Fixed Shulker shells ignoring the NPC's custom texture.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.</li>\n</ul>\n<h4>Forge 1.20.1 / Fabric &amp; NeoForge 1.21.1</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed repeated jumps in head tilt on NPC models such as the Allay.</li>\n<li>Fixed NPC walking animations playing faster at higher frame rates.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved custom texture support for additional cutout and translucent parts of NPC models.</li>\n</ul>\n<h4>Fabric &amp; NeoForge 26.3</h4>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed Ender Dragon NPCs ignoring custom body textures.</li>\n</ul>\n"
+}

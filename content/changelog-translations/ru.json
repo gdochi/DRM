@@ -2201,5 +2201,13 @@
   "Apply a custom dialogue to Nurse Joy to open it with an empty-handed right-click. Shift + right-click opens the original healing prompt.": "Назначьте медсестре Джой свой диалог, чтобы открывать его правой кнопкой мыши с пустой рукой. Удерживайте Shift и нажмите правую кнопку мыши, чтобы открыть исходное окно подтверждения лечения.",
   "Fixed blurry item icons and text in the gun selection window.": "Исправлено размытие значков предметов и текста в окне выбора огнестрельного оружия.",
   "Fixed armored NPCs surviving lethal melee hits at low health.": "Исправлена ошибка, из-за которой NPC в броне с низким запасом здоровья выживали после смертельных ударов в ближнем бою.",
-  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Исправлена ошибка, из-за которой при включённом параметре Init Event новые и клонированные NPC Dochi сохраняли исходный выбор снаряжения."
+  "Fixed Dochi NPCs keeping the original equipment selection when Init Event was enabled for new spawns and clones.": "Исправлена ошибка, из-за которой при включённом параметре Init Event новые и клонированные NPC Dochi сохраняли исходный выбор снаряжения.",
+  "Added Statue mode to freeze humanoid NPCs in a chosen pose until you use the NPC Core on their feet.": "В новом режиме «Статуя» человекоподобный NPC сохраняет выбранную позу, пока вы не примените ядро NPC к его ногам.",
+  "Fixed Modded Entity NPCs ignoring custom textures (clear the texture field to restore the original).": "NPC на основе существ из модов теперь используют заданные текстуры. Очистите поле текстуры, чтобы вернуть исходную.",
+  "Fixed Shulker shells ignoring the NPC's custom texture.": "Панцирь шалкера теперь отображает заданную для NPC текстуру.",
+  "Changed the first four interface themes to Gold Legacy, Copper Workshop, Gunmetal and Ice Blue without resetting your selection.": "Первые четыре темы заменены на Gold Legacy, Copper Workshop, Gunmetal и Ice Blue. Ваш выбор сохранён.",
+  "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "Исправлены повторяющиеся резкие изменения наклона головы у некоторых моделей NPC, включая тихоню.",
+  "Fixed NPC walking animations playing faster at higher frame rates.": "Анимация ходьбы NPC больше не ускоряется при повышении частоты кадров.",
+  "Improved custom texture support for additional cutout and translucent parts of NPC models.": "Пользовательские текстуры теперь поддерживаются на большем числе деталей моделей NPC с вырезами и полупрозрачностью.",
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "У NPC в облике дракона Края теперь отображается заданная текстура тела."
 }
