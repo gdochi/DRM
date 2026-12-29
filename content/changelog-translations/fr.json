@@ -2209,5 +2209,21 @@
   "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "Correction des à-coups répétés dans l’inclinaison de la tête de certains modèles de PNJ comme l’Allay.",
   "Fixed NPC walking animations playing faster at higher frame rates.": "L’animation de marche des PNJ ne s’accélère plus quand le nombre d’images par seconde augmente.",
   "Improved custom texture support for additional cutout and translucent parts of NPC models.": "Davantage de parties détourées et translucides des modèles de PNJ acceptent les textures personnalisées.",
-  "Fixed Ender Dragon NPCs ignoring custom body textures.": "Les PNJ de type dragon de l’End affichent désormais la texture personnalisée du corps."
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "Les PNJ de type dragon de l’End affichent désormais la texture personnalisée du corps.",
+  "The updated card models and icons do not require MWENT World Core.": "Les modèles et icônes de cartes mis à jour fonctionnent sans MWENT World Core.",
+  "Added Polish translations for menus, cards and the rulebook, including support for searching by Polish card names.": "Les menus, les cartes et le livret de règles sont disponibles en polonais. La recherche reconnaît aussi les noms polonais des cartes.",
+  "Added the optional MWENT Vanilla GUI resource pack for Minecraft menus, inventories and the HUD.": "Ajout du pack de ressources facultatif MWENT Vanilla GUI pour les menus, les inventaires et le HUD de Minecraft.",
+  "Added a Text shadow setting under Display for menus and tooltips.": "Ajout d’une option d’ombre du texte dans Affichage pour les menus et les infobulles.",
+  "Added a sprite manager to preview and customize MWENT themes, including Maffhew's Excalibur artwork.": "Ajout d’un gestionnaire de sprites pour prévisualiser et personnaliser les thèmes de MWENT, y compris les illustrations d’Excalibur de Maffhew.",
+  "Fixed incorrect power values on several card items, including Twinjaw Weed, Stone Mite and Chestnut Relay Horse.": "Correction des valeurs de puissance erronées de plusieurs objets cartes, dont Twinjaw Weed, Stone Mite et Chestnut Relay Horse.",
+  "Fixed uneven text alignment in dropdowns where only some options have icons.": "Correction du décalage du texte dans les listes déroulantes où seules certaines options ont une icône.",
+  "Fixed missing strokes in Korean text at small UI scales in settings and editors.": "Correction des traits manquants dans les caractères coréens des paramètres et des éditeurs à faible échelle d’interface.",
+  "Fixed card descriptions disappearing from the text field when the Card Editor scales down.": "La description des cartes ne disparaît plus du champ de texte lorsque l’éditeur de cartes est réduit.",
+  "Changed Merolt the Tracker's name to Rasken the Tracker on existing tables and saved decks without changing Bounty Contract.": "Merolt the Tracker devient Rasken the Tracker sur les tables existantes et dans les decks enregistrés. Bounty Contract reste inchangé.",
+  "Changed the MWENT icon in the mod list to a raven on a playing card.": "Dans la liste des mods, l’icône de MWENT représente désormais un grand corbeau sur une carte à jouer.",
+  "Improved the sharpness of all 443 built-in cards in inventory slots, on the hotbar and in your hand.": "Les 443 cartes intégrées sont plus nettes dans les cases de l’inventaire, dans la barre d’accès rapide et en main.",
+  "Improved creature portraits with distinct markings that help tell the Dune Wolves and Gray Road Wolves apart.": "Les marques distinctives sur les portraits des créatures permettent de mieux différencier Dune Wolves et Gray Road Wolves.",
+  "Improved all 443 cards with distinct backgrounds at the original 48×72 resolution and centered the Crow Lord in his default portrait, making him 18% larger.": "Chacune des 443 cartes possède un fond distinct à la résolution d’origine de 48×72. Sur son portrait par défaut, le Crow Lord est centré et agrandi de 18 %.",
+  "Improved battlefield models so details like the waves on Wall of Tide are visible from both sides.": "Les détails des modèles du champ de bataille, comme les vagues de Wall of Tide, sont visibles des deux côtés.",
+  "Improved unit animations with distinct gestures for attacks, healing and purification.": "Les unités ont désormais des gestes distincts pour attaquer, soigner et purifier."
 }

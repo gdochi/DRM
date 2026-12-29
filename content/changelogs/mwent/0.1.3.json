@@ -1,0 +1,31 @@
+{
+  "product": "mwent",
+  "version": "0.1.3",
+  "projectId": null,
+  "source": "author",
+  "publishedAt": "2026-12-29T13:13:07.194Z",
+  "environments": [
+    {
+      "loader": "Forge",
+      "minecraft": "1.20.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "1.21.1"
+    },
+    {
+      "loader": "Fabric",
+      "minecraft": "26.3"
+    },
+    {
+      "loader": "NeoForge",
+      "minecraft": "26.3"
+    }
+  ],
+  "markdown": "## MWENT\n### 0.1.3 Change Log\n> The updated card models and icons do not require MWENT World Core.\n#### Global\n##### Added\n* Added Polish translations for menus, cards and the rulebook, including support for searching by Polish card names.\n* Added the optional MWENT Vanilla GUI resource pack for Minecraft menus, inventories and the HUD.\n* Added a Text shadow setting under Display for menus and tooltips.\n* Added a sprite manager to preview and customize MWENT themes, including Maffhew's Excalibur artwork.\n##### Fixed\n* Fixed incorrect power values on several card items, including Twinjaw Weed, Stone Mite and Chestnut Relay Horse.\n* Fixed uneven text alignment in dropdowns where only some options have icons.\n* Fixed missing strokes in Korean text at small UI scales in settings and editors.\n* Fixed card descriptions disappearing from the text field when the Card Editor scales down.\n##### Changed\n* Changed Merolt the Tracker's name to Rasken the Tracker on existing tables and saved decks without changing Bounty Contract.\n* Changed the MWENT icon in the mod list to a raven on a playing card.\n##### Improved\n* Improved the sharpness of all 443 built-in cards in inventory slots, on the hotbar and in your hand.\n* Improved creature portraits with distinct markings that help tell the Dune Wolves and Gray Road Wolves apart.\n* Improved all 443 cards with distinct backgrounds at the original 48×72 resolution and centered the Crow Lord in his default portrait, making him 18% larger.\n* Improved battlefield models so details like the waves on Wall of Tide are visible from both sides.\n* Improved unit animations with distinct gestures for attacks, healing and purification.",
+  "html": "<h4>Global</h4>\n<blockquote><p>The updated card models and icons do not require MWENT World Core.</p></blockquote>\n<h5>Added</h5>\n<ul>\n<li>Added Polish translations for menus, cards and the rulebook, including support for searching by Polish card names.</li>\n<li>Added the optional MWENT Vanilla GUI resource pack for Minecraft menus, inventories and the HUD.</li>\n<li>Added a Text shadow setting under Display for menus and tooltips.</li>\n<li>Added a sprite manager to preview and customize MWENT themes, including Maffhew's Excalibur artwork.</li>\n</ul>\n<h5>Fixed</h5>\n<ul>\n<li>Fixed incorrect power values on several card items, including Twinjaw Weed, Stone Mite and Chestnut Relay Horse.</li>\n<li>Fixed uneven text alignment in dropdowns where only some options have icons.</li>\n<li>Fixed missing strokes in Korean text at small UI scales in settings and editors.</li>\n<li>Fixed card descriptions disappearing from the text field when the Card Editor scales down.</li>\n</ul>\n<h5>Changed</h5>\n<ul>\n<li>Changed Merolt the Tracker's name to Rasken the Tracker on existing tables and saved decks without changing Bounty Contract.</li>\n<li>Changed the MWENT icon in the mod list to a raven on a playing card.</li>\n</ul>\n<h5>Improved</h5>\n<ul>\n<li>Improved the sharpness of all 443 built-in cards in inventory slots, on the hotbar and in your hand.</li>\n<li>Improved creature portraits with distinct markings that help tell the Dune Wolves and Gray Road Wolves apart.</li>\n<li>Improved all 443 cards with distinct backgrounds at the original 48×72 resolution and centered the Crow Lord in his default portrait, making him 18% larger.</li>\n<li>Improved battlefield models so details like the waves on Wall of Tide are visible from both sides.</li>\n<li>Improved unit animations with distinct gestures for attacks, healing and purification.</li>\n</ul>"
+}

@@ -2209,5 +2209,21 @@
   "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "修复了悦灵等 NPC 模型的头部倾斜角度反复突变的问题。",
   "Fixed NPC walking animations playing faster at higher frame rates.": "修复了帧率越高 NPC 行走动画越快的问题。",
   "Improved custom texture support for additional cutout and translucent parts of NPC models.": "NPC 模型中更多镂空和半透明部件现已支持自定义纹理。",
-  "Fixed Ender Dragon NPCs ignoring custom body textures.": "修复了末影龙 NPC 的躯干自定义纹理不生效的问题。"
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "修复了末影龙 NPC 的躯干自定义纹理不生效的问题。",
+  "The updated card models and icons do not require MWENT World Core.": "更新后的卡牌模型和图标无需安装 MWENT World Core 即可使用。",
+  "Added Polish translations for menus, cards and the rulebook, including support for searching by Polish card names.": "为菜单、卡牌和规则手册添加了波兰语翻译，并支持按波兰语卡名搜索。",
+  "Added the optional MWENT Vanilla GUI resource pack for Minecraft menus, inventories and the HUD.": "新增可选资源包 MWENT Vanilla GUI，适用于 Minecraft 菜单、物品栏和 HUD。",
+  "Added a Text shadow setting under Display for menus and tooltips.": "在显示设置中新增了用于菜单和工具提示的“文字阴影”选项。",
+  "Added a sprite manager to preview and customize MWENT themes, including Maffhew's Excalibur artwork.": "新增精灵图管理器，可预览和自定义 MWENT 主题，包括 Maffhew 创作的 Excalibur 美术素材。",
+  "Fixed incorrect power values on several card items, including Twinjaw Weed, Stone Mite and Chestnut Relay Horse.": "修复了 Twinjaw Weed、Stone Mite 和 Chestnut Relay Horse 等卡牌物品的战力值错误。",
+  "Fixed uneven text alignment in dropdowns where only some options have icons.": "修复了下拉菜单中仅部分选项带图标时文字对不齐的问题。",
+  "Fixed missing strokes in Korean text at small UI scales in settings and editors.": "修复了界面缩放比例较小时设置和编辑器中的韩文缺少笔画的问题。",
+  "Fixed card descriptions disappearing from the text field when the Card Editor scales down.": "修复了卡牌编辑器缩小时输入框中的卡牌描述消失的问题。",
+  "Changed Merolt the Tracker's name to Rasken the Tracker on existing tables and saved decks without changing Bounty Contract.": "将现有牌桌和已保存牌组中的 Merolt the Tracker 更名为 Rasken the Tracker。Bounty Contract 保持不变。",
+  "Changed the MWENT icon in the mod list to a raven on a playing card.": "将模组列表中的 MWENT 图标改为一张绘有渡鸦的扑克牌。",
+  "Improved the sharpness of all 443 built-in cards in inventory slots, on the hotbar and in your hand.": "全部443张内置卡牌在物品栏槽位、快捷栏和手中的显示更加清晰。",
+  "Improved creature portraits with distinct markings that help tell the Dune Wolves and Gray Road Wolves apart.": "为生物肖像添加了各自独特的斑纹，方便区分 Dune Wolves 和 Gray Road Wolves。",
+  "Improved all 443 cards with distinct backgrounds at the original 48×72 resolution and centered the Crow Lord in his default portrait, making him 18% larger.": "为全部443张卡牌配上各自独特的背景，保留原有的48×72分辨率。将 Crow Lord 在默认肖像中放大了18%并居中显示。",
+  "Improved battlefield models so details like the waves on Wall of Tide are visible from both sides.": "改进了战场模型，从两侧都能看到 Wall of Tide 的波浪等细节。",
+  "Improved unit animations with distinct gestures for attacks, healing and purification.": "改进了单位动画，攻击、治疗和净化各有不同的动作。"
 }

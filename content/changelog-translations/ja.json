@@ -2209,5 +2209,21 @@
   "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "アレイなどのNPCモデルで頭の傾きが何度も急に変わる問題を修正しました。",
   "Fixed NPC walking animations playing faster at higher frame rates.": "フレームレートが高いほどNPCの歩行アニメーションが速くなる問題を修正しました。",
   "Improved custom texture support for additional cutout and translucent parts of NPC models.": "NPCモデルでカスタムテクスチャに対応する切り抜きや半透明のパーツを増やしました。",
-  "Fixed Ender Dragon NPCs ignoring custom body textures.": "エンダードラゴンのNPCに胴体のカスタムテクスチャが反映されない問題を修正しました。"
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "エンダードラゴンのNPCに胴体のカスタムテクスチャが反映されない問題を修正しました。",
+  "The updated card models and icons do not require MWENT World Core.": "更新されたカードモデルとアイコンは MWENT World Core がなくても使えます。",
+  "Added Polish translations for menus, cards and the rulebook, including support for searching by Polish card names.": "メニュー、カード、ルールブックにポーランド語訳を追加し、ポーランド語のカード名でも検索できるようにしました。",
+  "Added the optional MWENT Vanilla GUI resource pack for Minecraft menus, inventories and the HUD.": "Minecraft のメニュー、インベントリ、HUD 用に任意で導入できるリソースパック「MWENT Vanilla GUI」を追加しました。",
+  "Added a Text shadow setting under Display for menus and tooltips.": "表示設定にメニューとツールチップの「文字の影」を追加しました。",
+  "Added a sprite manager to preview and customize MWENT themes, including Maffhew's Excalibur artwork.": "Maffhew 氏の Excalibur のイラストを含む MWENT のテーマをプレビューして編集できるスプライトマネージャーを追加しました。",
+  "Fixed incorrect power values on several card items, including Twinjaw Weed, Stone Mite and Chestnut Relay Horse.": "Twinjaw Weed、Stone Mite、Chestnut Relay Horse などのカードアイテムで戦力値が誤っていた問題を修正しました。",
+  "Fixed uneven text alignment in dropdowns where only some options have icons.": "一部の項目だけにアイコンがあるドロップダウンで文字の位置がずれる問題を修正しました。",
+  "Fixed missing strokes in Korean text at small UI scales in settings and editors.": "UI の倍率が低いと設定画面やエディターでハングルの線が欠ける問題を修正しました。",
+  "Fixed card descriptions disappearing from the text field when the Card Editor scales down.": "カードエディターを縮小すると入力欄からカードの説明が消える問題を修正しました。",
+  "Changed Merolt the Tracker's name to Rasken the Tracker on existing tables and saved decks without changing Bounty Contract.": "既存のテーブルと保存済みデッキで Merolt the Tracker を Rasken the Tracker に改名しました。Bounty Contract に変更はありません。",
+  "Changed the MWENT icon in the mod list to a raven on a playing card.": "Mod 一覧の MWENT アイコンをワタリガラスが描かれたトランプに変更しました。",
+  "Improved the sharpness of all 443 built-in cards in inventory slots, on the hotbar and in your hand.": "インベントリのスロット、ホットバー、手に持ったときの標準カード全443枚の表示が鮮明になりました。",
+  "Improved creature portraits with distinct markings that help tell the Dune Wolves and Gray Road Wolves apart.": "生物の肖像に固有の模様を加え、Dune Wolves と Gray Road Wolves を見分けやすくしました。",
+  "Improved all 443 cards with distinct backgrounds at the original 48×72 resolution and centered the Crow Lord in his default portrait, making him 18% larger.": "全443枚のカードに従来の48×72の解像度で個別の背景を用意しました。Crow Lord の標準の肖像では本人を18%拡大して中央に配置しました。",
+  "Improved battlefield models so details like the waves on Wall of Tide are visible from both sides.": "戦場のモデルを改善し、Wall of Tide の波などの細部が両側から見えるようにしました。",
+  "Improved unit animations with distinct gestures for attacks, healing and purification.": "ユニットが攻撃、回復、浄化でそれぞれ異なる動作をするようにアニメーションを改善しました。"
 }

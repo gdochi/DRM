@@ -2209,5 +2209,21 @@
   "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "Исправлены повторяющиеся резкие изменения наклона головы у некоторых моделей NPC, включая тихоню.",
   "Fixed NPC walking animations playing faster at higher frame rates.": "Анимация ходьбы NPC больше не ускоряется при повышении частоты кадров.",
   "Improved custom texture support for additional cutout and translucent parts of NPC models.": "Пользовательские текстуры теперь поддерживаются на большем числе деталей моделей NPC с вырезами и полупрозрачностью.",
-  "Fixed Ender Dragon NPCs ignoring custom body textures.": "У NPC в облике дракона Края теперь отображается заданная текстура тела."
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "У NPC в облике дракона Края теперь отображается заданная текстура тела.",
+  "The updated card models and icons do not require MWENT World Core.": "Обновлённые модели и значки карт работают без MWENT World Core.",
+  "Added Polish translations for menus, cards and the rulebook, including support for searching by Polish card names.": "Добавлен польский перевод меню, карт и книги правил. Карты также можно искать по польским названиям.",
+  "Added the optional MWENT Vanilla GUI resource pack for Minecraft menus, inventories and the HUD.": "Добавлен необязательный набор ресурсов MWENT Vanilla GUI для меню, инвентарей и HUD Minecraft.",
+  "Added a Text shadow setting under Display for menus and tooltips.": "В настройки отображения добавлен параметр «Тень текста» для меню и всплывающих подсказок.",
+  "Added a sprite manager to preview and customize MWENT themes, including Maffhew's Excalibur artwork.": "Добавлен диспетчер спрайтов для просмотра и настройки тем MWENT, включая иллюстрации Maffhew для Excalibur.",
+  "Fixed incorrect power values on several card items, including Twinjaw Weed, Stone Mite and Chestnut Relay Horse.": "Исправлены неверные значения силы на предметах нескольких карт, включая «Твинджав Уид», «Каменный клещ» и «Каштановая лошадь».",
+  "Fixed uneven text alignment in dropdowns where only some options have icons.": "Исправлено выравнивание текста в раскрывающихся списках, где значки есть лишь у части пунктов.",
+  "Fixed missing strokes in Korean text at small UI scales in settings and editors.": "Исправлено исчезновение отдельных штрихов корейских букв в настройках и редакторах при малом масштабе интерфейса.",
+  "Fixed card descriptions disappearing from the text field when the Card Editor scales down.": "Описания карт больше не исчезают из текстового поля при уменьшении масштаба редактора карт.",
+  "Changed Merolt the Tracker's name to Rasken the Tracker on existing tables and saved decks without changing Bounty Contract.": "На существующих столах и в сохранённых колодах Merolt the Tracker переименован в Rasken the Tracker. Способность Bounty Contract не изменилась.",
+  "Changed the MWENT icon in the mod list to a raven on a playing card.": "На значке MWENT в списке модов теперь изображён ворон на игральной карте.",
+  "Improved the sharpness of all 443 built-in cards in inventory slots, on the hotbar and in your hand.": "Все 443 встроенные карты стали чётче в ячейках инвентаря, на панели быстрого доступа и в руке.",
+  "Improved creature portraits with distinct markings that help tell the Dune Wolves and Gray Road Wolves apart.": "Особые отметины на портретах существ помогают отличить Dune Wolves от Gray Road Wolves.",
+  "Improved all 443 cards with distinct backgrounds at the original 48×72 resolution and centered the Crow Lord in his default portrait, making him 18% larger.": "Каждая из 443 карт получила уникальный фон в исходном разрешении 48×72. На стандартном портрете фигура Crow Lord увеличена на 18% и размещена по центру.",
+  "Improved battlefield models so details like the waves on Wall of Tide are visible from both sides.": "Детали моделей на поле боя, например волны на карте «Стена прилива», теперь видны с обеих сторон.",
+  "Improved unit animations with distinct gestures for attacks, healing and purification.": "У каждого действия отряда появились свои жесты для атаки, лечения и очищения."
 }

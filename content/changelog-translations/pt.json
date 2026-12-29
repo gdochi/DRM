@@ -2209,5 +2209,21 @@
   "Fixed repeated jumps in head tilt on NPC models such as the Allay.": "Corrigidas as mudanças bruscas e repetidas na inclinação da cabeça em modelos de NPC como o allay.",
   "Fixed NPC walking animations playing faster at higher frame rates.": "A animação de caminhada dos NPCs não acelera mais com o aumento dos FPS.",
   "Improved custom texture support for additional cutout and translucent parts of NPC models.": "Mais partes recortadas e translúcidas dos modelos de NPC aceitam texturas personalizadas.",
-  "Fixed Ender Dragon NPCs ignoring custom body textures.": "NPCs do dragão do End agora exibem a textura personalizada do corpo."
+  "Fixed Ender Dragon NPCs ignoring custom body textures.": "NPCs do dragão do End agora exibem a textura personalizada do corpo.",
+  "The updated card models and icons do not require MWENT World Core.": "Os modelos e ícones de cartas atualizados funcionam sem o MWENT World Core.",
+  "Added Polish translations for menus, cards and the rulebook, including support for searching by Polish card names.": "Os menus, as cartas e o livro de regras foram traduzidos para o polonês. Também é possível buscar cartas pelo nome em polonês.",
+  "Added the optional MWENT Vanilla GUI resource pack for Minecraft menus, inventories and the HUD.": "Adicionado o pacote de recursos opcional MWENT Vanilla GUI para os menus, inventários e HUD do Minecraft.",
+  "Added a Text shadow setting under Display for menus and tooltips.": "Adicionada a opção Sombra do texto em Exibição para menus e dicas de ferramentas.",
+  "Added a sprite manager to preview and customize MWENT themes, including Maffhew's Excalibur artwork.": "Adicionado um gerenciador de sprites para visualizar e personalizar temas do MWENT, incluindo a arte de Excalibur de Maffhew.",
+  "Fixed incorrect power values on several card items, including Twinjaw Weed, Stone Mite and Chestnut Relay Horse.": "Corrigidos os valores de poder incorretos em itens de várias cartas, incluindo Twinjaw Weed, Stone Mite e Chestnut Relay Horse.",
+  "Fixed uneven text alignment in dropdowns where only some options have icons.": "Corrigido o desalinhamento do texto em listas suspensas nas quais apenas algumas opções têm ícones.",
+  "Fixed missing strokes in Korean text at small UI scales in settings and editors.": "Corrigida a falta de traços no texto em coreano nas configurações e nos editores em escalas pequenas da interface.",
+  "Fixed card descriptions disappearing from the text field when the Card Editor scales down.": "As descrições das cartas não desaparecem mais do campo de texto ao reduzir o tamanho do editor de cartas.",
+  "Changed Merolt the Tracker's name to Rasken the Tracker on existing tables and saved decks without changing Bounty Contract.": "Merolt the Tracker passou a se chamar Rasken the Tracker nas mesas existentes e nos baralhos salvos. Bounty Contract permanece igual.",
+  "Changed the MWENT icon in the mod list to a raven on a playing card.": "O ícone do MWENT na lista de mods agora mostra um corvo em uma carta de baralho.",
+  "Improved the sharpness of all 443 built-in cards in inventory slots, on the hotbar and in your hand.": "As 443 cartas incluídas estão mais nítidas nos espaços do inventário, na barra de acesso rápido e na mão.",
+  "Improved creature portraits with distinct markings that help tell the Dune Wolves and Gray Road Wolves apart.": "Marcas distintas nos retratos das criaturas ajudam a diferenciar Dune Wolves de Gray Road Wolves.",
+  "Improved all 443 cards with distinct backgrounds at the original 48×72 resolution and centered the Crow Lord in his default portrait, making him 18% larger.": "Cada uma das 443 cartas recebeu um fundo próprio na resolução original de 48×72. No retrato padrão, Crow Lord foi centralizado e ampliado em 18%.",
+  "Improved battlefield models so details like the waves on Wall of Tide are visible from both sides.": "Os detalhes dos modelos do campo de batalha, como as ondas de Wall of Tide, agora são visíveis dos dois lados.",
+  "Improved unit animations with distinct gestures for attacks, healing and purification.": "As unidades agora fazem gestos diferentes ao atacar, curar e purificar."
 }
