@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Seguimiento de misiones
 section: quests
 status: Guía de uso
-version: 0.1.4
+version: 0.1.5
 audience: Jugadores y creadores
 translationSource: en
 translationMethod: assisted

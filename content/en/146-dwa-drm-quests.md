@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Quest tracking
 section: quests
 status: Guide
-version: 0.1.4
+version: 0.1.5
 audience: Players and creators
 ---
 
@@ -21,6 +21,8 @@ audience: Players and creators
 **Track quest** → Close the map. The HUD lists up to three destinations with compass directions and horizontal distances. At 0 m, check the height and the actual objective.
 
 ![Follow E over the bridge. The tracker disappears at the watchtower. A private Pin lasts independently.](assets/media/guides/dwa-013/drm-quest-tracking.mp4 "Follow E over the bridge. The tracker disappears at the watchtower. A private Pin lasts independently.")
+
+Open **Journal** from the world map or the DRM objective list.
 
 ## Read the markers
 

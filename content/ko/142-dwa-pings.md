@@ -7,16 +7,18 @@ product: dochi-world-atlas
 category: 지도와 탐험
 section: explore
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 플레이어와 제작자
 ---
 
 ## 다리에 핑 찍기
 
 - **G** — 192블록 안의 블록을 조준합니다. 닿는 블록이 없으면 발밑을 찍습니다. **Shift + G**는 안내 중인 개인 핑을 삭제합니다.
-- **M** — 일반 월드맵에서 다리를 우클릭합니다. 같은 지점을 다시 우클릭하면 지워집니다. 편집 화면에서는 같은 조작으로 [공유 장소](#dochi-world-atlas/dwa-places)를 추가합니다.
+- **M** — 다리를 우클릭하고 **Add ping**을 선택합니다. 지울 때는 핑을 우클릭하고 **Delete ping**을 선택합니다. 편집 화면에서는 같은 조작으로 [공유 장소](#dochi-world-atlas/dwa-places)를 추가합니다.
 
 ![My pings에서 X 18, Z 0의 Ping 3을 선택하고 이름을 River Bridge로 바꿉니다.](assets/media/guides/dwa-013/personal-pings.mp4 "My pings에서 X 18, Z 0의 Ping 3을 선택하고 이름을 River Bridge로 바꿉니다.")
+
+크리에이티브 모드에서는 현재 차원의 기록된 지형을 우클릭하고 **Teleport here**를 선택하면 이동합니다. 클라이언트와 서버 모두 0.1.5가 필요합니다.
 
 ## 목적지 바꾸기
 

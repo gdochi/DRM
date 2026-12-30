@@ -7,16 +7,18 @@ product: dochi-world-atlas
 category: Exploration
 section: explore
 status: Guide
-version: 0.1.4
+version: 0.1.5
 audience: Players and creators
 ---
 
 ## Mark the bridge
 
 - **G** — Aim at a block within 192 blocks. A miss marks your feet. **Shift + G** deletes the ping you are following.
-- **M** — Right-click the bridge on the normal map. Right-click the same spot to remove it. In the editor this gesture adds a [shared place](#dochi-world-atlas/dwa-places).
+- **M** — Right-click the bridge and choose **Add ping**. To remove it, right-click the ping and choose **Delete ping**. In the editor this gesture adds a [shared place](#dochi-world-atlas/dwa-places).
 
 ![Select the marker in My pings. The example renames Ping 3 to River Bridge at X 18, Z 0.](assets/media/guides/dwa-013/personal-pings.mp4 "Select the marker in My pings. The example renames Ping 3 to River Bridge at X 18, Z 0.")
+
+In Creative mode, right-click mapped terrain in your current dimension and choose **Teleport here**. Both sides need 0.1.5.
 
 ## Follow one destination
 

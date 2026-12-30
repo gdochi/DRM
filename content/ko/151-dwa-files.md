@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: 공유 장소와 서버 운영
 section: server
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 제작자와 서버 운영자
 ---
 
@@ -42,7 +42,7 @@ NPC 아이콘 저장에 실패하면 서버는 이전 프로필을 유지합니�
 
 ## 증상별 점검
 
-- **Forge 1.20.1** — 장소가 많은 지도는 저장 요청을 나눠 보냅니다. 클라이언트와 서버 모두 0.1.4로 교체하세요.
+- **Forge 1.20.1** — 장소가 많은 지도는 저장 요청을 나눠 보냅니다. 클라이언트와 서버 모두 0.1.5로 교체하세요.
 - 읽을 수 없는 핑 파일은 다음 저장 시 `.bak` 사본을 남깁니다.
 - **M / O** — 키 충돌, 서버와 클라이언트 JAR, [서버 정책](#dochi-world-atlas/dwa-policy) 순으로 확인하세요. 두 지도를 모두 끄면 지형 수집도 멈춥니다.
 - **PNG** — [DRM NPC](#dochi-world-atlas/dwa-npc-icons)용 `vendor.png`를 위 서버 icons 폴더에 넣고 **External images**에서 고르거나 `dochi_rpg_maker:textures/icons/vendor.png`를 입력합니다. 정적 PNG는 32×32 또는 64×64를 권장하며 최대 1024×1024입니다. 리소스팩에서 같은 ID의 그림을 교체했다면 팩을 다시 불러오세요.

@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Estilos e radar
 section: display
 status: Guia de uso
-version: 0.1.4
+version: 0.1.5
 audience: Jogadores e criadores
 translationSource: en
 translationMethod: assisted
@@ -16,6 +16,8 @@ translationMethod: assisted
 ## Confira quem verá as alterações
 
 **O → General**. Se aparecer **Server settings**, escolha **Edit personal settings**. Ative **Use personal settings**. Desative e clique em **Apply** para voltar aos padrões do servidor. Consulte as [políticas](#dochi-world-atlas/dwa-policy) se houver bloqueios.
+
+**Arrange minimap and quest tracker** — Arraste o minimapa ou o rastreador de missões para movê-lo e um canto para redimensioná-lo.
 
 ## Separe terreno e moldura
 

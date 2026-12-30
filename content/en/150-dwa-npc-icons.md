@@ -7,13 +7,13 @@ product: dochi-world-atlas
 category: Shared places and server settings
 section: server
 status: Guide
-version: 0.1.4
+version: 0.1.5
 audience: Creators and operators
 ---
 
 ## Start with a shop type
 
-Install DRM for the NPC editor. On 26.3 use [DNPC](#dochi-npc-core/npc-core-setup) as the NPC provider. Work in server settings with operator level 2 or higher.
+Install DRM for the NPC editor. Work in server settings with operator level 2 or higher.
 
 1. **O → Server settings → General → Show DRM NPC icons → Apply**. Open **Map icon editor** after applying changes.
 2. **Defaults by type → NPC Shop JSON → Choose icon**. Enable **Default icons by type**. Choose from 1,476 [Nikoichu](https://nikoichu.itch.io/pixel-icons) icons using search or the RPG filter.

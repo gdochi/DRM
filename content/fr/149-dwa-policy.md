@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Lieux et serveur
 section: server
 status: Guide pratique
-version: 0.1.4
+version: 0.1.5
 audience: Créateurs et opérateurs
 translationSource: en
 translationMethod: assisted

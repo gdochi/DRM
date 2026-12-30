@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Styles et radar
 section: display
 status: Guide pratique
-version: 0.1.4
+version: 0.1.5
 audience: Joueurs et créateurs
 translationSource: en
 translationMethod: assisted

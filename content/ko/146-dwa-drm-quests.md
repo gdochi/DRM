@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: 퀘스트 추적
 section: quests
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 플레이어와 제작자
 ---
 
@@ -21,6 +21,8 @@ audience: 플레이어와 제작자
 **Track quest**를 누르고 지도를 닫으면 HUD에 최대 세 목적지의 방위와 수평 거리가 보입니다. 0m여도 도착 처리가 안 되면 높이와 목표 조건을 확인하세요.
 
 ![E는 동쪽입니다. 다리를 건너 감시탑에 도착하면 안내가 사라집니다. Pin으로 따로 저장한 핑은 별개입니다.](assets/media/guides/dwa-013/drm-quest-tracking.mp4 "E는 동쪽입니다. 다리를 건너 감시탑에 도착하면 안내가 사라집니다. Pin으로 따로 저장한 핑은 별개입니다.")
+
+월드맵이나 DRM 목표 목록에서 **Journal**을 눌러 일지를 엽니다.
 
 ## 표식과 표시 조건
 

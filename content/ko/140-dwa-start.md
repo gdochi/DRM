@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: 지도와 탐험
 section: explore
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 플레이어와 제작자
 ---
 
@@ -21,10 +21,9 @@ audience: 플레이어와 제작자
 | --- | --- | --- |
 | 1.20.1 | Forge | 17 |
 | 1.21.1 | Fabric / NeoForge | 21 |
-| 26.3 | Fabric / NeoForge | 25 |
 
 1. 기존 프로필과 탐험 지형을 백업합니다. 클라이언트와 서버의 mods 폴더에서 예전 MapIcon Integration JAR을 뺍니다.
-2. 클라이언트와 서버에 버전과 로더에 맞는 `dochi_world_atlas-0.1.4-*.jar`를 넣습니다. Fabric에서는 Fabric API도 설치합니다.
+2. 클라이언트와 서버에 버전과 로더에 맞는 `dochi_world_atlas-0.1.5-*.jar`를 넣습니다. Fabric에서는 Fabric API도 설치합니다.
 3. [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dochi-s-world-atlas)에는 예전 파일도 있습니다. 모드 목록에서 ID가 `dochi_world_atlas`인지 확인합니다. 두 모드를 동시에 설치하지 마세요.
 
 새 프로필은 두 지도가 모두 켜져 있습니다. **O**에서 개인 설정을 열고 **General → Use personal settings**를 켭니다. **World map → Enable world map**과 **Minimap → Show minimap**에서 쓸 지도만 켜고 **Apply**를 누르세요. 영상은 영어 UI로 촬영한 예시 월드입니다. 영상의 시장과 퀘스트는 직접 만드는 예제입니다.

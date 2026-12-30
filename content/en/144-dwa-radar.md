@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Map styles and radar
 section: display
 status: Guide
-version: 0.1.4
+version: 0.1.5
 audience: Players and creators
 ---
 
@@ -36,7 +36,7 @@ audience: Players and creators
 
 Every five ticks the radar checks entities already tracked by your client within 128 blocks. Each map shows up to 128. Surface and underground layers are separate. Invisible entities, spectators, armor stands, drops, projectiles and extra body parts are normally excluded. [DRM NPCs](#dochi-world-atlas/dwa-npc-icons) have their own visibility rules.
 
-Check height as well as distance. The vertical limit is 20 blocks above ground and 6 underground. A floor between two tunnels can also hide a marker. A BattleWorks mob with no linked NPC action or custom icon can appear on radar if the server lets you see it.
+The vertical limit is 20 blocks in either direction, even underground. Markers fade as the height difference grows. A BattleWorks mob with no linked NPC action or custom icon can appear on radar if the server lets you see it.
 
 The bundled sprites cover Minecraft and the following mods where available.
 

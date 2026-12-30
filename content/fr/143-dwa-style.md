@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Styles et radar
 section: display
 status: Guide pratique
-version: 0.1.4
+version: 0.1.5
 audience: Joueurs et créateurs
 translationSource: en
 translationMethod: assisted
@@ -16,6 +16,8 @@ translationMethod: assisted
 ## Vérifier la portée des réglages
 
 **O → General**. Si vous voyez **Server settings**, choisissez **Edit personal settings**. Activez **Use personal settings**. Désactivez cette option puis validez avec **Apply** pour suivre à nouveau le serveur. Vérifiez les [règles](#dochi-world-atlas/dwa-policy) en cas de verrouillage.
+
+**Arrange minimap and quest tracker** — Faites glisser la mini-carte ou le suivi des quêtes pour le déplacer, ou un coin pour le redimensionner.
 
 ## Dissocier terrain et cadre
 

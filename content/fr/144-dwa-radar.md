@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Styles et radar
 section: display
 status: Guide pratique
-version: 0.1.4
+version: 0.1.5
 audience: Joueurs et créateurs
 translationSource: en
 translationMethod: assisted
@@ -38,7 +38,7 @@ translationMethod: assisted
 
 Tous les cinq ticks, le radar vérifie les entités suivies par le client dans un rayon de 128 blocs. Il en affiche au plus 128 par carte et sépare surface et sous-sol. Invisibles, spectateurs, porte-armures, objets au sol, projectiles et parties annexes sont normalement exclus. Les [PNJ DRM](#dochi-world-atlas/dwa-npc-icons) ont leurs propres règles.
 
-Vérifiez aussi la hauteur. L’écart maximal est de 20 blocs en surface et de 6 sous terre. Un plancher entre deux tunnels peut masquer le repère. Une créature BattleWorks sans action de PNJ ni icône propre peut apparaître si le serveur l’autorise.
+La limite est de 20 blocs vers le haut ou le bas, même sous terre. Le repère s’estompe à mesure que l’écart augmente. Une créature BattleWorks sans action de PNJ ni icône propre peut apparaître si le serveur l’autorise.
 
 Les sprites incluent Minecraft et les mods suivants selon leur disponibilité.
 

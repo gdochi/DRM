@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: 퀘스트 추적
 section: quests
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 플레이어와 제작자
 ---
 

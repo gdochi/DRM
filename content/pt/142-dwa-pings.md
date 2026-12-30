@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Exploração
 section: explore
 status: Guia de uso
-version: 0.1.4
+version: 0.1.5
 audience: Jogadores e criadores
 translationSource: en
 translationMethod: assisted
@@ -16,9 +16,11 @@ translationMethod: assisted
 ## Marque a ponte
 
 - **G** — Mire em um bloco a até 192 blocos. Sem alvo, você marca sua posição. **Shift + G** apaga o marcador seguido.
-- **M** — Clique com o botão direito na ponte e repita para apagar. No editor, isso cria um [local compartilhado](#dochi-world-atlas/dwa-places).
+- **M** — Clique com o botão direito na ponte e escolha **Add ping**. Para apagar, clique com o botão direito no ping e escolha **Delete ping**. No editor, isso cria um [local compartilhado](#dochi-world-atlas/dwa-places).
 
 ![Em My pings, renomeie Ping 3 para River Bridge em X 18, Z 0.](assets/media/guides/dwa-013/personal-pings.mp4 "Em My pings, renomeie Ping 3 para River Bridge em X 18, Z 0.")
+
+No Criativo, clique com o botão direito em terreno mapeado da dimensão atual e escolha **Teleport here**. Cliente e servidor precisam da versão 0.1.5.
 
 ## Seguir um destino
 

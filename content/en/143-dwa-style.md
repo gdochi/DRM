@@ -7,13 +7,15 @@ product: dochi-world-atlas
 category: Map styles and radar
 section: display
 status: Guide
-version: 0.1.4
+version: 0.1.5
 audience: Players and creators
 ---
 
 ## Check whose settings you are editing
 
 **O → General**. If the header says **Server settings**, choose **Edit personal settings**. Turn on **Use personal settings**. Turn it off and press **Apply** to follow the server again. A lock refers to [server policy](#dochi-world-atlas/dwa-policy).
+
+**Arrange minimap and quest tracker** — Drag the minimap or quest tracker to move it. Drag a corner to resize it.
 
 ## Pick terrain and frame separately
 

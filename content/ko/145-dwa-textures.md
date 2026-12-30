@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: 지도 꾸미기와 레이더
 section: display
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 플레이어와 제작자
 ---
 

@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Exploration
 section: explore
 status: Guide pratique
-version: 0.1.4
+version: 0.1.5
 audience: Joueurs et créateurs
 translationSource: en
 translationMethod: assisted
@@ -16,9 +16,11 @@ translationMethod: assisted
 ## Marquer le pont
 
 - **G** — Visez un bloc à 192 blocs maximum. Sans cible, vous marquez votre position. **Maj + G** supprime le repère suivi.
-- **M** — Faites un clic droit sur le pont et répétez pour effacer. Dans l’éditeur, ce geste crée un [lieu partagé](#dochi-world-atlas/dwa-places).
+- **M** — Faites un clic droit sur le pont et choisissez **Add ping**. Pour le supprimer, faites un clic droit sur le ping et choisissez **Delete ping**. Dans l’éditeur, ce geste crée un [lieu partagé](#dochi-world-atlas/dwa-places).
 
 ![Dans My pings, Ping 3 devient River Bridge en X 18, Z 0.](assets/media/guides/dwa-013/personal-pings.mp4 "Dans My pings, Ping 3 devient River Bridge en X 18, Z 0.")
+
+En mode Créatif, faites un clic droit sur un terrain cartographié de votre dimension et choisissez **Teleport here**. Le client et le serveur doivent utiliser la version 0.1.5.
 
 ## Suivre une destination
 

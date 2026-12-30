@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Locais e servidor
 section: server
 status: Guia de uso
-version: 0.1.4
+version: 0.1.5
 audience: Criadores e operadores
 translationSource: en
 translationMethod: assisted
@@ -15,7 +15,7 @@ translationMethod: assisted
 
 ## Comece pelo tipo de loja
 
-Instale o DRM para editar ícones. Na 26.3 use [DNPC](#dochi-npc-core/npc-core-setup). Abra as configurações do servidor com nível de operador 2 ou superior.
+Instale o DRM para editar ícones. Abra as configurações do servidor com nível de operador 2 ou superior.
 
 1. **O → Server settings → General → Show DRM NPC icons → Apply**. Depois abra **Map icon editor**.
 2. **Defaults by type → NPC Shop JSON → Choose icon**. Ative **Default icons by type**. Pesquise entre os 1.476 ícones de [Nikoichu](https://nikoichu.itch.io/pixel-icons) ou use o filtro RPG.

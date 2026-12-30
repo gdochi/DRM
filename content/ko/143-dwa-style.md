@@ -7,13 +7,15 @@ product: dochi-world-atlas
 category: 지도 꾸미기와 레이더
 section: display
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 플레이어와 제작자
 ---
 
 ## 누구의 화면을 바꾸는지 확인하기
 
 **O**를 누르고 **General**을 엽니다. 오른쪽 위가 **Server settings**라면 **Edit personal settings**를 누르세요. **Use personal settings**를 켜야 내 설정을 쓸 수 있습니다. 다시 끄고 **Apply**하면 서버 기본값을 따릅니다. 항목이 잠겨 있다면 [서버 정책](#dochi-world-atlas/dwa-policy)을 확인하세요.
+
+**Arrange minimap and quest tracker** — 미니맵이나 퀘스트 추적기를 드래그해 옮기고 모서리를 드래그해 크기를 조절합니다.
 
 ## 지형과 테두리 따로 고르기
 

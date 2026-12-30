@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: 공유 장소와 서버 운영
 section: server
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 제작자와 서버 운영자
 ---
 

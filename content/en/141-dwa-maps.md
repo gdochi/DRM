@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Exploration
 section: explore
 status: Guide
-version: 0.1.4
+version: 0.1.5
 audience: Players and creators
 ---
 
@@ -15,9 +15,11 @@ audience: Players and creators
 
 1. Open **M** and drag the map. Scroll to zoom. The scale at bottom left uses 1 m per block.
 2. **Places → Market** centers the shared shop. Click a marker, its label or a visible creature to inspect it. Choose **Ping here** to navigate to that spot.
-3. **My position** returns to you. **Fit map** gives an overview. At the widest zoom, the long side covers up to 2,048 blocks. Drag to see farther.
+3. **My position** returns to you. **Fit map** gives an overview. At the widest zoom, the long side covers up to 32,768 blocks. Drag to see farther.
 
 ![Zoom in from 32 m to 8 m on the scale. Market is west of the bridge in this example world.](assets/media/guides/dwa-013/world-map-and-places.mp4 "Zoom in from 32 m to 8 m on the scale. Market is west of the bridge in this example world.")
+
+Use `=` and `-` to zoom the minimap. Your zoom level is saved.
 
 ## When terrain changes
 

@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Exploration
 section: explore
 status: Guide pratique
-version: 0.1.4
+version: 0.1.5
 audience: Joueurs et créateurs
 translationSource: en
 translationMethod: assisted
@@ -17,9 +17,11 @@ translationMethod: assisted
 
 1. Appuyez sur **M**, faites glisser la carte et zoomez à la molette. En bas à gauche, 1 m vaut un bloc.
 2. **Places → Market** centre la boutique partagée. Cliquez sur une icône, son nom ou une créature puis sur **Ping here** pour marquer ce point.
-3. **My position** revient à votre position. **Fit map** donne une vue d’ensemble. Le grand côté couvre jusqu’à 2 048 blocs. Faites glisser pour voir plus loin.
+3. **My position** revient à votre position. **Fit map** donne une vue d’ensemble. Le grand côté couvre jusqu’à 32 768 blocs. Faites glisser pour voir plus loin.
 
 ![L’échelle passe de 32 à 8 m. Dans ce monde, Market se trouve à l’ouest du pont.](assets/media/guides/dwa-013/world-map-and-places.mp4 "L’échelle passe de 32 à 8 m. Dans ce monde, Market se trouve à l’ouest du pont.")
+
+Réglez le zoom de la mini-carte avec `=` et `-`. Le niveau est mémorisé.
 
 ## Comprendre le terrain
 

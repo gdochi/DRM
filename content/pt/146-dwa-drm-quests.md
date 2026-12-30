@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Acompanhamento de missões
 section: quests
 status: Guia de uso
-version: 0.1.4
+version: 0.1.5
 audience: Jogadores e criadores
 translationSource: en
 translationMethod: assisted
@@ -23,6 +23,8 @@ translationMethod: assisted
 **Track quest** → Feche o mapa. O HUD mostra até três destinos com direção e distância horizontal. A 0 m, confira a altura e o objetivo.
 
 ![Siga E para leste. A indicação desaparece na torre. A marca criada com Pin é independente.](assets/media/guides/dwa-013/drm-quest-tracking.mp4 "Siga E para leste. A indicação desaparece na torre. A marca criada com Pin é independente.")
+
+Abra **Journal** pelo mapa do mundo ou pela lista de objetivos do DRM.
 
 ## Entenda os marcadores
 

@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Estilos e radar
 section: display
 status: Guia de uso
-version: 0.1.4
+version: 0.1.5
 audience: Jogadores e criadores
 translationSource: en
 translationMethod: assisted
@@ -38,7 +38,7 @@ translationMethod: assisted
 
 A cada cinco ticks, o radar verifica as entidades acompanhadas pelo cliente em um raio de 128 blocos. Mostra até 128 por mapa e separa superfície e subsolo. Em geral exclui invisíveis, espectadores, suportes de armadura, itens, projéteis e partes extras. [NPCs do DRM](#dochi-world-atlas/dwa-npc-icons) têm regras próprias.
 
-Confira a altura. O limite vertical é de 20 blocos na superfície e 6 no subsolo. Um piso entre túneis também pode esconder o marcador. Criaturas do BattleWorks sem ações de NPC nem ícone próprio podem aparecer se o servidor permitir.
+O limite é de 20 blocos acima ou abaixo, mesmo no subsolo. O marcador fica mais transparente conforme aumenta o desnível. Criaturas do BattleWorks sem ações de NPC nem ícone próprio podem aparecer se o servidor permitir.
 
 Há imagens de Minecraft e dos seguintes mods quando disponíveis.
 

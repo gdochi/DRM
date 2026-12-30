@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Estilos y radar
 section: display
 status: Guía de uso
-version: 0.1.4
+version: 0.1.5
 audience: Jugadores y creadores
 translationSource: en
 translationMethod: assisted
@@ -38,7 +38,7 @@ translationMethod: assisted
 
 Cada cinco ticks el radar consulta las entidades que sigue el cliente a 128 bloques o menos. Muestra hasta 128 por mapa y separa superficie y subsuelo. Suele excluir invisibles, espectadores, soportes, objetos, proyectiles y partes adicionales. Los [NPC de DRM](#dochi-world-atlas/dwa-npc-icons) siguen sus propias reglas.
 
-Comprueba la altura. La diferencia máxima es de 20 bloques en superficie y 6 bajo tierra. Un suelo entre dos túneles puede ocultar la marca. Las criaturas de BattleWorks sin acciones de NPC ni icono propio pueden aparecer si el servidor lo permite.
+El límite es de 20 bloques hacia arriba o abajo, incluso bajo tierra. La marca se atenúa al aumentar el desnivel. Las criaturas de BattleWorks sin acciones de NPC ni icono propio pueden aparecer si el servidor lo permite.
 
 Hay imágenes de Minecraft y de los siguientes mods cuando son compatibles.
 

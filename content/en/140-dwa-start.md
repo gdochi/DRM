@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Exploration
 section: explore
 status: Guide
-version: 0.1.4
+version: 0.1.5
 audience: Players and creators
 ---
 
@@ -21,10 +21,9 @@ audience: Players and creators
 | --- | --- | --- |
 | 1.20.1 | Forge | 17 |
 | 1.21.1 | Fabric / NeoForge | 21 |
-| 26.3 | Fabric / NeoForge | 25 |
 
 1. Back up your profile and explored terrain. Remove the old MapIcon Integration JAR from both client and server.
-2. Install the matching `dochi_world_atlas-0.1.4-*.jar` on both sides. Fabric also needs Fabric API.
+2. Install the matching `dochi_world_atlas-0.1.5-*.jar` on both sides. Fabric also needs Fabric API.
 3. [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dochi-s-world-atlas) lists older files too. Check for the mod ID `dochi_world_atlas` and remove duplicates.
 
 New profiles start with both maps on. **O → General → Use personal settings** lets you change your own display. In **World map** and **Minimap**, change **Enable world map** and **Show minimap** independently, then press **Apply**. The English videos use an example world. Its names and quests are examples you can recreate.

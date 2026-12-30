@@ -7,13 +7,13 @@ product: dochi-world-atlas
 category: 공유 장소와 서버 운영
 section: server
 status: 사용 안내
-version: 0.1.4
+version: 0.1.5
 audience: 제작자와 서버 운영자
 ---
 
 ## 모든 상점의 기본 아이콘 정하기
 
-NPC 아이콘 편집에는 DRM이 필요합니다. 26.3에서는 [DNPC](#dochi-npc-core/npc-core-setup)로 NPC를 배치합니다. 권한 레벨 2 이상으로 서버 설정에서 작업하세요.
+NPC 아이콘 편집에는 DRM이 필요합니다. 권한 레벨 2 이상으로 서버 설정에서 작업하세요.
 
 1. **O → Server settings → General → Show DRM NPC icons → Apply**. 바꾼 값을 적용한 뒤 **Map icon editor**를 엽니다.
 2. **Defaults by type → NPC Shop JSON → Choose icon**. **Default icons by type**을 켜고 [Nikoichu](https://nikoichu.itch.io/pixel-icons)의 내장 아이콘 1,476개 중 검색이나 RPG 필터로 간판을 고릅니다.

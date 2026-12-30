@@ -7,7 +7,7 @@ product: dochi-world-atlas
 category: Exploração
 section: explore
 status: Guia de uso
-version: 0.1.4
+version: 0.1.5
 audience: Jogadores e criadores
 translationSource: en
 translationMethod: assisted
@@ -17,9 +17,11 @@ translationMethod: assisted
 
 1. Pressione **M**, arraste o mapa e use a roda para ampliar. Na escala inferior esquerda, 1 m vale um bloco.
 2. **Places → Market** centraliza a loja compartilhada. Clique em um ícone, nome ou criatura e use **Ping here** para marcar o ponto.
-3. **My position** volta à sua posição. **Fit map** mostra a visão geral. O lado maior cobre até 2.048 blocos. Arraste para ver além.
+3. **My position** volta à sua posição. **Fit map** mostra a visão geral. O lado maior cobre até 32.768 blocos. Arraste para ver além.
 
 ![A escala passa de 32 para 8 m. Neste mundo de exemplo, Market fica a oeste da ponte.](assets/media/guides/dwa-013/world-map-and-places.mp4 "A escala passa de 32 para 8 m. Neste mundo de exemplo, Market fica a oeste da ponte.")
+
+Ajuste o zoom do minimapa com `=` e `-`. O nível fica salvo.
 
 ## Mudanças no terreno
 
